@@ -12,9 +12,9 @@
   "_vergleich_hinweis": "Üblicher Preis = Median der Tagestiefstpreise der letzten 7 Tage. Kurz, weil RAM, Grafikkarten und Konsolen gerade schnell teurer werden.",
   "mindestens_anteil_vom_marktwert": 0.4,
 
-  "geizhals_alle_minuten": 60,
-  "pause_sekunden": 5,
-  "_geizhals_hinweis": "Geizhals wird nur einmal pro Stunde abgefragt (sonst sperrt es mit 429). Die Deal-Seiten werden alle 30 Minuten gelesen.",
+  "seiten_pro_lauf": 10,
+  "pause_sekunden": 8,
+  "_geizhals_hinweis": "Pro Lauf (alle 30 Minuten) werden nur etwa 10 Geizhals-Seiten gelesen, reihum. So kommt jedes Produkt ungefähr stündlich dran und Geizhals bremst nicht (Fehler 429). Die Deal-Seiten werden jedes Mal gelesen.",
 
   "immer_de_zuschlag": true,
   "d_a_packs_euro": 2.5,
@@ -178,3 +178,4 @@
     }
   ]
 }
+
