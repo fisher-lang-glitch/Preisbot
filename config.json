@@ -1,0 +1,85 @@
+{
+  "_hinweis": "max_preis = ab diesem Preis (oder darunter) bekommst du eine Telegram-Nachricht. Links kannst du beliebig ergaenzen oder loeschen.",
+  "neu_melden_ab_euro_billiger": 10,
+  "tageszusammenfassung_um": 8,
+  "artikel": [
+    {
+      "name": "RX 9070 – ASRock Challenger (Geizhals AT)",
+      "url": "https://geizhals.at/asrock-radeon-rx-9070-challenger-16gb-a3430118.html?hloc=at",
+      "max_preis": 800,
+      "muss_enthalten": "9070"
+    },
+    {
+      "name": "RX 9070 – Sapphire Pulse (Geizhals AT)",
+      "url": "https://geizhals.at/sapphire-pulse-radeon-rx-9070-11349-03-20g-a3430020.html?hloc=at",
+      "max_preis": 800,
+      "muss_enthalten": "9070"
+    },
+    {
+      "name": "RX 9070 – PowerColor Reaper (Geizhals AT)",
+      "url": "https://geizhals.at/powercolor-reaper-radeon-rx-9070-rx9070-16g-a-a3430733.html?hloc=at",
+      "max_preis": 800,
+      "muss_enthalten": "9070"
+    },
+    {
+      "name": "RX 9070 – Gigabyte Gaming OC (Geizhals AT)",
+      "url": "https://geizhals.at/gigabyte-radeon-rx-9070-gaming-oc-16g-gv-r9070gaming-oc-16gd-a3430841.html?hloc=at",
+      "max_preis": 800,
+      "muss_enthalten": "9070"
+    },
+    {
+      "name": "RX 9070 – ASUS Prime OC (Geizhals AT)",
+      "url": "https://geizhals.at/asus-prime-radeon-rx-9070-oc-a3430253.html?hloc=at",
+      "max_preis": 800,
+      "muss_enthalten": "9070"
+    },
+    {
+      "name": "RX 9070 XT – Gigabyte Gaming OC (Geizhals AT)",
+      "url": "https://geizhals.at/gigabyte-radeon-rx-9070-xt-gaming-oc-gv-r9070xtgaming-oc-a3382485.html?hloc=at",
+      "max_preis": 900,
+      "muss_enthalten": "9070 XT"
+    },
+    {
+      "name": "RX 9070 XT – Sapphire Pulse (Geizhals AT)",
+      "url": "https://geizhals.at/sapphire-pulse-radeon-rx-9070-xt-11348-03-20g-a3429991.html?hloc=at",
+      "max_preis": 900,
+      "muss_enthalten": "9070 XT"
+    },
+    {
+      "name": "RX 9070 XT – Sapphire Pure (Geizhals AT)",
+      "url": "https://geizhals.at/sapphire-pure-radeon-rx-9070-xt-11348-02-20g-a3429921.html?hloc=at",
+      "max_preis": 900,
+      "muss_enthalten": "9070 XT"
+    },
+    {
+      "name": "RX 9070 XT – PowerColor Reaper (Geizhals AT)",
+      "url": "https://geizhals.at/powercolor-reaper-radeon-rx-9070-xt-a3397523.html?hloc=at",
+      "max_preis": 900,
+      "muss_enthalten": "9070 XT"
+    },
+    {
+      "name": "RX 9070 XT – PowerColor Hellhound (Geizhals AT)",
+      "url": "https://geizhals.at/powercolor-hellhound-radeon-rx-9070-xt-a3397516.html?hloc=at",
+      "max_preis": 900,
+      "muss_enthalten": "9070 XT"
+    },
+    {
+      "name": "RX 9070 XT – ASRock Challenger (electronic4you)",
+      "url": "https://www.electronic4you.at/asrock-radeon-rx-9070-xt-16gb-278828.html",
+      "max_preis": 900,
+      "muss_enthalten": "9070 XT"
+    },
+    {
+      "name": "RX 9070 – ASRock Challenger (MediaMarkt AT)",
+      "url": "https://www.mediamarkt.at/de/product/_asrock-radeon-rx-9070-amd-grafikkarte-157488168.html",
+      "max_preis": 800,
+      "muss_enthalten": "9070"
+    },
+    {
+      "name": "RX 9070 XT – ASRock (MediaMarkt AT)",
+      "url": "https://www.mediamarkt.at/de/product/_asrock-90-ga5yzz-00uanz-amd-grafikkarte-170284841.html",
+      "max_preis": 900,
+      "muss_enthalten": "9070 XT"
+    }
+  ]
+}
