@@ -390,28 +390,43 @@ def main():
 
     zeilen, fehler, geloggt = [], [], 0
 
-    # 1) Beobachtungsliste (Geizhals nur alle X Minuten, damit es uns nicht sperrt)
-    jetzt_utc = datetime.now(timezone.utc)
-    zuletzt = status.get("letzter_geizhals_lauf")
-    abstand = int(cfg.get("geizhals_alle_minuten", 60))
-    faellig = (MODUS in ("status", "test") or not zuletzt or
-               jetzt_utc - datetime.fromisoformat(zuletzt) >= timedelta(minutes=abstand - 5))
-    if faellig:
-        status["letzter_geizhals_lauf"] = jetzt_utc.isoformat(timespec="minutes")
-    else:
-        print(f"Geizhals übersprungen (letzter Lauf {zuletzt}, alle {abstand} Min.)")
+    # 1) Beobachtungsliste: pro Lauf nur ein Teil der Seiten (reihum),
+    #    damit Geizhals nicht bremst. Jedes Produkt kommt so etwa stuendlich dran.
+    budget = int(cfg.get("seiten_pro_lauf", 10))
+    pause = float(cfg.get("pause_sekunden", 8))
+    je_produkt = status.setdefault("zeile_je_produkt", {})
+    fehler_je = status.setdefault("fehler_je_produkt", {})
+    namen = [e["name"] for e in liste]
+    for n in list(je_produkt):
+        if n not in namen:
+            del je_produkt[n]
+    for n in list(fehler_je):
+        if n not in namen:
+            del fehler_je[n]
+    start = status.get("naechstes_produkt", 0) % max(len(liste), 1)
     sperre = [0]
-    for e in liste if faellig else []:
-        if not (e.get("urls") or e.get("url")):
+    geprueft = 0
+    i = 0
+    while i < len(liste) and budget > 0 and sperre[0] < 2:
+        e = liste[(start + i) % len(liste)]
+        i += 1
+        urls = e.get("urls") or ([e["url"]] if e.get("url") else [])
+        if not urls:
             continue
+        budget -= len(urls)
+        geprueft += 1
         if OHNE_NETZ:
-            preis, link, err = e.get("_testpreis"), (e.get("urls") or [e.get("url")])[0], None
+            preis, link, err = e.get("_testpreis"), urls[0], None
         else:
-            preis, link, err = geizhals_preis(e, float(cfg.get("pause_sekunden", 5)), sperre)
+            preis, link, err = geizhals_preis(e, pause, sperre)
         if err:
-            fehler.append(f"• {e['name']}: {err}")
+            if "pausiert" not in err:
+                fehler_je[e["name"]] = err
             print(f"[!] {e['name']}: {err}")
+            if sperre[0] >= 2:
+                geprueft -= 1  # nochmal dran beim naechsten Lauf
             continue
+        fehler_je.pop(e["name"], None)
         verlauf = status["verlauf"].setdefault(e["name"], {})
         mw, mw_info = marktwert(e, verlauf)  # vor dem Eintragen von heute
         frueher = [d for d in sorted(verlauf) if d < heute]
@@ -423,16 +438,17 @@ def main():
         for d in sorted(verlauf)[:-45]:  # nur 45 Tage aufheben
             del verlauf[d]
         txt = f"{euro(mw)} üblich" if mw else mw_info
-        zeilen.append(f"• {e['name']}: <b>{euro(preis)}</b>{diff} ({txt})")
+        uhr = jetzt_wien().strftime("%H:%M")
+        je_produkt[e["name"]] = f"• {e['name']}: <b>{euro(preis)}</b>{diff} ({txt}, {uhr})"
         print(f"[ok] {e['name']}: {preis} € ({txt})")
         if treffer_pruefen("Geizhals", e, preis, link, cfg, status, "gh:" + e["name"]):
             geloggt += 1
+    status["naechstes_produkt"] = (start + geprueft) % max(len(liste), 1)
+    if sperre[0] >= 2:
+        print("Geizhals bremst – Rest kommt beim nächsten Lauf dran.")
 
-    if faellig:
-        status["letzte_zeilen"] = zeilen
-        status["letzte_fehler"] = fehler
-    else:
-        zeilen = status.get("letzte_zeilen", [])
+    zeilen = [je_produkt.get(n, f"• {n}: noch nicht gelesen") for n in namen]
+    fehler = [f"• {n}: {fehler_je[n]}" for n in namen if n in fehler_je] + fehler
 
     # 2) Deal-Seiten
     gesehen = set(status["gesehen"])
