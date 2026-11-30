@@ -2,7 +2,7 @@ name: Preis-Bot
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # alle 10 Minuten (GitHub startet manchmal etwas spaeter)
+    - cron: "*/20 * * * *"   # alle 20 Minuten (GitHub startet manchmal etwas spaeter)
   workflow_dispatch:
     inputs:
       modus:
@@ -45,3 +45,4 @@ jobs:
           git add state.json || true
           git diff --cached --quiet || git commit -m "Preisstand aktualisiert"
           git push || echo "Push uebersprungen"
+
