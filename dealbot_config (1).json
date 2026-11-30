@@ -1,0 +1,120 @@
+{
+  "_hinweis": "Einstellungen für den Wiederverkauf-Bot. Beträge in Euro. Gebühren als Anteil (0.07 = 7 %).",
+
+  "loggen_ab_euro": 15,
+  "loggen_ab_prozent": 10,
+  "telegram_ab_euro": 40,
+  "neu_melden_ab_euro_billiger": 10,
+  "verkaufspreis_faktor": 0.95,
+  "mindestens_anteil_vom_marktwert": 0.4,
+  "immer_de_zuschlag": true,
+  "d_a_packs_euro": 2.5,
+  "_d_a_packs_hinweis": "Nur Standardwert für Kategorien ohne eigenen Wert. Tarif Kiefersfelden (Stand 01.04.2026): bis 10 kg und 80 L 2,50 €, 81–140 L 3,00 €, 141–190 L 3,75 €, 191–240 L 4,50 €; bis 20 kg ab 2,70 €; bis 30 kg ab 3,30 €. Bei true wird die Gebühr vorsichtshalber immer abgezogen.",
+  "tagesmeldung_um": 8,
+
+  "kategorien": {
+    "_hinweis": "d_a_packs_euro = Abholung Kiefersfelden laut Tarif (Stand 01.04.2026) für die typische Paketgröße. einkauf_versand_euro = Versand vom Shop zu uns (Geizhals zeigt den Preis ohne Versand). versand_euro = unser Versand an eBay-Käufer inkl. Karton.",
+    "Konsolen":        {"ebay_gebuehr": 0.07, "versand_euro": 9, "einkauf_versand_euro": 5, "d_a_packs_euro": 2.5,
+                        "_paket": "bis 10 kg, unter 80 Liter"},
+    "Grafikkarten":    {"ebay_gebuehr": 0.07, "versand_euro": 9, "einkauf_versand_euro": 5, "d_a_packs_euro": 2.5,
+                        "_paket": "bis 5 kg, unter 80 Liter"},
+    "Kopfhörer/Apple": {"ebay_gebuehr": 0.07, "versand_euro": 6, "einkauf_versand_euro": 3, "d_a_packs_euro": 2.5,
+                        "_paket": "bis 3 kg, klein"}
+  },
+
+  "deal_feeds": [
+    "https://www.preisjaeger.at/rss/hot",
+    "https://www.mydealz.de/rss/hot"
+  ],
+
+  "beobachtungsliste": [
+    {
+      "name": "PS5 Pro 2TB",
+      "kategorie": "Konsolen",
+      "url": "https://geizhals.at/sony-playstation-5-pro-a3298140.html?hloc=at&hloc=de",
+      "muss_enthalten": "5 Pro",
+      "suchwoerter": ["ps5 pro", "playstation 5 pro", "playstation®5 pro"],
+      "ausschliessen": ["controller", "spiel", "hülle", "cover", "ständer", "ladestation", "headset", "für ps5", "(ps5)", "(playstation 5)", "festplatte", "ssd", "laufwerk"]
+    },
+    {
+      "name": "PS5 Slim Digital",
+      "kategorie": "Konsolen",
+      "url": "https://geizhals.at/sony-playstation-5-slim-digital-edition-a3607040.html?hloc=at&hloc=de",
+      "muss_enthalten": "Digital",
+      "suchwoerter": ["ps5+digital", "playstation 5+digital"],
+      "ausschliessen": ["ps5 pro", "playstation 5 pro", "controller", "spiel", "hülle", "cover", "ständer", "ladestation", "headset", "für ps5", "(ps5)", "(playstation 5)", "laufwerk"]
+    },
+    {
+      "name": "PS5 Slim Disc 1TB",
+      "kategorie": "Konsolen",
+      "url": "https://geizhals.at/sony-playstation-5-slim-a3039116.html?hloc=at&hloc=de",
+      "muss_enthalten": "PlayStation 5",
+      "suchwoerter": ["ps5 slim+disc", "playstation 5 slim+disc", "ps5+laufwerk+konsole"],
+      "ausschliessen": ["ps5 pro", "playstation 5 pro", "digital", "controller", "spiel", "hülle", "für ps5", "(ps5)"]
+    },
+    {
+      "name": "Nintendo Switch 2",
+      "kategorie": "Konsolen",
+      "url": "https://geizhals.at/nintendo-switch-2-a3461948.html?hloc=at&hloc=de",
+      "muss_enthalten": "Switch 2",
+      "suchwoerter": ["switch 2+konsole", "nintendo switch 2"],
+      "ausschliessen": ["bundle", "mario kart", "pokémon", "pokemon", "controller", "joy-con", "hülle", "tasche", "case", "für switch 2", "(switch 2)", "für nintendo switch 2", "kamera", "speicherkarte", "microsd", "dock", "schutzfolie"]
+    },
+    {
+      "name": "Switch 2 + Mario Kart World",
+      "kategorie": "Konsolen",
+      "url": "https://geizhals.at/nintendo-switch-2-mario-kart-world-bundle-a3462002.html?hloc=at&hloc=de",
+      "muss_enthalten": "Mario Kart",
+      "suchwoerter": ["switch 2+mario kart"],
+      "ausschliessen": ["controller", "lenkrad", "hülle", "tasche", "(switch 2)", "für switch 2"]
+    },
+    {
+      "name": "RTX 5070 Ti (ASUS Prime OC)",
+      "kategorie": "Grafikkarten",
+      "url": "https://geizhals.at/asus-prime-geforce-rtx-5070-ti-oc-a3382468.html?hloc=at&hloc=de",
+      "muss_enthalten": "5070 Ti",
+      "suchwoerter": ["rtx 5070 ti"],
+      "ausschliessen": ["pc ", "gaming-pc", "gaming pc", "laptop", "notebook", "komplett"]
+    },
+    {
+      "name": "RTX 5070 (ASUS Prime)",
+      "kategorie": "Grafikkarten",
+      "url": "https://geizhals.at/asus-prime-geforce-rtx-5070-a3382475.html?hloc=at&hloc=de",
+      "muss_enthalten": "5070",
+      "suchwoerter": ["rtx 5070"],
+      "ausschliessen": ["5070 ti", "5070ti", "pc ", "gaming-pc", "gaming pc", "laptop", "notebook", "komplett"]
+    },
+    {
+      "name": "RX 9070 XT (Gigabyte Gaming OC)",
+      "kategorie": "Grafikkarten",
+      "url": "https://geizhals.at/gigabyte-radeon-rx-9070-xt-gaming-oc-a3382485.html?hloc=at&hloc=de",
+      "muss_enthalten": "9070 XT",
+      "suchwoerter": ["9070 xt"],
+      "ausschliessen": ["pc ", "gaming-pc", "gaming pc", "laptop", "komplett"]
+    },
+    {
+      "name": "Sony WH-1000XM6",
+      "kategorie": "Kopfhörer/Apple",
+      "url": "https://geizhals.at/sony-wh-1000xm6-a3494150.html?hloc=at&hloc=de",
+      "muss_enthalten": "1000XM6",
+      "suchwoerter": ["wh-1000xm6", "wh1000xm6"],
+      "ausschliessen": ["ohrpolster", "case", "etui", "kabel"]
+    },
+    {
+      "name": "Sony WF-1000XM6",
+      "kategorie": "Kopfhörer/Apple",
+      "url": "https://geizhals.at/sony-wf-1000xm6-a3723912.html?hloc=at&hloc=de",
+      "muss_enthalten": "1000XM6",
+      "suchwoerter": ["wf-1000xm6", "wf1000xm6"],
+      "ausschliessen": ["aufsätze", "case", "hülle"]
+    },
+    {
+      "name": "AirPods Pro 3",
+      "kategorie": "Kopfhörer/Apple",
+      "url": "https://geizhals.at/apple-airpods-pro-3-a3587143.html?hloc=at&hloc=de",
+      "muss_enthalten": "AirPods Pro",
+      "suchwoerter": ["airpods pro 3"],
+      "ausschliessen": ["hülle", "case", "ohrstöpsel", "ear tips", "aufsätze", "schutz"]
+    }
+  ]
+}
