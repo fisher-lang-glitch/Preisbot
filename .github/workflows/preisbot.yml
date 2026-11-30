@@ -42,6 +42,6 @@ jobs:
         run: |
           git config user.name "preisbot"
           git config user.email "preisbot@users.noreply.github.com"
-          git add state.json
+          git add state.json || true
           git diff --cached --quiet || git commit -m "Preisstand aktualisiert"
           git push || echo "Push uebersprungen"
