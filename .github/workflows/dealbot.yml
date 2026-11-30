@@ -1,0 +1,52 @@
+name: Wiederverkauf-Bot
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"   # alle 30 Minuten (GitHub startet manchmal spaeter)
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "normal / test (Testnachricht) / status (alle Preise jetzt schicken)"
+        required: false
+        default: "test"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dealbot
+  cancel-in-progress: false
+
+jobs:
+  suchen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhaengigkeiten
+        run: pip install requests
+
+      - name: Deals suchen
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BOT_MODUS: ${{ github.event.inputs.modus || 'normal' }}
+        run: python dealbot.py
+
+      - name: Stand und Tabelle speichern
+        run: |
+          git config user.name "dealbot"
+          git config user.email "dealbot@users.noreply.github.com"
+          git add dealbot_state.json deals.csv 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Wiederverkauf-Bot: Stand aktualisiert"
+          for i in 1 2 3; do
+            git pull --rebase -q && git push && exit 0
+            sleep 5
+          done
+          echo "Push uebersprungen"
