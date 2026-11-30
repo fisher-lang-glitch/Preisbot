@@ -51,6 +51,7 @@ HEADERS = {
 }
 SPERR_WOERTER = ("captcha", "robot check", "access denied", "are you a human",
                  "cf-chl", "just a moment")
+CFG = {}
 TITEL = "🛒 <b>Wiederverkauf-Bot</b>"
 SPALTEN = ["zeit", "quelle", "kategorie", "produkt", "preis", "marktwert",
            "gewinn_willhaben", "gewinn_ebay", "marge_prozent", "telegram", "link"]
@@ -187,26 +188,47 @@ def preis_aus_html(html):
     return None
 
 
-def geizhals_preis(eintrag):
+def seite_lesen(url, muss):
+    """Liest eine Geizhals-Seite. Gibt (preis, fehler, war_429) zurueck."""
     for versuch in range(2):
         try:
-            r = requests.get(eintrag["url"], headers=HEADERS, timeout=25)
+            r = requests.get(url, headers=HEADERS, timeout=25)
         except requests.RequestException as e:
-            return None, f"nicht erreichbar ({e.__class__.__name__})"
+            return None, f"nicht erreichbar ({e.__class__.__name__})", False
         if r.status_code == 429 and versuch == 0:
             time.sleep(30)  # zu viele Anfragen: kurz warten, dann nochmal
             continue
         break
     html = r.text or ""
     if r.status_code in (403, 429, 503) or any(w in html.lower()[:20000] for w in SPERR_WOERTER):
-        return None, f"blockiert (HTTP {r.status_code})"
+        return None, f"blockiert (HTTP {r.status_code})", r.status_code == 429
     if r.status_code >= 400:
-        return None, f"HTTP {r.status_code}"
-    muss = eintrag.get("muss_enthalten")
+        return None, f"HTTP {r.status_code}", False
     if muss and muss.lower() not in html.lower():
-        return None, f"Seite enthält '{muss}' nicht (Link prüfen)"
+        return None, f"Seite enthält '{muss}' nicht (Link prüfen)", False
     p = preis_aus_html(html)
-    return (p, None) if p else (None, "kein Preis gefunden")
+    return (p, None, False) if p else (None, "kein Preis gefunden", False)
+
+
+def geizhals_preis(eintrag, pause, sperre):
+    """Bester Preis ueber alle Seiten eines Produkts.
+    Gibt (preis, link, fehler) zurueck. sperre = Zaehler fuer 429 in Folge."""
+    urls = eintrag.get("urls") or [eintrag["url"]]
+    bester, link, fehler = None, None, []
+    for u in urls:
+        if sperre[0] >= 2:
+            fehler.append("pausiert (Geizhals bremst)")
+            break
+        p, err, war_429 = seite_lesen(u, eintrag.get("muss_enthalten"))
+        sperre[0] = sperre[0] + 1 if war_429 else 0
+        time.sleep(pause)
+        if err:
+            fehler.append(err)
+        elif bester is None or p < bester:
+            bester, link = p, u
+    if bester is None:
+        return None, None, fehler[0] if fehler else "kein Preis"
+    return bester, link, None
 
 
 # ---------------------------------------------------------------- Deal-Seiten (RSS)
@@ -245,9 +267,10 @@ def passt(titel, eintrag):
 
 # ---------------------------------------------------------------- Rechnen
 def marktwert(eintrag, verlauf):
-    """Median der Tagestiefstpreise der letzten 30 Tage (ohne heute)."""
+    """Median der Tagestiefstpreise der letzten Tage (ohne heute)."""
     heute = jetzt_wien().strftime("%Y-%m-%d")
-    grenze = (jetzt_wien() - timedelta(days=30)).strftime("%Y-%m-%d")
+    tage = int(CFG.get("vergleich_tage", 7))
+    grenze = (jetzt_wien() - timedelta(days=tage)).strftime("%Y-%m-%d")
     werte = [p for d, p in verlauf.items() if grenze <= d < heute]
     if len(werte) >= 3:
         return statistics.median(werte), f"Median {len(werte)} Tage"
@@ -304,7 +327,7 @@ def treffer_pruefen(quelle, eintrag, preis, link, cfg, status, schluessel, zusat
             eintraege.append(f"{zusatz[:55]}: {euro(preis)} → {bewertung}")
     if mw is None or preis >= mw:
         return False
-    if preis < mw * cfg.get("mindestens_anteil_vom_marktwert", 0.4):
+    if preis < mw * eintrag.get("mindestens_anteil", cfg.get("mindestens_anteil_vom_marktwert", 0.4)):
         print(f"   übersprungen (zu billig, wohl Zubehör): {zusatz or eintrag['name']}")
         return False
     de_shop = cfg.get("immer_de_zuschlag", True)
@@ -346,6 +369,7 @@ def treffer_pruefen(quelle, eintrag, preis, link, cfg, status, schluessel, zusat
 
 def main():
     cfg = laden(CONFIG_DATEI, {})
+    CFG.update(cfg)
     status = laden(STATUS_DATEI, {})
     status.setdefault("verlauf", {})
     status.setdefault("gemeldet", {})
@@ -366,15 +390,24 @@ def main():
 
     zeilen, fehler, geloggt = [], [], 0
 
-    # 1) Beobachtungsliste
-    for e in liste:
-        if not e.get("url"):
+    # 1) Beobachtungsliste (Geizhals nur alle X Minuten, damit es uns nicht sperrt)
+    jetzt_utc = datetime.now(timezone.utc)
+    zuletzt = status.get("letzter_geizhals_lauf")
+    abstand = int(cfg.get("geizhals_alle_minuten", 60))
+    faellig = (MODUS in ("status", "test") or not zuletzt or
+               jetzt_utc - datetime.fromisoformat(zuletzt) >= timedelta(minutes=abstand - 5))
+    if faellig:
+        status["letzter_geizhals_lauf"] = jetzt_utc.isoformat(timespec="minutes")
+    else:
+        print(f"Geizhals übersprungen (letzter Lauf {zuletzt}, alle {abstand} Min.)")
+    sperre = [0]
+    for e in liste if faellig else []:
+        if not (e.get("urls") or e.get("url")):
             continue
         if OHNE_NETZ:
-            preis, err = e.get("_testpreis"), None
+            preis, link, err = e.get("_testpreis"), (e.get("urls") or [e.get("url")])[0], None
         else:
-            preis, err = geizhals_preis(e)
-            time.sleep(4)
+            preis, link, err = geizhals_preis(e, float(cfg.get("pause_sekunden", 5)), sperre)
         if err:
             fehler.append(f"• {e['name']}: {err}")
             print(f"[!] {e['name']}: {err}")
@@ -392,8 +425,14 @@ def main():
         txt = f"{euro(mw)} üblich" if mw else mw_info
         zeilen.append(f"• {e['name']}: <b>{euro(preis)}</b>{diff} ({txt})")
         print(f"[ok] {e['name']}: {preis} € ({txt})")
-        if treffer_pruefen("Geizhals", e, preis, e["url"], cfg, status, "gh:" + e["name"]):
+        if treffer_pruefen("Geizhals", e, preis, link, cfg, status, "gh:" + e["name"]):
             geloggt += 1
+
+    if faellig:
+        status["letzte_zeilen"] = zeilen
+        status["letzte_fehler"] = fehler
+    else:
+        zeilen = status.get("letzte_zeilen", [])
 
     # 2) Deal-Seiten
     gesehen = set(status["gesehen"])
@@ -485,3 +524,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
