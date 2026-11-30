@@ -42,7 +42,8 @@ jobs:
         run: |
           git config user.name "dealbot"
           git config user.email "dealbot@users.noreply.github.com"
-          git add dealbot_state.json deals.csv 2>/dev/null || true
+          git add dealbot_state.json
+          if [ -f deals.csv ]; then git add deals.csv; fi
           git diff --cached --quiet && exit 0
           git commit -m "Wiederverkauf-Bot: Stand aktualisiert"
           for i in 1 2 3; do
