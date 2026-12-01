@@ -9,7 +9,7 @@
   "posten_von": 7,
   "posten_bis": 23,
   "tagesbericht_um": 19,
-  "fusszeile": "<i>Preise aus AT- und DE-Shops laut Geizhals, Versand nicht eingerechnet. Alle Angaben ohne Gewähr.</i>",
+  "fusszeile": "",
   "produkte": [
     {
       "kategorie": "Grafikkarten",
@@ -304,5 +304,7 @@
       "refurbished",
       "gebraucht"
     ]
-  }
+  },
+  "whatsapp_um": 17,
+  "kanal_link": "t.me/… (Link folgt, sobald der Kanal existiert)"
 }

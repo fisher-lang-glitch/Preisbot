@@ -70,6 +70,47 @@ def lesen(produkt, pause, sperre):
     return bester, link, (None if bester else fehler or "kein Preis")
 
 
+def whatsapp_vorlage(cfg, st, jetzt):
+    """Sucht die 2 besten Preise des Tages und schickt sie dir privat als fertige WhatsApp-Posts."""
+    heute = jetzt.strftime("%Y-%m-%d")
+    grenze = (jetzt - timedelta(days=30)).strftime("%Y-%m-%d")
+    kandidaten = []
+    for pr in cfg["produkte"]:
+        name = pr["name"]
+        preis = st["letzter_preis"].get(name)
+        v = st["verlauf"].get(name, {})
+        if not preis:
+            continue
+        frueher = [x for d, x in v.items() if grenze <= d < heute]
+        if len(frueher) >= 3:
+            ab = prozent(preis, statistics.median(frueher))
+            grund = f"📉 {abs(ab):.0f} % unter dem üblichen Preis der letzten 30 Tage"
+        elif pr.get("uvp"):
+            ab = prozent(preis, pr["uvp"])
+            grund = None
+        else:
+            continue
+        kandidaten.append((ab, pr, preis, grund))
+    kandidaten.sort(key=lambda k: (k[3] is None, k[0]))  # echte Preisstürze vor UVP-Vergleich
+    beste = [k for k in kandidaten if k[0] < (-2 if k[3] else 0)][:2]
+    if not beste:
+        senden("📲 WhatsApp-Vorlage: heute kein Produkt günstiger als üblich – heute nichts posten.", privat=True)
+        return
+    senden(f"📲 <b>WhatsApp-Vorlage {jetzt.strftime('%d.%m.')}</b>\n"
+           "Die nächsten Nachrichten lange drücken → Kopieren → im WhatsApp-Kanal einfügen.", privat=True)
+    for ab, pr, preis, grund in beste:
+        link = pr["urls"][0]
+        zeilen = [f"🔥 *{pr['name']}* – *{euro(preis)}*"]
+        if grund:
+            zeilen.append(grund)
+        if pr.get("uvp"):
+            zeilen.append(f"🏷️ UVP {euro(pr['uvp'])} ({prozent(preis, pr['uvp']):+.0f} %)")
+        zeilen.append(f"👉 {link}")
+        zeilen.append("Alle Deals live: " + cfg.get("kanal_link", "t.me/…"))
+        senden(html.escape("\n".join(zeilen)), privat=True)
+        time.sleep(1)
+
+
 def main():
     cfg = laden(CONFIG, {})
     st = laden(STATE, {"verlauf": {}, "gepostet": {}, "naechstes": 0,
@@ -91,8 +132,8 @@ def main():
                 f"{prozent(preis, schnitt):+.0f} %)\n")
         if pr.get("uvp"):
             text += f"🏷️ UVP {euro(pr['uvp'])} ({prozent(preis, pr['uvp']):+.0f} %)\n"
-        text += (f"🔗 <a href=\"{html.escape(link)}\">Alle Angebote im Preisvergleich</a>\n"
-                 f"#{pr['kategorie'].replace(' ', '')}\n\n{cfg['fusszeile']}")
+        text += (f"🔗 <a href=\"{html.escape(link)}\">Zu den Angeboten</a>\n"
+                 f"#{pr['kategorie'].replace(' ', '')}")
         senden("🧪 <i>BEISPIEL – Preis echt, Verlauf nur angenommen:</i>\n\n" + text, privat=True)
         deals, _ = rss_lesen(cfg["feeds"]["urls"][0])
         for d in deals or []:
@@ -102,9 +143,13 @@ def main():
                 bei = f" bei {html.escape(d['haendler'])}" if d.get("haendler") else ""
                 senden("🧪 <i>BEISPIEL Community-Deal (echter aktueller Deal):</i>\n\n"
                        f"⚡ <b>{html.escape(d['titel'])}</b>\n💶 {preis_t}{bei}\n🏷️ UVP und Details im Deal\n"
-                       f"🔗 <a href=\"{html.escape(d['link'])}\">Zum Deal (Preisjäger-Community)</a>\n#CommunityDeal\n\n"
-                       + cfg["fusszeile"], privat=True)
+                       f"🔗 <a href=\"{html.escape(d['link'])}\">Zum Deal</a>\n#CommunityDeal", privat=True)
                 break
+        whatsapp_vorlage(cfg, st, jetzt)
+        return
+
+    if MODUS == "whatsapp":
+        whatsapp_vorlage(cfg, st, jetzt)
         return
 
     # Rotation: pro Lauf nur einen Teil der Produkte lesen (schont Geizhals)
@@ -156,7 +201,7 @@ def main():
             zeilen.append(f"🏷️ UVP {euro(pr['uvp'])} ({prozent(preis, pr['uvp']):+.0f} %)")
         else:
             zeilen.append("🏷️ UVP: keine einheitliche (Sammelprodukt mehrerer Marken)")
-        zeilen.append(f"🔗 <a href=\"{html.escape(link)}\">Alle Angebote im Preisvergleich</a>")
+        zeilen.append(f"🔗 <a href=\"{html.escape(link)}\">Zu den Angeboten</a>")
         zeilen.append(f"#{pr['kategorie'].replace(' ', '')}")
         posts.append("\n".join(zeilen))
         st["gepostet"][name] = {"preis": preis, "datum": heute}
@@ -187,10 +232,10 @@ def main():
             bei = f" bei {html.escape(d['haendler'])}" if d.get("haendler") else ""
             posts.append(f"⚡ <b>{html.escape(d['titel'])}</b>\n💶 {preis}{bei}\n"
                          f"🏷️ UVP und Details im Deal\n"
-                         f"🔗 <a href=\"{html.escape(d['link'])}\">Zum Deal ({quelle}-Community)</a>\n#CommunityDeal")
+                         f"🔗 <a href=\"{html.escape(d['link'])}\">Zum Deal</a>\n#CommunityDeal")
 
     for p in posts:
-        senden(p + "\n\n" + cfg["fusszeile"])
+        senden(p)
         time.sleep(2)
 
     # Tagesbericht: Marktlage aller Produkte (einmal am Abend)
@@ -214,10 +259,15 @@ def main():
             text = f"📊 <b>Marktlage {jetzt.strftime('%d.%m.')}</b> – günstigster Preis je Produkt\n"
             for k, z in gruppen.items():
                 text += f"\n<b>{html.escape(k)}</b>\n" + "\n".join(z) + "\n"
-            text += "\n▲▼ = gegenüber gestern\n\n" + cfg["fusszeile"]
+            text += "\n▲▼ = gegenüber gestern"
             senden(text)
         if bericht_faellig:
             st["tagesbericht"] = heute
+
+    wa_um = cfg.get("whatsapp_um")
+    if wa_um is not None and jetzt.hour >= wa_um and st.get("whatsapp") != heute:
+        whatsapp_vorlage(cfg, st, jetzt)
+        st["whatsapp"] = heute
 
     if fehler:
         print("Fehler:", fehler)
