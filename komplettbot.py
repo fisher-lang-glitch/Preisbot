@@ -43,6 +43,7 @@ def teil_lesen(teil, pause, sperre):
             p, err, war_429 = seite_lesen(url, teil.get("muss_enthalten"))
             time.sleep(pause)
         sperre[0] = sperre[0] + 1 if war_429 else 0
+        print(f"    {'ok ' if not err else 'ERR'} {p if not err else err} | {url}")
         if err:
             fehler = fehler or err
         elif bester is None or p < bester:
