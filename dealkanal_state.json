@@ -25,7 +25,7 @@
    "2026-12-01": 191.5
   },
   "Samsung 990 PRO 2 TB": {
-   "2026-12-01": 441.67
+   "2026-12-01": 440.88
   },
   "PS5 Pro": {
    "2026-12-01": 1879.0
@@ -43,11 +43,20 @@
    "2026-12-01": 1999.0
   },
   "iPhone 17 Pro 256 GB": {
-   "2026-12-01": 1249.0
+   "2026-12-01": 1214.0
+  },
+  "iPhone 17 256 GB": {
+   "2026-12-01": 970.0
+  },
+  "Galaxy S26 Ultra 256 GB": {
+   "2026-12-01": 1005.0
+  },
+  "AirPods Pro 3": {
+   "2026-12-01": 199.0
   }
  },
  "gepostet": {},
- "naechstes": 9,
+ "naechstes": 18,
  "tagesbericht": "",
  "letzter_preis": {
   "RTX 5070": 1066.01,
@@ -58,13 +67,16 @@
   "Ryzen 7 7800X3D": 291.43,
   "32 GB DDR5-6000 Kit (günstigstes)": 535.9,
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 191.5,
-  "Samsung 990 PRO 2 TB": 441.67,
+  "Samsung 990 PRO 2 TB": 440.88,
   "PS5 Pro": 1879.0,
   "PS5 Digital": 829.0,
   "PS5 mit Laufwerk": 929.0,
   "Switch 2": 469.0,
   "RTX 5080": 1999.0,
-  "iPhone 17 Pro 256 GB": 1249.0
+  "iPhone 17 Pro 256 GB": 1214.0,
+  "iPhone 17 256 GB": 970.0,
+  "Galaxy S26 Ultra 256 GB": 1005.0,
+  "AirPods Pro 3": 199.0
  },
  "feed_gesehen": [
   "https://www.preisjaeger.at/deals/james-bond-007-24-filme-im-zdf-mediathekviewweb-373813",
@@ -126,6 +138,45 @@
   "https://www.mydealz.de/deals/xiaomi-g20-lite-eu-kabelloser-2-in-1-akkustaubsauger-fur-7589-eur-inkl-versand-8-2886327",
   "https://www.mydealz.de/gutscheine/muller-adventskalender-turchen-1-10-rabatt-auf-fast-alles-gultig-bis-07122026-2886710",
   "https://www.mydealz.de/deals/apple-mac-mini-m6-16-gb-ram-und-256-gb-ssd-2886734",
-  "https://www.mydealz.de/deals/cyberpunk-2077-nintendo-switch-2-2886671"
+  "https://www.mydealz.de/deals/cyberpunk-2077-nintendo-switch-2-2886671",
+  "https://www.preisjaeger.at/deals/dangbei-n2-mini-bester-preis-in-europa-373768",
+  "https://www.preisjaeger.at/deals/hofer-kiwi-gold-ab-2-st-je-044eur-373815",
+  "https://www.preisjaeger.at/deals/sony-bravia-theatre-quad-360-spatial-sound-mapping-klangfeldoptimierung-3-wege-lautsprecher-dolby-atmosdtsx-373812",
+  "https://www.preisjaeger.at/deals/apple-airtag-2-generation-4er-pack-zum-bestpreis-373816",
+  "https://www.preisjaeger.at/gutschein/shopping-20eur-rabatt-ab-149eur-einkauf-oder-10eur-rabatt-ab-99eur-einkauf-373818",
+  "https://www.preisjaeger.at/deals/burger-king-adventkalender-in-der-app-erstes-turchen-50-bk-kronen-373820",
+  "https://www.preisjaeger.at/deals/hofer-butter-42-gratis-373806",
+  "https://www.preisjaeger.at/gutschein/momax-10-auf-ein-mobelstuck-eurer-wahl-373808",
+  "https://www.preisjaeger.at/deals/muller-adventskalender-2026-jeden-tag-ein-turchen-373810",
+  "https://www.mydealz.de/deals/nintendo-switch-2-sandisk-microsd-card-256-gb-lokal-lieferando-mediamarkt-2886839",
+  "https://www.mydealz.de/deals/corsair-voxara-rgb-usb-gaming-kondensatormikrofon-schwarz-o-weiss-gratis-elgato-stream-deck-mini-32-bit-192-khz-audio-plug-and-play-2886630",
+  "https://www.mydealz.de/deals/aliexpress-xiaomi-kompakter-heizlufter-eu-stecker-versand-aus-polen-fur-3167-eur-eff-2502-eur-mit-topcashback-2884749",
+  "https://www.mydealz.de/deals/vertical-studio-koffer-silkstrom-trolley-fur-2222eur-495eur-vsk-63-42-26-cm-543-liter-inkl-koffer-gurt-2886781",
+  "https://www.mydealz.de/deals/fritz-repeater-3000-ax-wi-fi6-tri-band-wlan-mesh-lokal-lieferando-mediamarkt-2886772",
+  "https://www.mydealz.de/deals/magietochter-gratis-ebook-amazon-kindle-44-1000-bewertungen-2886782",
+  "https://www.mydealz.de/deals/donaubad-ulmneu-ulm-20-bonusguthaben-auf-geschenkkarten-120-eur-gutscheinwert-fur-100-eur-2885937",
+  "https://www.mydealz.de/deals/lg-smart-tv-lg-streaming-deals-2026-3-monate-waiputv-perfect-plus-3-monate-zattoo-ultimate-6-monate-rtl-premium-uvm-gratis-2886825",
+  "https://www.mydealz.de/deals/iniu-45w-power-bank-ultra-klein-10000mah-mit-integriertem-usb-c-kabel-2886811",
+  "https://www.mydealz.de/deals/minikreuzfahrt-schweden-2-nachte-travemunde-trelleborg-mit-tt-line-inkl-innenkabine-abendessen-auto-168eur-fur-2-dez-jan-marz-2886739",
+  "https://www.mydealz.de/deals/mario-kart-8-deluxe-mit-fullartikel-batterien-199eur-fur-2847eur-super-mario-galaxy-2-fur-3448eur-lieferando-mediamarkt-2886812",
+  "https://www.mydealz.de/deals/globus-markthalle-50-auf-alle-susswaren-adventskalender-lindt-pringels-milka-usw-2886651",
+  "https://www.mydealz.de/deals/one-piece-chopper-72-pluschfigur-25-cm-von-sakami-amazon-prime-2880282",
+  "https://www.mydealz.de/deals/smyths-toys-cbx-by-cybex-pallas-b-i-size-kindersitz-76-150-cm-fangkorper-isofix-schwarz-fur-12999-eur-inkl-versand-2885691",
+  "https://www.mydealz.de/deals/cada-master-c61506w-mercedes-amg-one-patagonien-rot-18-klemmbausteine-3383-teile-modellfahrzeug-2886181",
+  "https://www.mydealz.de/deals/rorys-story-cubes-classic-refresh-von-asmodee-kreatives-erzahl-wurfelspiel-fur-1-spieler-ab-6-jahren-ca-20-minuten-9-wurfel-prime-2886287",
+  "https://www.mydealz.de/deals/ugreen-revodok-pro-3121-usb-c-dock-12-in-1-2x-hdmi-4k-at-60hz-dp-4k-at-120hz-2x-usb-c-10gbits-100w-pd-gbit-lan-sdtf-170mbs-40cm-kabel-2836094",
+  "https://www.mydealz.de/deals/tonies-clever-tonie-geolino-4er-set-193min-spielzeit-2886733",
+  "https://www.mydealz.de/deals/hp-hyperx-cloud-iii-kopfhorer-headset-53mm-treiber-dts-headphonex-abnehmbares-mikrofon-aluminiumrahmen-2873907",
+  "https://www.mydealz.de/deals/razer-huntsman-v3-pro-mini-gaming-tastatur-60-format-mit-analog-optical-switches-snap-tap-rapid-trigger-pbt-keycaps-2886150",
+  "https://www.mydealz.de/deals/valheim-2886218",
+  "https://www.mydealz.de/deals/penny-app-ferrero-nutella-nuss-nugat-creme-825-g-2885675",
+  "https://www.mydealz.de/deals/edeka-kolln-klutenzarte-oder-kernig-haferflocken-mit-app-079eur-2886233",
+  "https://www.mydealz.de/deals/henglein-frischer-pizzateig-xxl-fur-099-eur-bei-kaufland-2886311",
+  "https://www.mydealz.de/deals/rennrad-cervelo-caledonia-5-sram-red-axs-five-black-2886719",
+  "https://www.mydealz.de/deals/apple-macbook-zubehor-anker-547-usb-c-hub-7-in-2-4k-hdmi-100w-pd-2x-usb-a-sdmicrosd-neupreis-2846-eur-refurbished-anker-outlet-2884074",
+  "https://www.mydealz.de/deals/mcdonalds-app-cafe-small-espresso-small-oder-cappuccino-small-gratis-nur-heute-2886529",
+  "https://www.mydealz.de/deals/cb-nuki-smart-ultra-inkl-keypad-2-nfc-weissschwarz-2886517",
+  "https://www.mydealz.de/deals/iamstudent-20-auf-wahlweise-smart-lock-go-smart-lock-pro-oder-smart-lock-ultra-2886479",
+  "https://www.mydealz.de/deals/lexware-office-xl-365-tage-lizenz-esd-ehemals-lexoffice-fur-24999-eur-inkl-mwst-bei-mediamarkt-2886646"
  ]
 }
