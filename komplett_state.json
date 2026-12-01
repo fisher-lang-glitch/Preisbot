@@ -2,13 +2,13 @@
  "teile": {
   "Ryzen 7 9800X3D": {
    "verlauf": {
-    "2026-12-01": 370.08
+    "2026-12-01": 369.08
    },
    "gestern": null,
-   "preis": 370.08,
+   "preis": 369.08,
    "link": "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de",
-   "tiefst": 370.08,
-   "zeit": "01.12. 15:32"
+   "tiefst": 369.08,
+   "zeit": "01.12. 18:10"
   },
   "MSI MAG B850 Tomahawk MAX WIFI": {
    "verlauf": {
@@ -48,7 +48,7 @@
    "preis": 97.0,
    "link": "https://geizhals.at/be-quiet-pure-power-12-850w-atx-3-1-bp004eu-a3346932.html?hloc=at&hloc=de",
    "tiefst": 97.0,
-   "zeit": "01.12. 15:34"
+   "zeit": "01.12. 18:13"
   },
   "Arctic Liquid Freezer III Pro 360": {
    "verlauf": {
@@ -58,7 +58,7 @@
    "preis": 75.53,
    "link": "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-a-rgb-schwarz-acfre00184a-a3455390.html?hloc=at&hloc=de",
    "tiefst": 74.9,
-   "zeit": "01.12. 15:35"
+   "zeit": "01.12. 18:13"
   },
   "Fractal Design North TG Dark": {
    "verlauf": {
@@ -68,7 +68,7 @@
    "preis": 129.0,
    "link": "https://geizhals.at/fractal-design-north-charcoal-black-tg-dark-fd-c-nor1c-02-a2861682.html?hloc=at&hloc=de",
    "tiefst": 129.0,
-   "zeit": "01.12. 15:35"
+   "zeit": "01.12. 18:13"
   },
   "RX 9070 (ASRock/ASUS)": {
    "verlauf": {
@@ -98,7 +98,7 @@
    "preis": 174.99,
    "link": "https://geizhals.at/asus-tuf-gaming-b850-plus-wifi-90mb1j30-m0eay0-a3381526.html?hloc=at&hloc=de",
    "tiefst": 174.99,
-   "zeit": "01.12. 15:32"
+   "zeit": "01.12. 18:11"
   },
   "32 GB (2×16) DDR5-6000 CL30, 7 Kits": {
    "verlauf": {
@@ -125,10 +125,10 @@
     "2026-12-01": 824.06
    },
    "gestern": null,
-   "preis": 848.99,
-   "link": "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de",
+   "preis": 859.9,
+   "link": "https://geizhals.at/asus-radeon-rx-9070-v191865.html?hloc=at&hloc=de",
    "tiefst": 824.06,
-   "zeit": "01.12. 15:36"
+   "zeit": "01.12. 18:14"
   },
   "RX 9070 XT (alle gelisteten)": {
    "verlauf": {
@@ -145,10 +145,10 @@
     "2026-12-01": 535.9
    },
    "gestern": null,
-   "preis": 535.9,
+   "preis": 535.92,
    "link": "https://geizhals.at/patriot-viper-venom-rgb-dimm-32gb-pvv532g600c30k-a3204206.html?hloc=at&hloc=de",
    "tiefst": 535.9,
-   "zeit": "01.12. 15:34"
+   "zeit": "01.12. 18:12"
   },
   "1 TB M.2 PCIe 4.0 (5 Modelle)": {
    "verlauf": {
@@ -158,7 +158,7 @@
    "preis": 191.5,
    "link": "https://geizhals.at/western-digital-wd-black-sn7100-nvme-ssd-1tb-wds100t4x0e-00cja0-a3372709.html?hloc=at&hloc=de",
    "tiefst": 191.5,
-   "zeit": "01.12. 15:34"
+   "zeit": "01.12. 18:13"
   },
   "Arctic LF III 360 (Wasser) / Peerless Assassin 120 SE (Luft)": {
    "verlauf": {
@@ -182,19 +182,19 @@
   },
   "RX 9070 XT (alle Hersteller)": {
    "verlauf": {
-    "2026-12-01": 984.9
+    "2026-12-01": 980.07
    },
    "gestern": null,
-   "preis": 984.9,
+   "preis": 980.07,
    "link": "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de",
-   "tiefst": 984.9,
-   "zeit": "01.12. 15:36"
+   "tiefst": 980.07,
+   "zeit": "01.12. 18:15"
   }
  },
  "gemeldet": {},
  "letzte_uebersicht": "2026-12-01",
  "tiefst_gesamt": {
   "RX 9070": 2400.31,
-  "RX 9070 XT": 2558.27
+  "RX 9070 XT": 2553.09
  }
 }
