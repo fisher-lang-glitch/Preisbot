@@ -1,0 +1,173 @@
+"""Deal-Kanal-Bot: oeffentlicher Telegram-Kanal mit geprueften Gaming-Hardware-Deals.
+
+Getrennt vom privaten Bot. Postet nur, wenn ein Preis ein echter Tiefstwert ist
+(gemessen am eigenen Preisverlauf), nicht bei Schein-Rabatten.
+
+Telegram-Ziel:
+  KANAL_TOKEN + KANAL_ID gesetzt  -> Posts gehen in den oeffentlichen Kanal
+  sonst                           -> Vorschau an den privaten Chat (TELEGRAM_TOKEN/CHAT_ID)
+"""
+import html
+import os
+import statistics
+import time
+from datetime import timedelta
+
+import requests
+
+from dealbot import euro, jetzt_wien, laden, seite_lesen, speichern
+
+CONFIG = "dealkanal_config.json"
+STATE = "dealkanal_state.json"
+MODUS = os.environ.get("BOT_MODUS", "normal").strip().lower()
+
+KANAL_TOKEN = os.environ.get("KANAL_TOKEN", "").strip()
+KANAL_ID = os.environ.get("KANAL_ID", "").strip()
+PRIV_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
+PRIV_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+LIVE = bool(KANAL_TOKEN and KANAL_ID)
+
+
+def senden(text, privat=False):
+    if privat or not LIVE:
+        token, chat = PRIV_TOKEN, PRIV_ID
+        if not privat:
+            text = "🧪 <i>Vorschau – so würde der Kanal-Post aussehen:</i>\n\n" + text
+    else:
+        token, chat = KANAL_TOKEN, KANAL_ID
+    if not token or not chat:
+        print("[Telegram aus]\n" + text)
+        return False
+    try:
+        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", data={
+            "chat_id": chat, "text": text, "parse_mode": "HTML",
+            "disable_web_page_preview": "true"}, timeout=20)
+        if r.status_code != 200:
+            print(f"[Telegram] {r.status_code}: {r.text[:200]}")
+        return r.status_code == 200
+    except requests.RequestException as e:
+        print(f"[Telegram] Fehler: {e}")
+        return False
+
+
+def prozent(a, b):
+    return (a / b - 1) * 100
+
+
+def lesen(produkt, pause, sperre):
+    bester, link, fehler = None, None, None
+    for u in produkt["urls"]:
+        if sperre[0] >= 2:
+            return None, None, "pausiert (Geizhals bremst)"
+        p, err, war_429 = seite_lesen(u, produkt.get("muss_enthalten"))
+        sperre[0] = sperre[0] + 1 if war_429 else 0
+        print(f"    {'ok ' if not err else 'ERR'} {p if not err else err} | {u.split('?')[0][-60:]}")
+        time.sleep(pause)
+        if err:
+            fehler = fehler or err
+        elif bester is None or p < bester:
+            bester, link = p, u
+    return bester, link, (None if bester else fehler or "kein Preis")
+
+
+def main():
+    cfg = laden(CONFIG, {})
+    st = laden(STATE, {"verlauf": {}, "gepostet": {}, "naechstes": 0,
+                       "tagesbericht": "", "letzter_preis": {}})
+    jetzt = jetzt_wien()
+    heute = jetzt.strftime("%Y-%m-%d")
+    produkte = cfg["produkte"]
+    pause = cfg.get("pause_sekunden", 8)
+
+    # Rotation: pro Lauf nur einen Teil der Produkte lesen (schont Geizhals)
+    n = cfg.get("produkte_pro_lauf", len(produkte))
+    start = st.get("naechstes", 0) % len(produkte)
+    auswahl = [produkte[(start + i) % len(produkte)] for i in range(min(n, len(produkte)))]
+    if MODUS in ("status", "test"):
+        auswahl = produkte
+    st["naechstes"] = (start + len(auswahl)) % len(produkte)
+
+    sperre = [0]
+    posts, fehler = [], []
+    darf_posten = cfg["posten_von"] <= jetzt.hour < cfg["posten_bis"]
+    for pr in auswahl:
+        name = pr["name"]
+        print(f"  {name}")
+        preis, link, err = lesen(pr, pause, sperre)
+        if err:
+            fehler.append(f"{name}: {err}")
+            continue
+        st["letzter_preis"][name] = preis
+        v = st["verlauf"].setdefault(name, {})
+        frueher = {d: p for d, p in v.items() if d != heute}
+        v[heute] = round(min(preis, v.get(heute, preis)), 2)
+
+        # nur die letzten 30 Tage zum Vergleich
+        grenze = (jetzt - timedelta(days=30)).strftime("%Y-%m-%d")
+        werte = [p for d, p in sorted(frueher.items()) if d >= grenze]
+        if len(werte) < cfg["mindest_tage_verlauf"]:
+            continue
+        tief30, schnitt = min(werte), statistics.median(werte)
+        ist_tief = preis <= tief30 * (1 - cfg["neues_tief_ab_prozent"] / 100)
+        unter_schnitt = prozent(preis, schnitt) <= -cfg["unter_schnitt_ab_prozent"]
+        if not (ist_tief and unter_schnitt):
+            continue
+
+        alt = st["gepostet"].get(name)
+        if alt and preis > alt["preis"] * (1 - cfg["erneut_posten_ab_prozent"] / 100):
+            continue  # schon gepostet, nicht genug billiger
+        if not darf_posten:
+            continue  # nachts nicht posten; der naechste Lauf findet den Deal erneut
+
+        zeilen = [
+            f"🔥 <b>{html.escape(name)}</b> – <b>{euro(preis)}</b>",
+            f"📉 Tiefster Preis seit 30 Tagen (vorher {euro(tief30)}, üblich {euro(schnitt)}, "
+            f"{prozent(preis, schnitt):+.0f} %)",
+        ]
+        if pr.get("uvp"):
+            zeilen.append(f"🏷️ UVP {euro(pr['uvp'])} ({prozent(preis, pr['uvp']):+.0f} %)")
+        zeilen.append(f"🔗 <a href=\"{html.escape(link)}\">Alle Angebote im Preisvergleich</a>")
+        zeilen.append(f"#{pr['kategorie'].replace(' ', '')}")
+        posts.append("\n".join(zeilen))
+        st["gepostet"][name] = {"preis": preis, "datum": heute}
+
+    for p in posts:
+        senden(p + "\n\n" + cfg["fusszeile"])
+        time.sleep(2)
+
+    # Tagesbericht: Marktlage aller Produkte (einmal am Abend)
+    bericht_faellig = jetzt.hour >= cfg["tagesbericht_um"] and st.get("tagesbericht") != heute
+    if bericht_faellig or MODUS in ("status", "test"):
+        gestern = (jetzt - timedelta(days=1)).strftime("%Y-%m-%d")
+        gruppen = {}
+        for pr in produkte:
+            p = st["letzter_preis"].get(pr["name"])
+            if not p:
+                continue
+            v = st["verlauf"].get(pr["name"], {})
+            trend = ""
+            if gestern in v:
+                d = prozent(p, v[gestern])
+                trend = " ▲" if d > 0.5 else (" ▼" if d < -0.5 else " ＝")
+            uvp = f" (UVP {euro(pr['uvp'])})" if pr.get("uvp") else ""
+            gruppen.setdefault(pr["kategorie"], []).append(
+                f"• {html.escape(pr['name'])}: {euro(p)}{trend}{uvp}")
+        if gruppen:
+            text = f"📊 <b>Marktlage {jetzt.strftime('%d.%m.')}</b> – günstigster Preis je Produkt\n"
+            for k, z in gruppen.items():
+                text += f"\n<b>{html.escape(k)}</b>\n" + "\n".join(z) + "\n"
+            text += "\n▲▼ = gegenüber gestern\n\n" + cfg["fusszeile"]
+            senden(text)
+        if bericht_faellig:
+            st["tagesbericht"] = heute
+
+    if fehler:
+        print("Fehler:", fehler)
+        if MODUS in ("status", "test"):
+            senden("⚠️ Deal-Kanal: nicht lesbar\n" + "\n".join(f"• {html.escape(f)}" for f in fehler),
+                   privat=True)
+    speichern(STATE, st)
+
+
+if __name__ == "__main__":
+    main()

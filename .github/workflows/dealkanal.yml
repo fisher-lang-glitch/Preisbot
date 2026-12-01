@@ -1,0 +1,54 @@
+name: Deal-Kanal
+
+on:
+  schedule:
+    - cron: "53 * * * *"   # stuendlich, 8 Produkte pro Lauf
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "normal / test (Testnachricht) / status (Uebersicht jetzt schicken)"
+        required: false
+        default: "status"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: geizhals   # nie gleichzeitig mit den anderen Bots auf Geizhals
+  cancel-in-progress: false
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhaengigkeiten
+        run: pip install requests
+
+      - name: Deals pruefen
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          KANAL_TOKEN: ${{ secrets.KANAL_TOKEN }}
+          KANAL_ID: ${{ secrets.KANAL_ID }}
+          BOT_MODUS: ${{ github.event.inputs.modus || 'normal' }}
+        run: python dealkanal.py
+
+      - name: Stand speichern
+        run: |
+          git config user.name "dealkanal"
+          git config user.email "dealkanal@users.noreply.github.com"
+          git add dealkanal_state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Deal-Kanal: Stand aktualisiert"
+          for i in 1 2 3; do
+            git pull --rebase -q && git push && exit 0
+            sleep 5
+          done
+          echo "Push uebersprungen"
