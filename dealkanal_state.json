@@ -25,10 +25,10 @@
    "2026-12-01": 191.5
   },
   "Samsung 990 PRO 2 TB": {
-   "2026-12-01": 440.86
+   "2026-12-01": 440.8
   },
   "PS5 Pro": {
-   "2026-12-01": 1879.0
+   "2026-12-01": 1878.99
   },
   "PS5 Digital": {
    "2026-12-01": 829.0
@@ -74,7 +74,7 @@
   }
  },
  "gepostet": {},
- "naechstes": 6,
+ "naechstes": 15,
  "tagesbericht": "2026-12-01",
  "letzter_preis": {
   "RTX 5070": 1027.93,
@@ -82,11 +82,11 @@
   "RX 9070": 859.9,
   "RX 9070 XT": 980.07,
   "Ryzen 7 9800X3D": 369.08,
-  "Ryzen 7 7800X3D": 291.43,
-  "32 GB DDR5-6000 Kit (günstigstes)": 535.9,
+  "Ryzen 7 7800X3D": 298.0,
+  "32 GB DDR5-6000 Kit (günstigstes)": 535.92,
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 191.5,
-  "Samsung 990 PRO 2 TB": 440.86,
-  "PS5 Pro": 1879.0,
+  "Samsung 990 PRO 2 TB": 440.8,
+  "PS5 Pro": 1878.99,
   "PS5 Digital": 829.0,
   "PS5 mit Laufwerk": 929.0,
   "Switch 2": 469.0,
@@ -335,7 +335,40 @@
   "https://www.mydealz.de/deals/shoop-x-etoro-110eur-cashback-auf-etoro-kontoeroffnung-fur-neukunden-mind-500eur-einzahlung-1-trade-erforderlich-2886979",
   "https://www.mydealz.de/deals/edeka-frosta-pfannengerichte-versch-sorten-je-400g-500g-fur-229eur-0712-1212-229eur-mit-der-edeka-app-sonst-249eur-2887003",
   "https://www.mydealz.de/deals/uptrip-auch-in-dezember-wochentlich-eine-karte-2887072",
-  "https://www.mydealz.de/deals/weinheim-kostenlos-bus-fahren-an-adventssamstagen-lokal-2887082"
+  "https://www.mydealz.de/deals/weinheim-kostenlos-bus-fahren-an-adventssamstagen-lokal-2887082",
+  "https://www.preisjaeger.at/gutschein/hofer-reisen-bis-zu-150eur-fruhbucher-gutschein-373842",
+  "https://www.preisjaeger.at/gutschein/thalia-20-auf-spielwaren-vom-0312-0612-373841",
+  "https://www.preisjaeger.at/deals/schmidt-spiele-classic-line-mensch-argere-dich-nicht-mit-extra-grossen-spielfiguren-mit-versand-ohne-eile-1257eur-373835",
+  "https://www.mydealz.de/deals/globus-chio-chips-verschiedene-sorten-2887257",
+  "https://www.mydealz.de/deals/catan-das-spiel-basisspiel-prime-2887197",
+  "https://www.mydealz.de/deals/mediamarktsaturn-abholung-little-nightmares-iii-ps5-fur-1799-eur-2887165",
+  "https://www.mydealz.de/deals/prime-nong-shim-instant-nudeln-shin-ramyun-120g-4x-spar-abo-a-064eur-moglich-2887160",
+  "https://www.mydealz.de/deals/der-polarexpress-399eur-uhd-digital-weihnachtsfilm-apple-tv-amazon-video-rakuten-tv-youtube-store-2887253",
+  "https://www.mydealz.de/deals/phantasialand-hotels-black-deal-2-pers-fruhstuck-ab-11815eur-5908eur-pp-dezjan-sommer-27-2887249",
+  "https://www.mydealz.de/deals/1-fc-nurnberg-3-fur-2-tickets-sudkurve-55-eur-statt-93-eur-2bundesliga-heimspiel-gegen-vfl-bochum-2887260",
+  "https://www.mydealz.de/deals/nike-air-jordan-1-low-se-fur-50eur-statt-13999-eur-snipes-2875532",
+  "https://www.mydealz.de/deals/8-fur-6-div-pla-pla-petg-3d-druck-filament-bei-joybuy-2887254",
+  "https://www.mydealz.de/deals/iniu-zigarettenanzunder-60w-auto-kfz-ladegerat-mit-1m-100w-usb-c-kable-prime-versand-ohne-eile-2887269",
+  "https://www.mydealz.de/deals/gunstiger-lokaler-anbieter-im-ruhrgebiet-ohne-bonus-2886996",
+  "https://www.mydealz.de/deals/killing-zoe-original-motion-picture-soundtrack-tomandandy-limited-numbered-flaming-vinyl-2887063",
+  "https://www.mydealz.de/deals/2-cent-rabatt-pro-liter-kraftstoff-bei-star-orlen-mit-der-tankstar-app-2887243",
+  "https://www.mydealz.de/deals/norisbank-top-girokonto-ab-heute-bedingungslos-kostenlos-fur-neukunden-2887259",
+  "https://www.mydealz.de/deals/brettspiel-age-of-innovation-1-5-spieler-2887232",
+  "https://www.mydealz.de/deals/laphroaig-10years-single-malt-whisky-2887194",
+  "https://www.mydealz.de/deals/bbva-girokonto-tagesgeld-90eur-exklusivbonus-uber-check24-375-zinsen-fur-6-monate-375-cashback-auf-kartentransaktionen-2879321",
+  "https://www.mydealz.de/deals/itchio-fathers-day-pc-kostenlos-psycho-horror-mit-86-positiven-steam-bewertungen-2887209",
+  "https://www.mydealz.de/deals/aldi-reisen-22-tage-agypten-4-sterne-hotel-2879971",
+  "https://www.mydealz.de/deals/stadtetrip-im-designhotel-ab-1-un-penck-hotel-dresden-inkl-fruhstuck-ab-73eur-fur-2-personen-2887035",
+  "https://www.mydealz.de/deals/12544eur-eff-ninja-nc302eu-creami-eismaschine-7-in-1-funktionen-800-w-473-ml-schussel-6-cashback-2887069",
+  "https://www.mydealz.de/deals/action-battletron-bluetooth-gamingcontroller-nintendo-switch-ps4-pc-dualsense-optik-mit-back-buttons-gyroskop-ab-0912-2887137",
+  "https://www.mydealz.de/deals/vst-bloom-palette-object-lite-von-excite-audio-kostenlos-mit-gutscheincode-2887031",
+  "https://www.mydealz.de/deals/rossmann-2x-ariel-waschmittel-fur-1528-eur-ab-015-eur-pro-wl-dank-3-eur-sofortrabatt-10-app-gutschein-2887042",
+  "https://www.mydealz.de/deals/ninja-autobarista-pro-ae1052eu-kaffeevollautomat-refurbished-sehr-gut-fur-40598-eur-bei-back-market-2880696",
+  "https://www.mydealz.de/deals/yogscast-jingle-jam-2026-19-steam-keys-fur-den-guten-zweck-ua-monster-train-2-neva-necesse-lens-island-the-roottrees-are-dead-2887129",
+  "https://www.mydealz.de/deals/ultimate-wizarding-bundle-hogwarts-legacy-deluxe-ed-quidditch-champions-harry-potter-ps4ps5-digital-warner-bros-at-ps-store-2887094",
+  "https://www.mydealz.de/deals/lego-star-wars-princess-leia-boushh-helm-75351-fur-4455-euro-eol-seit-122024-ebay-2887207",
+  "https://www.mydealz.de/deals/makita-vr004cz-akku-betonverdichter-kranplatze-mussen-verdichtet-sein-2887131",
+  "https://www.mydealz.de/deals/bundle-corsair-clipper-pro-mini-60-gaming-tastatur-mit-hall-effect-flashtop-socd-keyboard-protector-case-de-qwertz-kabelgebunden-2887054"
  ],
  "whatsapp": "2026-12-01"
 }
