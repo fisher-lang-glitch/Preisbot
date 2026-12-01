@@ -41,8 +41,9 @@ def _produkte(obj):
     """Sucht in beliebigem JSON alle Objekte, die wie ein dm-Produkt aussehen."""
     gefunden = []
     if isinstance(obj, dict):
-        if ("gtin" in obj or "dan" in obj) and any(k in obj for k in ("price", "title", "name")):
+        if ("gtin" in obj or "dan" in obj) and isinstance(obj.get("title"), str):
             gefunden.append(obj)
+            return gefunden
         for v in obj.values():
             gefunden += _produkte(v)
     elif isinstance(obj, list):
@@ -52,6 +53,10 @@ def _produkte(obj):
 
 
 def _preis(p):
+    try:
+        return float(p["tileData"]["price"]["price"]["current"]["value"].replace("€", "").replace(",", ".").strip())
+    except (KeyError, TypeError, ValueError, AttributeError):
+        pass
     pr = p.get("price")
     for kandidat in (pr, (pr or {}).get("value") if isinstance(pr, dict) else None,
                      (pr or {}).get("current") if isinstance(pr, dict) else None,
@@ -101,7 +106,8 @@ def dm_suche(land, query, debug):
         prod = _produkte(daten)
         if debug and prod:
             print(f"  [{land}] Beispiel-Schluessel: {sorted(prod[0].keys())[:30]}")
-            print(f"  [{land}] Beispiel: {json.dumps(prod[0], ensure_ascii=False)[:600]}")
+            for p in prod:
+                print(f"  [{land}] VOLL: {json.dumps(p, ensure_ascii=False)[:4000]}")
         if prod:
             return prod, None
         letzte_fehler.append("keine Produkte im JSON")
