@@ -15,7 +15,7 @@ from datetime import timedelta
 
 import requests
 
-from dealbot import euro, jetzt_wien, laden, seite_lesen, speichern
+from dealbot import euro, jetzt_wien, laden, rss_lesen, seite_lesen, speichern
 
 CONFIG = "dealkanal_config.json"
 STATE = "dealkanal_state.json"
@@ -126,10 +126,40 @@ def main():
         ]
         if pr.get("uvp"):
             zeilen.append(f"🏷️ UVP {euro(pr['uvp'])} ({prozent(preis, pr['uvp']):+.0f} %)")
+        else:
+            zeilen.append("🏷️ UVP: keine einheitliche (Sammelprodukt mehrerer Marken)")
         zeilen.append(f"🔗 <a href=\"{html.escape(link)}\">Alle Angebote im Preisvergleich</a>")
         zeilen.append(f"#{pr['kategorie'].replace(' ', '')}")
         posts.append("\n".join(zeilen))
         st["gepostet"][name] = {"preis": preis, "datum": heute}
+
+    # Zweite Quelle: Community-Deals (Preisjaeger/mydealz), nur Technik
+    fcfg = cfg.get("feeds", {})
+    gesehen = st.setdefault("feed_gesehen", [])
+    erster_lauf = not gesehen
+    neue = []
+    for url in fcfg.get("urls", []):
+        deals, err = rss_lesen(url)
+        if err:
+            fehler.append(f"Feed {url.split('/')[2]}: {err}")
+            continue
+        quelle = "Preisjäger" if "preisjaeger" in url else "mydealz"
+        for d in deals:
+            if d["guid"] in gesehen:
+                continue
+            gesehen.append(d["guid"])
+            t = d["titel"].lower()
+            if not any(w in t for w in fcfg["stichwoerter"]) or any(w in t for w in fcfg["ausschliessen"]):
+                continue
+            neue.append((d, quelle))
+    st["feed_gesehen"] = gesehen[-800:]
+    if not erster_lauf and darf_posten:
+        for d, quelle in neue[: fcfg.get("max_pro_lauf", 3)]:
+            preis = f"<b>{euro(d['preis'])}</b>" if d.get("preis") else "Preis siehe Deal"
+            bei = f" bei {html.escape(d['haendler'])}" if d.get("haendler") else ""
+            posts.append(f"⚡ <b>{html.escape(d['titel'])}</b>\n💶 {preis}{bei}\n"
+                         f"🏷️ UVP und Details im Deal\n"
+                         f"🔗 <a href=\"{html.escape(d['link'])}\">Zum Deal ({quelle}-Community)</a>\n#CommunityDeal")
 
     for p in posts:
         senden(p + "\n\n" + cfg["fusszeile"])
@@ -149,7 +179,7 @@ def main():
             if gestern in v:
                 d = prozent(p, v[gestern])
                 trend = " ▲" if d > 0.5 else (" ▼" if d < -0.5 else " ＝")
-            uvp = f" (UVP {euro(pr['uvp'])})" if pr.get("uvp") else ""
+            uvp = f" (UVP {euro(pr['uvp'])})" if pr.get("uvp") else " (UVP: Sammelprodukt)"
             gruppen.setdefault(pr["kategorie"], []).append(
                 f"• {html.escape(pr['name'])}: {euro(p)}{trend}{uvp}")
         if gruppen:
