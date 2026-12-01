@@ -102,13 +102,15 @@
     },
     {
       "teil": "Grafikkarte",
-      "name": "RX 9070 XT (alle gelisteten)",
+      "name": "RX 9070 XT (alle Hersteller)",
       "variante": "RX 9070 XT",
       "urls": [
-        "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de",
+        "https://geizhals.at/sapphire-radeon-rx-9070-xt-v191840.html?hloc=at&hloc=de",
+        "https://geizhals.at/xfx-radeon-rx-9070-xt-v191876.html?hloc=at&hloc=de",
+        "https://geizhals.at/asus-radeon-rx-9070-xt-v191864.html?hloc=at&hloc=de",
+        "https://geizhals.at/asrock-radeon-rx-9070-xt-v191853.html?hloc=at&hloc=de",
         "https://geizhals.at/powercolor-radeon-rx-9070-xt-v188670.html?hloc=at&hloc=de",
-        "https://geizhals.at/sapphire-pulse-radeon-rx-9070-xt-11348-03-20g-a3429991.html?hloc=at&hloc=de",
-        "https://geizhals.at/sapphire-pure-radeon-rx-9070-xt-11348-02-20g-a3429921.html?hloc=at&hloc=de"
+        "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de"
       ],
       "muss_enthalten": "9070 XT",
       "uvp": 689

@@ -135,7 +135,7 @@ def main():
 
     # Übersicht jeden Morgen (oder sofort im Status-Modus)
     jetzt = jetzt_wien()
-    if MODUS in ("status", "test") or (jetzt.hour == int(cfg.get("uebersicht_um", 8))
+    if MODUS in ("status", "test") or (jetzt.hour >= int(cfg.get("uebersicht_um", 8))
                                        and status["letzte_uebersicht"] != heute):
         if MODUS == "normal":
             status["letzte_uebersicht"] = heute

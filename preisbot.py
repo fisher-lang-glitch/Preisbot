@@ -338,7 +338,7 @@ def main():
     # einmal am Tag ein Lebenszeichen mit allen Preisen
     _, stunde = jetzt_wien()
     heute = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    if MODUS == "status" or (stunde == std_stunde and status.get("letzte_zusammenfassung") != heute):
+    if MODUS == "status" or (stunde >= std_stunde and status.get("letzte_zusammenfassung") != heute):
         text = "📋 <b>Preis-Bot – aktueller Stand</b>\n" + ("\n".join(zeilen) or "Keine Preise gelesen.")
         if fehler:
             text += "\n\n⚠️ <b>Nicht lesbar:</b>\n" + "\n".join(fehler)

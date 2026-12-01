@@ -18,20 +18,6 @@
       "uvp": 629
     },
     {
-      "name": "RX 9070 XT – Sapphire Pulse (Geizhals AT+DE)",
-      "url": "https://geizhals.at/sapphire-pulse-radeon-rx-9070-xt-11348-03-20g-a3429991.html?hloc=at&hloc=de",
-      "max_preis": 900,
-      "muss_enthalten": "9070 XT",
-      "uvp": 689
-    },
-    {
-      "name": "RX 9070 XT – Sapphire Pure (Geizhals AT+DE)",
-      "url": "https://geizhals.at/sapphire-pure-radeon-rx-9070-xt-11348-02-20g-a3429921.html?hloc=at&hloc=de",
-      "max_preis": 900,
-      "muss_enthalten": "9070 XT",
-      "uvp": 689
-    },
-    {
       "name": "RX 9070 – alle XFX-Modelle (Geizhals AT+DE)",
       "url": "https://geizhals.at/xfx-radeon-rx-9070-v191958.html?hloc=at&hloc=de",
       "max_preis": 800,
@@ -58,6 +44,34 @@
       "max_preis": 800,
       "muss_enthalten": "9070",
       "uvp": 629
+    },
+    {
+      "name": "RX 9070 XT – alle Sapphire-Modelle (Geizhals AT+DE)",
+      "url": "https://geizhals.at/sapphire-radeon-rx-9070-xt-v191840.html?hloc=at&hloc=de",
+      "max_preis": 900,
+      "muss_enthalten": "9070 XT",
+      "uvp": 689
+    },
+    {
+      "name": "RX 9070 XT – alle XFX-Modelle (Geizhals AT+DE)",
+      "url": "https://geizhals.at/xfx-radeon-rx-9070-xt-v191876.html?hloc=at&hloc=de",
+      "max_preis": 900,
+      "muss_enthalten": "9070 XT",
+      "uvp": 689
+    },
+    {
+      "name": "RX 9070 XT – alle ASUS-Modelle (Geizhals AT+DE)",
+      "url": "https://geizhals.at/asus-radeon-rx-9070-xt-v191864.html?hloc=at&hloc=de",
+      "max_preis": 900,
+      "muss_enthalten": "9070 XT",
+      "uvp": 689
+    },
+    {
+      "name": "RX 9070 XT – alle ASRock-Modelle (Geizhals AT+DE)",
+      "url": "https://geizhals.at/asrock-radeon-rx-9070-xt-v191853.html?hloc=at&hloc=de",
+      "max_preis": 900,
+      "muss_enthalten": "9070 XT",
+      "uvp": 689
     },
     {
       "name": "RX 9070 XT – alle PowerColor-Modelle (Geizhals AT+DE)",

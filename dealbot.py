@@ -488,7 +488,7 @@ def main():
     # 3) Zusammenfassungen
     jetzt = jetzt_wien()
     abend = cfg.get("abendbericht_um")
-    if (abend is not None and MODUS != "status" and jetzt.hour == abend
+    if (abend is not None and MODUS != "status" and jetzt.hour >= abend
             and status["letzter_abendbericht"] != heute):
         status["letzter_abendbericht"] = heute
         tag = status["tagebuch"].get(heute, {})
@@ -508,7 +508,7 @@ def main():
         if fehler:
             text += "\n\n⚠️ <b>Probleme:</b>\n" + "\n".join(fehler)
         telegram(text)
-    elif jetzt.hour == cfg.get("tagesmeldung_um", 8) and status["letzte_tagesmeldung"] != heute:
+    elif jetzt.hour >= cfg.get("tagesmeldung_um", 8) and status["letzte_tagesmeldung"] != heute:
         status["letzte_tagesmeldung"] = heute
         gestern = (jetzt - timedelta(days=1)).strftime("%Y-%m-%d")
         neu = [z for z in tabelle_lesen() if z["zeit"][:10] in (gestern, heute)]
@@ -521,7 +521,7 @@ def main():
             telegram(text)
         if fehler and len(fehler) >= max(3, len(liste) // 2):
             telegram(f"{TITEL}\n⚠️ Viele Seiten nicht lesbar:\n" + "\n".join(fehler[:10]))
-    if (jetzt.weekday() == 0 and jetzt.hour == cfg.get("tagesmeldung_um", 8)
+    if (jetzt.weekday() == 0 and jetzt.hour >= cfg.get("tagesmeldung_um", 8)
             and status["letzte_wochenmeldung"] != heute and MODUS != "status"):
         status["letzte_wochenmeldung"] = heute
         woche = (jetzt - timedelta(days=7)).strftime("%Y-%m-%d")
