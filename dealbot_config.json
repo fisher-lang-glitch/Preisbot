@@ -1,86 +1,213 @@
 {
   "_hinweis": "Einstellungen für den Wiederverkauf-Bot. Beträge in Euro. Gebühren als Anteil (0.07 = 7 %).",
-
   "loggen_ab_euro": 15,
   "loggen_ab_prozent": 10,
   "telegram_ab_euro": 40,
   "neu_melden_ab_euro_billiger": 10,
-
-  "verkaufspreis_faktor": 0.90,
+  "verkaufspreis_faktor": 0.9,
   "_verkaufspreis_hinweis": "Privatkäufer auf willhaben/eBay zahlen für Neuware etwa 90 % vom günstigsten Händlerpreis (keine Händlergarantie, kein Rückgaberecht).",
   "vergleich_tage": 7,
   "_vergleich_hinweis": "Üblicher Preis = Median der Tagestiefstpreise der letzten 7 Tage. Kurz, weil RAM, Grafikkarten und Konsolen gerade schnell teurer werden.",
   "mindestens_anteil_vom_marktwert": 0.4,
-
   "seiten_pro_lauf": 10,
   "pause_sekunden": 8,
   "_geizhals_hinweis": "Pro Lauf (alle 30 Minuten) werden nur etwa 10 Geizhals-Seiten gelesen, reihum. So kommt jedes Produkt ungefähr stündlich dran und Geizhals bremst nicht (Fehler 429). Die Deal-Seiten werden jedes Mal gelesen.",
-
   "immer_de_zuschlag": true,
   "d_a_packs_euro": 2.5,
   "_d_a_packs_hinweis": "Standardwert für Kategorien ohne eigenen Wert. Tarif Kiefersfelden (Stand 01.04.2026): bis 10 kg und 80 L 2,50 €, 81–140 L 3,00 €, 141–190 L 3,75 €, 191–240 L 4,50 €; bis 20 kg ab 2,70 €; bis 30 kg ab 3,30 €.",
-
   "tagesmeldung_um": 8,
   "abendbericht_um": 20,
   "_abendbericht_hinweis": "Jeden Abend ein Bericht mit allen Preisen und den Deals des Tages, auch die ohne Gewinn. Zum Abschalten null eintragen.",
-
   "kategorien": {
     "_hinweis": "d_a_packs_euro = Abholung Kiefersfelden für die typische Paketgröße. einkauf_versand_euro = Versand vom Shop zu uns (Geizhals zeigt den Preis ohne Versand). versand_euro = unser Versand an eBay-Käufer inkl. Karton.",
-    "Konsolen":        {"ebay_gebuehr": 0.07, "versand_euro": 9, "einkauf_versand_euro": 5, "d_a_packs_euro": 2.5},
-    "Grafikkarten":    {"ebay_gebuehr": 0.07, "versand_euro": 9, "einkauf_versand_euro": 5, "d_a_packs_euro": 2.5},
-    "Arbeitsspeicher": {"ebay_gebuehr": 0.07, "versand_euro": 5, "einkauf_versand_euro": 4, "d_a_packs_euro": 2.5},
-    "Audio/VR":        {"ebay_gebuehr": 0.07, "versand_euro": 6, "einkauf_versand_euro": 4, "d_a_packs_euro": 2.5}
+    "Konsolen": {
+      "ebay_gebuehr": 0.07,
+      "versand_euro": 9,
+      "einkauf_versand_euro": 5,
+      "d_a_packs_euro": 2.5
+    },
+    "Grafikkarten": {
+      "ebay_gebuehr": 0.07,
+      "versand_euro": 9,
+      "einkauf_versand_euro": 5,
+      "d_a_packs_euro": 2.5
+    },
+    "Arbeitsspeicher": {
+      "ebay_gebuehr": 0.07,
+      "versand_euro": 5,
+      "einkauf_versand_euro": 4,
+      "d_a_packs_euro": 2.5
+    },
+    "Audio/VR": {
+      "ebay_gebuehr": 0.07,
+      "versand_euro": 6,
+      "einkauf_versand_euro": 4,
+      "d_a_packs_euro": 2.5
+    }
   },
-
   "deal_feeds": [
     "https://www.preisjaeger.at/rss/hot",
     "https://www.mydealz.de/rss/hot"
   ],
-
   "beobachtungsliste": [
     {
       "name": "PS5 Pro",
       "kategorie": "Konsolen",
-      "urls": ["https://geizhals.at/sony-playstation-5-pro-a3298140.html?hloc=at&hloc=de"],
+      "urls": [
+        "https://geizhals.at/sony-playstation-5-pro-a3298140.html?hloc=at&hloc=de"
+      ],
       "muss_enthalten": "5 Pro",
-      "suchwoerter": ["ps5 pro", "playstation 5 pro", "playstation®5 pro"],
-      "ausschliessen": ["controller", "spiel", "hülle", "cover", "ständer", "ladestation", "headset", "für ps5", "(ps5)", "(playstation 5)", "festplatte", "ssd", "laufwerk", "b-ware", "gebraucht", "refurbished"],
-      "mindestens_anteil": 0.6
+      "suchwoerter": [
+        "ps5 pro",
+        "playstation 5 pro",
+        "playstation®5 pro"
+      ],
+      "ausschliessen": [
+        "controller",
+        "spiel",
+        "hülle",
+        "cover",
+        "ständer",
+        "ladestation",
+        "headset",
+        "für ps5",
+        "(ps5)",
+        "(playstation 5)",
+        "festplatte",
+        "ssd",
+        "laufwerk",
+        "b-ware",
+        "gebraucht",
+        "refurbished"
+      ],
+      "mindestens_anteil": 0.6,
+      "uvp": 899.99
     },
     {
       "name": "PS5 Digital",
       "kategorie": "Konsolen",
-      "urls": ["https://geizhals.at/sony-playstation-5-slim-digital-edition-a3607040.html?hloc=at&hloc=de"],
+      "urls": [
+        "https://geizhals.at/sony-playstation-5-slim-digital-edition-a3607040.html?hloc=at&hloc=de"
+      ],
       "muss_enthalten": "Digital",
-      "suchwoerter": ["ps5+digital", "playstation 5+digital", "playstation®5+digital"],
-      "ausschliessen": ["ps5 pro", "playstation 5 pro", "controller", "spiel", "hülle", "cover", "ständer", "ladestation", "headset", "für ps5", "(ps5)", "(playstation 5)", "laufwerk", "tarif", "vertrag", "allnet", "b-ware", "gebraucht", "refurbished"],
-      "mindestens_anteil": 0.6
+      "suchwoerter": [
+        "ps5+digital",
+        "playstation 5+digital",
+        "playstation®5+digital"
+      ],
+      "ausschliessen": [
+        "ps5 pro",
+        "playstation 5 pro",
+        "controller",
+        "spiel",
+        "hülle",
+        "cover",
+        "ständer",
+        "ladestation",
+        "headset",
+        "für ps5",
+        "(ps5)",
+        "(playstation 5)",
+        "laufwerk",
+        "tarif",
+        "vertrag",
+        "allnet",
+        "b-ware",
+        "gebraucht",
+        "refurbished"
+      ],
+      "mindestens_anteil": 0.6,
+      "uvp": 599.99
     },
     {
       "name": "PS5 mit Laufwerk",
       "kategorie": "Konsolen",
-      "urls": ["https://geizhals.at/sony-playstation-5-slim-a3039116.html?hloc=at&hloc=de"],
+      "urls": [
+        "https://geizhals.at/sony-playstation-5-slim-a3039116.html?hloc=at&hloc=de"
+      ],
       "muss_enthalten": "PlayStation 5",
-      "suchwoerter": ["ps5 slim+disc", "playstation 5 slim+disc", "ps5+mit laufwerk", "playstation 5+mit laufwerk", "playstation®5+1tb"],
-      "ausschliessen": ["ps5 pro", "playstation 5 pro", "digital", "controller", "spiel", "hülle", "für ps5", "(ps5)", "tarif", "vertrag", "allnet", "b-ware", "gebraucht", "refurbished"],
-      "mindestens_anteil": 0.6
+      "suchwoerter": [
+        "ps5 slim+disc",
+        "playstation 5 slim+disc",
+        "ps5+mit laufwerk",
+        "playstation 5+mit laufwerk",
+        "playstation®5+1tb"
+      ],
+      "ausschliessen": [
+        "ps5 pro",
+        "playstation 5 pro",
+        "digital",
+        "controller",
+        "spiel",
+        "hülle",
+        "für ps5",
+        "(ps5)",
+        "tarif",
+        "vertrag",
+        "allnet",
+        "b-ware",
+        "gebraucht",
+        "refurbished"
+      ],
+      "mindestens_anteil": 0.6,
+      "uvp": 649.99
     },
     {
       "name": "Switch 2",
       "kategorie": "Konsolen",
-      "urls": ["https://geizhals.at/nintendo-switch-2-a3461948.html?hloc=at&hloc=de"],
+      "urls": [
+        "https://geizhals.at/nintendo-switch-2-a3461948.html?hloc=at&hloc=de"
+      ],
       "muss_enthalten": "Switch 2",
-      "suchwoerter": ["switch 2+konsole", "nintendo switch 2"],
-      "ausschliessen": ["bundle", "mario kart", "pokémon", "pokemon", "zelda", "controller", "joy-con", "hülle", "tasche", "case", "für switch 2", "(switch 2)", "für nintendo switch 2", "kamera", "speicherkarte", "microsd", "dock", "schutzfolie", "b-ware", "gebraucht"],
-      "mindestens_anteil": 0.6
+      "suchwoerter": [
+        "switch 2+konsole",
+        "nintendo switch 2"
+      ],
+      "ausschliessen": [
+        "bundle",
+        "mario kart",
+        "pokémon",
+        "pokemon",
+        "zelda",
+        "controller",
+        "joy-con",
+        "hülle",
+        "tasche",
+        "case",
+        "für switch 2",
+        "(switch 2)",
+        "für nintendo switch 2",
+        "kamera",
+        "speicherkarte",
+        "microsd",
+        "dock",
+        "schutzfolie",
+        "b-ware",
+        "gebraucht"
+      ],
+      "mindestens_anteil": 0.6,
+      "uvp": 499.99
     },
     {
       "name": "Switch 2 + Mario Kart World",
       "kategorie": "Konsolen",
-      "urls": ["https://geizhals.at/nintendo-switch-2-mario-kart-world-bundle-a3462002.html?hloc=at&hloc=de"],
+      "urls": [
+        "https://geizhals.at/nintendo-switch-2-mario-kart-world-bundle-a3462002.html?hloc=at&hloc=de"
+      ],
       "muss_enthalten": "Mario Kart",
-      "suchwoerter": ["switch 2+mario kart"],
-      "ausschliessen": ["controller", "lenkrad", "hülle", "tasche", "(switch 2)", "für switch 2", "b-ware", "gebraucht"],
+      "suchwoerter": [
+        "switch 2+mario kart"
+      ],
+      "ausschliessen": [
+        "controller",
+        "lenkrad",
+        "hülle",
+        "tasche",
+        "(switch 2)",
+        "für switch 2",
+        "b-ware",
+        "gebraucht"
+      ],
       "mindestens_anteil": 0.6
     },
     {
@@ -91,9 +218,24 @@
         "https://geizhals.at/asus-prime-geforce-rtx-5070-a3382475.html?hloc=at&hloc=de"
       ],
       "muss_enthalten": "5070",
-      "suchwoerter": ["rtx 5070", "rtx5070"],
-      "ausschliessen": ["5070 ti", "5070ti", "pc ", "gaming-pc", "gaming pc", "laptop", "notebook", "komplett", "b-ware", "gebraucht"],
-      "mindestens_anteil": 0.6
+      "suchwoerter": [
+        "rtx 5070",
+        "rtx5070"
+      ],
+      "ausschliessen": [
+        "5070 ti",
+        "5070ti",
+        "pc ",
+        "gaming-pc",
+        "gaming pc",
+        "laptop",
+        "notebook",
+        "komplett",
+        "b-ware",
+        "gebraucht"
+      ],
+      "mindestens_anteil": 0.6,
+      "uvp": 649
     },
     {
       "name": "RTX 5070 Ti (alle Modelle)",
@@ -105,9 +247,23 @@
         "https://geizhals.at/pny-geforce-rtx-5070-ti-argb-epic-x-rgb-overclocked-triple-fan-a3395484.html?hloc=at&hloc=de"
       ],
       "muss_enthalten": "5070 Ti",
-      "suchwoerter": ["rtx 5070 ti", "rtx 5070ti", "rtx5070ti"],
-      "ausschliessen": ["pc ", "gaming-pc", "gaming pc", "laptop", "notebook", "komplett", "b-ware", "gebraucht"],
-      "mindestens_anteil": 0.6
+      "suchwoerter": [
+        "rtx 5070 ti",
+        "rtx 5070ti",
+        "rtx5070ti"
+      ],
+      "ausschliessen": [
+        "pc ",
+        "gaming-pc",
+        "gaming pc",
+        "laptop",
+        "notebook",
+        "komplett",
+        "b-ware",
+        "gebraucht"
+      ],
+      "mindestens_anteil": 0.6,
+      "uvp": 879
     },
     {
       "name": "RX 9070 (alle Modelle)",
@@ -119,9 +275,23 @@
         "https://geizhals.at/xfx-radeon-rx-9070-v191958.html?hloc=at&hloc=de"
       ],
       "muss_enthalten": "9070",
-      "suchwoerter": ["rx 9070", "rx9070"],
-      "ausschliessen": ["9070 xt", "9070xt", "pc ", "gaming-pc", "gaming pc", "laptop", "komplett", "b-ware", "gebraucht"],
-      "mindestens_anteil": 0.6
+      "suchwoerter": [
+        "rx 9070",
+        "rx9070"
+      ],
+      "ausschliessen": [
+        "9070 xt",
+        "9070xt",
+        "pc ",
+        "gaming-pc",
+        "gaming pc",
+        "laptop",
+        "komplett",
+        "b-ware",
+        "gebraucht"
+      ],
+      "mindestens_anteil": 0.6,
+      "uvp": 629
     },
     {
       "name": "RX 9070 XT (alle Modelle)",
@@ -132,9 +302,21 @@
         "https://geizhals.at/sapphire-pulse-radeon-rx-9070-xt-11348-03-20g-a3429991.html?hloc=at&hloc=de"
       ],
       "muss_enthalten": "9070 XT",
-      "suchwoerter": ["9070 xt", "9070xt"],
-      "ausschliessen": ["pc ", "gaming-pc", "gaming pc", "laptop", "komplett", "b-ware", "gebraucht"],
-      "mindestens_anteil": 0.6
+      "suchwoerter": [
+        "9070 xt",
+        "9070xt"
+      ],
+      "ausschliessen": [
+        "pc ",
+        "gaming-pc",
+        "gaming pc",
+        "laptop",
+        "komplett",
+        "b-ware",
+        "gebraucht"
+      ],
+      "mindestens_anteil": 0.6,
+      "uvp": 689
     },
     {
       "name": "DDR5 32GB Kit (6000)",
@@ -145,37 +327,100 @@
         "https://geizhals.at/corsair-vengeance-grau-dimm-kit-32gb-cmk32gx5m2b6000z30-a2998430.html?hloc=at&hloc=de"
       ],
       "muss_enthalten": "DDR5",
-      "suchwoerter": ["ddr5+32gb", "ddr5+32 gb", "ddr5+2x16"],
-      "ausschliessen": ["so-dimm", "sodimm", "laptop", "notebook", "ddr4", "mainboard", "bundle", "pc ", "gaming-pc", "64gb", "64 gb", "b-ware", "gebraucht"],
+      "suchwoerter": [
+        "ddr5+32gb",
+        "ddr5+32 gb",
+        "ddr5+2x16"
+      ],
+      "ausschliessen": [
+        "so-dimm",
+        "sodimm",
+        "laptop",
+        "notebook",
+        "ddr4",
+        "mainboard",
+        "bundle",
+        "pc ",
+        "gaming-pc",
+        "64gb",
+        "64 gb",
+        "b-ware",
+        "gebraucht"
+      ],
       "mindestens_anteil": 0.6
     },
     {
       "name": "AirPods Pro 3",
       "kategorie": "Audio/VR",
-      "urls": ["https://geizhals.at/apple-airpods-pro-3-a3587143.html?hloc=at&hloc=de"],
+      "urls": [
+        "https://geizhals.at/apple-airpods-pro-3-a3587143.html?hloc=at&hloc=de"
+      ],
       "muss_enthalten": "AirPods Pro",
-      "suchwoerter": ["airpods pro 3"],
-      "ausschliessen": ["hülle", "case", "ohrstöpsel", "ear tips", "aufsätze", "schutz", "b-ware", "gebraucht", "refurbished"],
-      "mindestens_anteil": 0.6
+      "suchwoerter": [
+        "airpods pro 3"
+      ],
+      "ausschliessen": [
+        "hülle",
+        "case",
+        "ohrstöpsel",
+        "ear tips",
+        "aufsätze",
+        "schutz",
+        "b-ware",
+        "gebraucht",
+        "refurbished"
+      ],
+      "mindestens_anteil": 0.6,
+      "uvp": 249
     },
     {
       "name": "Sony WH-1000XM6",
       "kategorie": "Audio/VR",
-      "urls": ["https://geizhals.at/sony-wh-1000xm6-a3494150.html?hloc=at&hloc=de"],
+      "urls": [
+        "https://geizhals.at/sony-wh-1000xm6-a3494150.html?hloc=at&hloc=de"
+      ],
       "muss_enthalten": "1000XM6",
-      "suchwoerter": ["wh-1000xm6", "wh1000xm6"],
-      "ausschliessen": ["ohrpolster", "case", "etui", "kabel", "b-ware", "gebraucht"],
-      "mindestens_anteil": 0.6
+      "suchwoerter": [
+        "wh-1000xm6",
+        "wh1000xm6"
+      ],
+      "ausschliessen": [
+        "ohrpolster",
+        "case",
+        "etui",
+        "kabel",
+        "b-ware",
+        "gebraucht"
+      ],
+      "mindestens_anteil": 0.6,
+      "uvp": 449
     },
     {
       "name": "Meta Quest 3 512GB",
       "kategorie": "Audio/VR",
-      "urls": ["https://geizhals.at/meta-quest-3-512gb-a2961000.html?hloc=at&hloc=de"],
+      "urls": [
+        "https://geizhals.at/meta-quest-3-512gb-a2961000.html?hloc=at&hloc=de"
+      ],
       "muss_enthalten": "Quest 3",
-      "suchwoerter": ["quest 3+512"],
-      "ausschliessen": ["3s", "hülle", "strap", "akku", "ladestation", "case", "controller", "linse", "b-ware", "gebraucht", "refurbished"],
-      "mindestens_anteil": 0.6
+      "suchwoerter": [
+        "quest 3+512"
+      ],
+      "ausschliessen": [
+        "3s",
+        "hülle",
+        "strap",
+        "akku",
+        "ladestation",
+        "case",
+        "controller",
+        "linse",
+        "b-ware",
+        "gebraucht",
+        "refurbished"
+      ],
+      "mindestens_anteil": 0.6,
+      "uvp": 619.99
     }
-  ]
+  ],
+  "_uvp_hinweis": "UVP in Euro (Stand Dez. 2026): PS5-Preise seit April 2026, Switch 2 seit Sept. 2026 (499,99 €), Quest 3 seit April 2026 (619,99 €), Grafikkarten = Start-UVP. Für RAM und das Mario-Kart-Bundle gibt es keine aktuelle UVP."
 }
-

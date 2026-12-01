@@ -240,6 +240,14 @@ def speichern(pfad, daten):
         json.dump(daten, f, ensure_ascii=False, indent=2)
 
 
+def uvp_text(preis, uvp):
+    """' · UVP 629,00 € (+35 %)' oder leer, wenn keine UVP bekannt."""
+    if not uvp:
+        return ""
+    diff = (preis - uvp) / uvp * 100
+    return f" · UVP {euro(uvp)} ({diff:+.0f} %)"
+
+
 def euro(p):
     return f"{p:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
 
@@ -274,7 +282,7 @@ def main():
             # Geizhals bremst: Rest nicht abfragen, beim naechsten Lauf wieder
             alt = status["artikel"].get(e["url"], {})
             if alt.get("preis") is not None:
-                zeilen.append(f"• {name}: {euro(alt['preis'])} (vom letzten Lauf)")
+                zeilen.append(f"• {name}: {euro(alt['preis'])}{uvp_text(alt['preis'], e.get('uvp'))} (vom letzten Lauf)")
             continue
         ergebnis = seite_pruefen(e)
         alt = status["artikel"].get(e["url"], {})
@@ -285,7 +293,7 @@ def main():
             if gebremst == 1:
                 fehler.append("• Geizhals hat gebremst – einige Preise sind vom letzten Lauf, der Rest kommt beim nächsten Lauf.")
             if alt.get("preis") is not None:
-                zeilen.append(f"• {name}: {euro(alt['preis'])} (vom letzten Lauf)")
+                zeilen.append(f"• {name}: {euro(alt['preis'])}{uvp_text(alt['preis'], e.get('uvp'))} (vom letzten Lauf)")
             continue
         gebremst = 0
 
@@ -298,7 +306,7 @@ def main():
         preis, lager = ergebnis["preis"], ergebnis["lagernd"]
         limit = float(e["max_preis"])
         lager_txt = {True: "lagernd", False: "nicht lagernd", None: "Lager unklar"}[lager]
-        zeilen.append(f"• {name}: <b>{euro(preis)}</b> ({lager_txt}, Limit {euro(limit)})")
+        zeilen.append(f"• {name}: <b>{euro(preis)}</b>{uvp_text(preis, e.get('uvp'))} ({lager_txt}, Limit {euro(limit)})")
         print(f"[ok] {name}: {preis} EUR, {lager_txt}")
 
         unter_limit = preis <= limit and lager is not False
@@ -310,6 +318,7 @@ def main():
                 hinweis = "\n⚠️ Kann ein deutscher Shop sein – vor dem Kauf prüfen, ob er nach Österreich liefert."
             treffer.append(
                 f"🔥 <b>{name}</b>\n{euro(preis)} ({lager_txt}) – dein Limit: {euro(limit)}\n"
+                + (f"UVP: {euro(e['uvp'])} ({(preis - e['uvp']) / e['uvp'] * 100:+.0f} %)\n" if e.get("uvp") else "") +
                 f"{e['url']}{hinweis}")
             gemeldet = preis
         elif not unter_limit:

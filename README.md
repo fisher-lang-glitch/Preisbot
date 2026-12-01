@@ -15,5 +15,13 @@ Zwei Bots, die gratis über GitHub Actions laufen und per Telegram melden.
 - Einstellungen: `dealbot_config.json`
 - Workflow: `.github/workflows/dealbot.yml`
 
+## Komplettsystem-Bot (komplettbot.py)
+- Beobachtet alle Teile für ein neues System (9800X3D, B850, 32 GB DDR5, 2 TB SSD, 850 W, 360er AIO, Gehäuse) und rechnet den Gesamtpreis mit RX 9070 und RX 9070 XT.
+- Alle 3 Stunden, Übersicht jeden Morgen um 8 Uhr, Meldung wenn ein Teil mind. 5 % unter seinem üblichen Preis liegt.
+- Einstellungen: `komplett_config.json` (dort kann auch ein Wunsch-Gesamtpreis eingetragen werden)
+- Workflow: `.github/workflows/komplettbot.yml`
+
+Alle drei Bots fragen Geizhals nie gleichzeitig ab und zeigen die UVP, wo es eine gibt.
+
 ## Manuell starten
 Actions → Bot auswählen → Run workflow → `test` (Testnachricht) oder `status` (aktueller Stand).

@@ -81,6 +81,13 @@ def speichern(pfad, daten):
         json.dump(daten, f, ensure_ascii=False, indent=1)
 
 
+def uvp_text(preis, uvp):
+    """' · UVP 629,00 € (+35 %)' oder leer, wenn keine UVP bekannt."""
+    if not uvp:
+        return ""
+    return f" · UVP {euro(uvp)} ({(preis - uvp) / uvp * 100:+.0f} %)"
+
+
 def dez(x):
     """Zahl aus der eigenen Tabelle ('-12,50' -> -12.5)."""
     try:
@@ -358,6 +365,7 @@ def treffer_pruefen(quelle, eintrag, preis, link, cfg, status, schluessel, zusat
             f"{TITEL}\n🔥 <b>{zusatz or eintrag['name']}</b>\n"
             f"Einkauf: <b>{euro(preis)}</b> ({quelle})\n"
             f"Üblicher Preis: {euro(mw)} ({mw_info})\n"
+            + (f"UVP: {euro(eintrag['uvp'])}\n" if eintrag.get("uvp") else "") +
             f"Gewinn ca.: willhaben {euro(g_w)} · eBay {euro(g_e)}\n"
             f"Besser über: {kanal}\n{link}\n"
             + ("Geizhals zeigt AT- und DE-Shops – vor dem Kauf prüfen, ob er nach AT liefert "
@@ -439,7 +447,7 @@ def main():
             del verlauf[d]
         txt = f"{euro(mw)} üblich" if mw else mw_info
         uhr = jetzt_wien().strftime("%H:%M")
-        je_produkt[e["name"]] = f"• {e['name']}: <b>{euro(preis)}</b>{diff} ({txt}, {uhr})"
+        je_produkt[e["name"]] = f"• {e['name']}: <b>{euro(preis)}</b>{diff}{uvp_text(preis, e.get('uvp'))} ({txt}, {uhr})"
         print(f"[ok] {e['name']}: {preis} € ({txt})")
         if treffer_pruefen("Geizhals", e, preis, link, cfg, status, "gh:" + e["name"]):
             geloggt += 1

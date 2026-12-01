@@ -7,61 +7,72 @@
       "name": "RX 9070 – Sapphire Pulse (Geizhals AT+DE)",
       "url": "https://geizhals.at/sapphire-pulse-radeon-rx-9070-11349-03-20g-a3430020.html?hloc=at&hloc=de",
       "max_preis": 800,
-      "muss_enthalten": "9070"
+      "muss_enthalten": "9070",
+      "uvp": 629
     },
     {
       "name": "RX 9070 – Gigabyte Gaming OC (Geizhals AT+DE)",
       "url": "https://geizhals.at/gigabyte-radeon-rx-9070-gaming-oc-16g-gv-r9070gaming-oc-16gd-a3430841.html?hloc=at&hloc=de",
       "max_preis": 800,
-      "muss_enthalten": "9070"
+      "muss_enthalten": "9070",
+      "uvp": 629
     },
     {
       "name": "RX 9070 XT – Sapphire Pulse (Geizhals AT+DE)",
       "url": "https://geizhals.at/sapphire-pulse-radeon-rx-9070-xt-11348-03-20g-a3429991.html?hloc=at&hloc=de",
       "max_preis": 900,
-      "muss_enthalten": "9070 XT"
+      "muss_enthalten": "9070 XT",
+      "uvp": 689
     },
     {
       "name": "RX 9070 XT – Sapphire Pure (Geizhals AT+DE)",
       "url": "https://geizhals.at/sapphire-pure-radeon-rx-9070-xt-11348-02-20g-a3429921.html?hloc=at&hloc=de",
       "max_preis": 900,
-      "muss_enthalten": "9070 XT"
+      "muss_enthalten": "9070 XT",
+      "uvp": 689
     },
     {
       "name": "RX 9070 – alle XFX-Modelle (Geizhals AT+DE)",
       "url": "https://geizhals.at/xfx-radeon-rx-9070-v191958.html?hloc=at&hloc=de",
       "max_preis": 800,
-      "muss_enthalten": "9070"
+      "muss_enthalten": "9070",
+      "uvp": 629
     },
     {
       "name": "RX 9070 – alle PowerColor-Modelle (Geizhals AT+DE)",
       "url": "https://geizhals.at/powercolor-radeon-rx-9070-v191905.html?hloc=at&hloc=de",
       "max_preis": 800,
-      "muss_enthalten": "9070"
+      "muss_enthalten": "9070",
+      "uvp": 629
     },
     {
       "name": "RX 9070 – alle ASUS-Modelle (Geizhals AT+DE)",
       "url": "https://geizhals.at/asus-radeon-rx-9070-v191865.html?hloc=at&hloc=de",
       "max_preis": 800,
-      "muss_enthalten": "9070"
+      "muss_enthalten": "9070",
+      "uvp": 629
     },
     {
       "name": "RX 9070 – alle ASRock-Modelle (Geizhals AT+DE)",
       "url": "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de",
       "max_preis": 800,
-      "muss_enthalten": "9070"
+      "muss_enthalten": "9070",
+      "uvp": 629
     },
     {
       "name": "RX 9070 XT – alle PowerColor-Modelle (Geizhals AT+DE)",
       "url": "https://geizhals.at/powercolor-radeon-rx-9070-xt-v188670.html?hloc=at&hloc=de",
       "max_preis": 900,
-      "muss_enthalten": "9070 XT"
+      "muss_enthalten": "9070 XT",
+      "uvp": 689
     },
     {
       "name": "RX 9070 XT – alle Gigabyte-Modelle (Geizhals AT+DE)",
       "url": "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de",
       "max_preis": 900,
-      "muss_enthalten": "9070 XT"
+      "muss_enthalten": "9070 XT",
+      "uvp": 689
     }
-  ]
+  ],
+  "_uvp_hinweis": "UVP laut AMD zum Marktstart (März 2025): RX 9070 629 €, RX 9070 XT 689 €."
 }

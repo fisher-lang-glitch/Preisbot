@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""
+Komplettsystem-Bot
+------------------
+Beobachtet alle Teile für ein neues Gaming-System auf Geizhals und rechnet
+den Gesamtpreis aus, einmal mit RX 9070 und einmal mit RX 9070 XT.
+
+Meldet per Telegram:
+- jeden Morgen eine Übersicht (alle Teile, UVP, Gesamtpreis, Veränderung)
+- sofort, wenn ein Teil deutlich unter seinen üblichen Preis fällt
+- sofort, wenn ein Gesamtpreis unter dein Ziel fällt (falls eingestellt)
+
+Einstellungen: komplett_config.json. Läuft über .github/workflows/komplettbot.yml.
+Die Seiten werden mit denselben Funktionen gelesen wie beim Wiederverkauf-Bot.
+"""
+
+import json
+import os
+import statistics
+import sys
+from datetime import datetime, timedelta, timezone
+
+from dealbot import euro, jetzt_wien, laden, seite_lesen, speichern, telegram, uvp_text
+
+BASIS = os.path.dirname(os.path.abspath(__file__))
+CONFIG_DATEI = os.path.join(BASIS, "komplett_config.json")
+STATUS_DATEI = os.path.join(BASIS, "komplett_state.json")
+MODUS = os.environ.get("BOT_MODUS", "normal").strip().lower()  # normal | test | status
+OHNE_NETZ = os.environ.get("DEALBOT_OFFLINE", "")
+TITEL = "🖥️ <b>Komplettsystem-Bot</b>"
+
+
+def teil_lesen(teil, pause, sperre):
+    """Günstigster Preis über alle Seiten eines Teils -> (preis, link, fehler)."""
+    import time
+    bester, link, fehler = None, None, None
+    for url in teil["urls"]:
+        if sperre[0] >= 2:
+            return None, None, "pausiert (Geizhals bremst)"
+        if OHNE_NETZ:
+            p, err, war_429 = teil.get("_testpreis"), None, False
+        else:
+            p, err, war_429 = seite_lesen(url, teil.get("muss_enthalten"))
+            time.sleep(pause)
+        sperre[0] = sperre[0] + 1 if war_429 else 0
+        if err:
+            fehler = fehler or err
+        elif bester is None or p < bester:
+            bester, link = p, url
+    return bester, link, (None if bester is not None else (fehler or "kein Preis"))
+
+
+def median_vorher(verlauf, heute, tage=7):
+    grenze = (jetzt_wien() - timedelta(days=tage)).strftime("%Y-%m-%d")
+    werte = [p for d, p in verlauf.items() if grenze <= d < heute]
+    return statistics.median(werte) if len(werte) >= 3 else None
+
+
+def main():
+    cfg = laden(CONFIG_DATEI, {})
+    status = laden(STATUS_DATEI, {})
+    status.setdefault("teile", {})
+    status.setdefault("gemeldet", {})
+    status.setdefault("letzte_uebersicht", "")
+    heute = jetzt_wien().strftime("%Y-%m-%d")
+    teile = cfg.get("teile", [])
+    pause = float(cfg.get("pause_sekunden", 8))
+    sperre = [0]
+    meldungen, fehler = [], []
+
+    if MODUS == "test":
+        telegram(f"{TITEL}\n✅ Läuft! Ich beobachte {len(teile)} Teile für dein neues System "
+                 f"und schicke dir jeden Morgen um {cfg.get('uebersicht_um', 8)} Uhr den Gesamtpreis.")
+
+    for t in teile:
+        st = status["teile"].setdefault(t["name"], {"verlauf": {}})
+        preis, link, err = teil_lesen(t, pause, sperre)
+        if err:
+            if "pausiert" not in err:
+                fehler.append(f"• {t['name']}: {err}")
+            print(f"[!] {t['name']}: {err}")
+            continue
+        verlauf = st["verlauf"]
+        vorher = [d for d in sorted(verlauf) if d < heute]
+        st["gestern"] = verlauf[vorher[-1]] if vorher else None
+        median = median_vorher(verlauf, heute, int(cfg.get("vergleich_tage", 7)))
+        verlauf[heute] = min(preis, verlauf.get(heute, preis))
+        for d in sorted(verlauf)[:-60]:
+            del verlauf[d]
+        st.update({"preis": preis, "link": link,
+                   "tiefst": min(st.get("tiefst") or preis, preis),
+                   "zeit": jetzt_wien().strftime("%d.%m. %H:%M")})
+        print(f"[ok] {t['name']}: {preis} €")
+
+        # Teil deutlich unter seinem üblichen Preis?
+        schwelle = float(cfg.get("teil_melden_ab_prozent_unter_ueblich", 5))
+        if median and preis <= median * (1 - schwelle / 100):
+            alt = status["gemeldet"].get(t["name"])
+            if alt is None or preis <= alt - 5:
+                status["gemeldet"][t["name"]] = preis
+                meldungen.append(
+                    f"{TITEL}\n📉 <b>{t['name']}</b> ist gerade günstig\n"
+                    f"Jetzt: <b>{euro(preis)}</b>{uvp_text(preis, t.get('uvp'))}\n"
+                    f"Üblich (letzte Tage): {euro(median)} → {euro(median - preis)} weniger\n{link}")
+        elif median and preis > median:
+            status["gemeldet"].pop(t["name"], None)
+
+    # Gesamtpreise (mit letzten bekannten Preisen, falls ein Teil gerade nicht lesbar war)
+    def preis_von(name):
+        return status["teile"].get(name, {}).get("preis")
+
+    basis_teile = [t for t in teile if not t.get("variante")]
+    fehlen = [t["name"] for t in basis_teile if preis_von(t["name"]) is None]
+    basis = sum(preis_von(t["name"]) or 0 for t in basis_teile)
+    summen = {}
+    for t in teile:
+        if t.get("variante") and preis_von(t["name"]) is not None:
+            summen[t["variante"]] = basis + preis_von(t["name"])
+    for variante, summe in summen.items():
+        tiefst = status.setdefault("tiefst_gesamt", {})
+        tiefst[variante] = min(tiefst.get(variante, summe), summe)
+        ziel = (cfg.get("ziel_gesamt") or {}).get(variante)
+        key = "ziel:" + variante
+        if ziel and summe <= ziel and not fehlen:
+            if status["gemeldet"].get(key) is None or summe <= status["gemeldet"][key] - 20:
+                status["gemeldet"][key] = summe
+                meldungen.append(f"{TITEL}\n🎯 System mit <b>{variante}</b> kostet jetzt "
+                                 f"<b>{euro(summe)}</b> – dein Ziel: {euro(ziel)}")
+        elif ziel and summe > ziel:
+            status["gemeldet"].pop(key, None)
+
+    for m in meldungen:
+        telegram(m)
+
+    # Übersicht jeden Morgen (oder sofort im Status-Modus)
+    jetzt = jetzt_wien()
+    if MODUS in ("status", "test") or (jetzt.hour == int(cfg.get("uebersicht_um", 8))
+                                       and status["letzte_uebersicht"] != heute):
+        if MODUS == "normal":
+            status["letzte_uebersicht"] = heute
+        zeilen = []
+        for t in teile:
+            st = status["teile"].get(t["name"], {})
+            p = st.get("preis")
+            if p is None:
+                zeilen.append(f"• {t['teil']}: {t['name']} – noch kein Preis")
+                continue
+            g = st.get("gestern")
+            diff = ""
+            if g:
+                d = p - g
+                diff = " ±0" if abs(d) < 0.5 else f" {'▲' if d > 0 else '▼'}{euro(abs(d))}"
+            zeilen.append(f"• {t['teil']}: {t['name']} – <b>{euro(p)}</b>{diff}{uvp_text(p, t.get('uvp'))}")
+        text = f"{TITEL} – Übersicht\n" + "\n".join(zeilen)
+        if summen:
+            text += "\n\n<b>Gesamtpreis</b>:"
+            for variante, summe in summen.items():
+                tiefst = status.get("tiefst_gesamt", {}).get(variante)
+                text += f"\n• mit {variante}: <b>{euro(summe)}</b> (Tiefstwert bisher {euro(tiefst)})"
+        if fehlen:
+            text += "\n\n⚠️ Ohne Preis (fehlt in der Summe): " + ", ".join(fehlen)
+        if fehler:
+            text += "\n\n⚠️ <b>Nicht lesbar:</b>\n" + "\n".join(fehler)
+        if sperre[0] >= 2:
+            text += "\n\nGeizhals hat gebremst – fehlende Preise sind vom letzten Lauf."
+        telegram(text)
+
+    speichern(STATUS_DATEI, status)
+    print(f"Fertig: {len(summen)} Gesamtpreise, {len(meldungen)} Meldungen, {len(fehler)} Probleme.")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
