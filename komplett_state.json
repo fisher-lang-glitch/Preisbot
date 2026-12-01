@@ -1,150 +1,150 @@
 {
- "teile": {
-  "Ryzen 7 9800X3D": {
-   "verlauf": {
-    "2026-12-01": 370.08
-   },
-   "gestern": null,
-   "preis": 370.08,
-   "link": "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de",
-   "tiefst": 370.08,
-   "zeit": "01.12. 08:58"
+  "teile": {
+    "Ryzen 7 9800X3D": {
+      "verlauf": {
+        "2026-12-01": 370.08
+      },
+      "gestern": null,
+      "preis": 370.08,
+      "link": "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de",
+      "tiefst": 370.08,
+      "zeit": "01.12. 08:58"
+    },
+    "MSI MAG B850 Tomahawk MAX WIFI": {
+      "verlauf": {
+        "2026-12-01": 271.16
+      },
+      "gestern": null,
+      "preis": 271.16,
+      "link": "https://geizhals.at/msi-mag-b850-tomahawk-max-wifi-a3383450.html?hloc=at&hloc=de",
+      "tiefst": 271.16,
+      "zeit": "01.12. 08:38"
+    },
+    "32 GB DDR5-6000 CL30": {
+      "verlauf": {
+        "2026-12-01": 634.28
+      },
+      "gestern": null,
+      "preis": 634.28,
+      "link": "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de",
+      "tiefst": 634.28,
+      "zeit": "01.12. 08:39"
+    },
+    "Samsung 990 PRO 2 TB": {
+      "verlauf": {
+        "2026-12-01": 441.7
+      },
+      "gestern": null,
+      "preis": 441.7,
+      "link": "https://geizhals.at/samsung-ssd-990-pro-2tb-mz-v9p2t0bw-a2795958.html?hloc=at&hloc=de",
+      "tiefst": 441.7,
+      "zeit": "01.12. 08:39"
+    },
+    "be quiet! Pure Power 12 850W": {
+      "verlauf": {
+        "2026-12-01": 99.88
+      },
+      "gestern": null,
+      "preis": 99.88,
+      "link": "https://geizhals.at/be-quiet-pure-power-12-850w-atx-3-1-bp004eu-a3346932.html?hloc=at&hloc=de",
+      "tiefst": 99.88,
+      "zeit": "01.12. 09:00"
+    },
+    "Arctic Liquid Freezer III Pro 360": {
+      "verlauf": {
+        "2026-12-01": 74.9
+      },
+      "gestern": null,
+      "preis": 74.9,
+      "link": "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-a-rgb-schwarz-acfre00184a-a3455390.html?hloc=at&hloc=de",
+      "tiefst": 74.9,
+      "zeit": "01.12. 09:00"
+    },
+    "Fractal Design North TG Dark": {
+      "verlauf": {
+        "2026-12-01": 129.0
+      },
+      "gestern": null,
+      "preis": 129.0,
+      "link": "https://geizhals.at/fractal-design-north-charcoal-black-tg-dark-fd-c-nor1c-02-a2861682.html?hloc=at&hloc=de",
+      "tiefst": 129.0,
+      "zeit": "01.12. 09:00"
+    },
+    "RX 9070 (ASRock/ASUS)": {
+      "verlauf": {
+        "2026-12-01": 824.06
+      },
+      "gestern": null,
+      "preis": 824.06,
+      "link": "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de",
+      "tiefst": 824.06,
+      "zeit": "01.12. 08:39"
+    },
+    "RX 9070 XT (Gigabyte/PowerColor)": {
+      "verlauf": {
+        "2026-12-01": 984.9
+      },
+      "gestern": null,
+      "preis": 984.9,
+      "link": "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de",
+      "tiefst": 984.9,
+      "zeit": "01.12. 08:40"
+    },
+    "B850-Board mit WLAN (MSI Tomahawk MAX / ASUS TUF Plus)": {
+      "verlauf": {
+        "2026-12-01": 174.99
+      },
+      "gestern": null,
+      "preis": 174.99,
+      "link": "https://geizhals.at/asus-tuf-gaming-b850-plus-wifi-90mb1j30-m0eay0-a3381526.html?hloc=at&hloc=de",
+      "tiefst": 174.99,
+      "zeit": "01.12. 08:58"
+    },
+    "32 GB (2×16) DDR5-6000 CL30, 7 Kits": {
+      "verlauf": {
+        "2026-12-01": 535.9
+      },
+      "gestern": null,
+      "preis": 535.9,
+      "link": "https://geizhals.at/patriot-viper-venom-rgb-dimm-32gb-pvv532g600c30k-a3204206.html?hloc=at&hloc=de",
+      "tiefst": 535.9,
+      "zeit": "01.12. 08:59"
+    },
+    "1 TB M.2 PCIe 4.0 (990 PRO / SN850X / KC3000)": {
+      "verlauf": {
+        "2026-12-01": 199.9
+      },
+      "gestern": null,
+      "preis": 199.9,
+      "link": "https://geizhals.at/kingston-kc3000-pcie-4-0-nvme-ssd-1tb-skc3000s-1024g-a2621456.html?hloc=at&hloc=de",
+      "tiefst": 199.9,
+      "zeit": "01.12. 08:59"
+    },
+    "RX 9070 (alle Hersteller)": {
+      "verlauf": {
+        "2026-12-01": 824.06
+      },
+      "gestern": null,
+      "preis": 824.06,
+      "link": "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de",
+      "tiefst": 824.06,
+      "zeit": "01.12. 09:01"
+    },
+    "RX 9070 XT (alle gelisteten)": {
+      "verlauf": {
+        "2026-12-01": 984.9
+      },
+      "gestern": null,
+      "preis": 984.9,
+      "link": "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de",
+      "tiefst": 984.9,
+      "zeit": "01.12. 09:01"
+    }
   },
-  "MSI MAG B850 Tomahawk MAX WIFI": {
-   "verlauf": {
-    "2026-12-01": 271.16
-   },
-   "gestern": null,
-   "preis": 271.16,
-   "link": "https://geizhals.at/msi-mag-b850-tomahawk-max-wifi-a3383450.html?hloc=at&hloc=de",
-   "tiefst": 271.16,
-   "zeit": "01.12. 08:38"
-  },
-  "32 GB DDR5-6000 CL30": {
-   "verlauf": {
-    "2026-12-01": 634.28
-   },
-   "gestern": null,
-   "preis": 634.28,
-   "link": "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de",
-   "tiefst": 634.28,
-   "zeit": "01.12. 08:39"
-  },
-  "Samsung 990 PRO 2 TB": {
-   "verlauf": {
-    "2026-12-01": 441.7
-   },
-   "gestern": null,
-   "preis": 441.7,
-   "link": "https://geizhals.at/samsung-ssd-990-pro-2tb-mz-v9p2t0bw-a2795958.html?hloc=at&hloc=de",
-   "tiefst": 441.7,
-   "zeit": "01.12. 08:39"
-  },
-  "be quiet! Pure Power 12 850W": {
-   "verlauf": {
-    "2026-12-01": 99.88
-   },
-   "gestern": null,
-   "preis": 99.88,
-   "link": "https://geizhals.at/be-quiet-pure-power-12-850w-atx-3-1-bp004eu-a3346932.html?hloc=at&hloc=de",
-   "tiefst": 99.88,
-   "zeit": "01.12. 09:00"
-  },
-  "Arctic Liquid Freezer III Pro 360": {
-   "verlauf": {
-    "2026-12-01": 74.9
-   },
-   "gestern": null,
-   "preis": 74.9,
-   "link": "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-a-rgb-schwarz-acfre00184a-a3455390.html?hloc=at&hloc=de",
-   "tiefst": 74.9,
-   "zeit": "01.12. 09:00"
-  },
-  "Fractal Design North TG Dark": {
-   "verlauf": {
-    "2026-12-01": 129.0
-   },
-   "gestern": null,
-   "preis": 129.0,
-   "link": "https://geizhals.at/fractal-design-north-charcoal-black-tg-dark-fd-c-nor1c-02-a2861682.html?hloc=at&hloc=de",
-   "tiefst": 129.0,
-   "zeit": "01.12. 09:00"
-  },
-  "RX 9070 (ASRock/ASUS)": {
-   "verlauf": {
-    "2026-12-01": 824.06
-   },
-   "gestern": null,
-   "preis": 824.06,
-   "link": "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de",
-   "tiefst": 824.06,
-   "zeit": "01.12. 08:39"
-  },
-  "RX 9070 XT (Gigabyte/PowerColor)": {
-   "verlauf": {
-    "2026-12-01": 984.9
-   },
-   "gestern": null,
-   "preis": 984.9,
-   "link": "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de",
-   "tiefst": 984.9,
-   "zeit": "01.12. 08:40"
-  },
-  "B850-Board mit WLAN (MSI Tomahawk MAX / ASUS TUF Plus)": {
-   "verlauf": {
-    "2026-12-01": 174.99
-   },
-   "gestern": null,
-   "preis": 174.99,
-   "link": "https://geizhals.at/asus-tuf-gaming-b850-plus-wifi-90mb1j30-m0eay0-a3381526.html?hloc=at&hloc=de",
-   "tiefst": 174.99,
-   "zeit": "01.12. 08:58"
-  },
-  "32 GB (2×16) DDR5-6000 CL30, 7 Kits": {
-   "verlauf": {
-    "2026-12-01": 535.9
-   },
-   "gestern": null,
-   "preis": 535.9,
-   "link": "https://geizhals.at/patriot-viper-venom-rgb-dimm-32gb-pvv532g600c30k-a3204206.html?hloc=at&hloc=de",
-   "tiefst": 535.9,
-   "zeit": "01.12. 08:59"
-  },
-  "1 TB M.2 PCIe 4.0 (990 PRO / SN850X / KC3000)": {
-   "verlauf": {
-    "2026-12-01": 199.9
-   },
-   "gestern": null,
-   "preis": 199.9,
-   "link": "https://geizhals.at/kingston-kc3000-pcie-4-0-nvme-ssd-1tb-skc3000s-1024g-a2621456.html?hloc=at&hloc=de",
-   "tiefst": 199.9,
-   "zeit": "01.12. 08:59"
-  },
-  "RX 9070 (alle Hersteller)": {
-   "verlauf": {
-    "2026-12-01": 824.06
-   },
-   "gestern": null,
-   "preis": 824.06,
-   "link": "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de",
-   "tiefst": 824.06,
-   "zeit": "01.12. 09:01"
-  },
-  "RX 9070 XT (alle gelisteten)": {
-   "verlauf": {
-    "2026-12-01": 984.9
-   },
-   "gestern": null,
-   "preis": 984.9,
-   "link": "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de",
-   "tiefst": 984.9,
-   "zeit": "01.12. 09:01"
+  "gemeldet": {},
+  "letzte_uebersicht": "",
+  "tiefst_gesamt": {
+    "RX 9070": 2408.71,
+    "RX 9070 XT": 2569.55
   }
- },
- "gemeldet": {},
- "letzte_uebersicht": "",
- "tiefst_gesamt": {
-  "RX 9070": 2403.3599999999997,
-  "RX 9070 XT": 2564.2
- }
 }
