@@ -57,6 +57,16 @@
       "uvp": 689
     },
     {
+      "kategorie": "Grafikkarten",
+      "name": "RTX 5080",
+      "urls": [
+        "https://geizhals.at/gigabyte-geforce-rtx-5080-v186706.html?hloc=at&hloc=de",
+        "https://geizhals.at/msi-geforce-rtx-5080-v186760.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "5080",
+      "uvp": 1169
+    },
+    {
       "kategorie": "Prozessoren",
       "name": "Ryzen 7 9800X3D",
       "urls": [
@@ -147,6 +157,63 @@
       ],
       "muss_enthalten": "Switch 2",
       "uvp": 499.99
+    },
+    {
+      "kategorie": "Smartphones",
+      "name": "iPhone 17 Pro 256 GB",
+      "urls": [
+        "https://geizhals.at/apple-iphone-17-pro-256gb-tiefblau-a3587161.html?hloc=at&hloc=de",
+        "https://geizhals.at/apple-iphone-17-pro-256gb-cosmic-orange-a3587160.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "17 Pro",
+      "uvp": null
+    },
+    {
+      "kategorie": "Smartphones",
+      "name": "iPhone 17 256 GB",
+      "urls": [
+        "https://geizhals.at/apple-iphone-17-256gb-schwarz-a3587125.html?hloc=at&hloc=de",
+        "https://geizhals.at/apple-iphone-17-256gb-nebelblau-a3587147.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "iPhone 17",
+      "uvp": null
+    },
+    {
+      "kategorie": "Smartphones",
+      "name": "Galaxy S26 Ultra 256 GB",
+      "urls": [
+        "https://geizhals.at/samsung-galaxy-s26-ultra-256gb-schwarz-sm-s948bzkd-a3735687.html?hloc=at&hloc=de",
+        "https://geizhals.at/samsung-galaxy-s26-ultra-256gb-silver-shadow-sm-s948bzsd-a3736459.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "S26 Ultra",
+      "uvp": 1099
+    },
+    {
+      "kategorie": "Audio & VR",
+      "name": "AirPods Pro 3",
+      "urls": [
+        "https://geizhals.at/apple-airpods-pro-3-a3587143.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "AirPods Pro",
+      "uvp": 249
+    },
+    {
+      "kategorie": "Audio & VR",
+      "name": "Sony WH-1000XM6",
+      "urls": [
+        "https://geizhals.at/sony-wh-1000xm6-a3494150.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "1000XM6",
+      "uvp": 449
+    },
+    {
+      "kategorie": "Audio & VR",
+      "name": "Meta Quest 3 512 GB",
+      "urls": [
+        "https://geizhals.at/meta-quest-3-512gb-a2961000.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "Quest 3",
+      "uvp": 619.99
     }
   ]
 }

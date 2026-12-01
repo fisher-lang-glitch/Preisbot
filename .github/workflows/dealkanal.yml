@@ -2,7 +2,7 @@ name: Deal-Kanal
 
 on:
   schedule:
-    - cron: "53 * * * *"   # stuendlich, 8 Produkte pro Lauf
+    - cron: "8,38 * * * *"   # alle 30 Minuten, 8 Produkte pro Lauf
   workflow_dispatch:
     inputs:
       modus:
