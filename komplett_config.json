@@ -69,22 +69,20 @@
     },
     {
       "teil": "Kühler",
-      "name": "Arctic LF III 360 (Wasser) / Peerless Assassin 120 SE (Luft)",
+      "name": "Arctic Liquid Freezer III Pro 360",
       "urls": [
-        "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-a-rgb-schwarz-acfre00184a-a3455390.html?hloc=at&hloc=de",
-        "https://geizhals.at/thermalright-peerless-assassin-120-se-a2647175.html?hloc=at&hloc=de"
+        "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-a-rgb-schwarz-acfre00184a-a3455390.html?hloc=at&hloc=de"
       ],
-      "muss_enthalten": null,
+      "muss_enthalten": "Liquid Freezer III",
       "uvp": null
     },
     {
       "teil": "Gehäuse",
-      "name": "Fractal North / Phanteks XT Pro Ultra",
+      "name": "Fractal Design North TG Dark",
       "urls": [
-        "https://geizhals.at/fractal-design-north-charcoal-black-tg-dark-fd-c-nor1c-02-a2861682.html?hloc=at&hloc=de",
-        "https://geizhals.at/phanteks-xt-pro-ultra-satin-black-ph-xt523p1-dbk01-a3147261.html?hloc=at&hloc=de"
+        "https://geizhals.at/fractal-design-north-charcoal-black-tg-dark-fd-c-nor1c-02-a2861682.html?hloc=at&hloc=de"
       ],
-      "muss_enthalten": null,
+      "muss_enthalten": "North",
       "uvp": null
     },
     {
