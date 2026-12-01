@@ -1,0 +1,8 @@
+{
+  "suche": "rascals windeln premium gr. 5",
+  "laender": ["at", "de"],
+  "muss_enthalten": ["rascals", "gr. 5"],
+  "ausschliessen": ["pants"],
+  "angebot_ab_prozent": 5,
+  "_einordnung": "Einordnung (€ pro Windel): unter 0,28 = günstig · 0,29–0,31 = normal · ab 0,33 = teuer"
+}
