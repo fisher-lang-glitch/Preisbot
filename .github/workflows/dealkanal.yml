@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       modus:
-        description: "normal / test (Testnachricht) / status (Uebersicht jetzt schicken)"
+        description: "normal / status (Marktlage jetzt) / beispiel (Beispiel-Deal-Post an dich)"
         required: false
         default: "status"
 

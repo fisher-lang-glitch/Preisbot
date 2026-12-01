@@ -79,6 +79,34 @@ def main():
     produkte = cfg["produkte"]
     pause = cfg.get("pause_sekunden", 8)
 
+    if MODUS == "beispiel":
+        # Zeigt, wie ein echter Deal-Post aussieht (mit aktuellem Preis, Verlauf nur angenommen)
+        pr = produkte[0]
+        preis, link, err = lesen(pr, pause, [0])
+        preis = preis or 999.0
+        link = link or pr["urls"][0]
+        tief30, schnitt = round(preis * 1.06, 2), round(preis * 1.09, 2)
+        text = (f"🔥 <b>{html.escape(pr['name'])}</b> – <b>{euro(preis)}</b>\n"
+                f"📉 Tiefster Preis seit 30 Tagen (vorher {euro(tief30)}, üblich {euro(schnitt)}, "
+                f"{prozent(preis, schnitt):+.0f} %)\n")
+        if pr.get("uvp"):
+            text += f"🏷️ UVP {euro(pr['uvp'])} ({prozent(preis, pr['uvp']):+.0f} %)\n"
+        text += (f"🔗 <a href=\"{html.escape(link)}\">Alle Angebote im Preisvergleich</a>\n"
+                 f"#{pr['kategorie'].replace(' ', '')}\n\n{cfg['fusszeile']}")
+        senden("🧪 <i>BEISPIEL – Preis echt, Verlauf nur angenommen:</i>\n\n" + text, privat=True)
+        deals, _ = rss_lesen(cfg["feeds"]["urls"][0])
+        for d in deals or []:
+            t = d["titel"].lower()
+            if any(w in t for w in cfg["feeds"]["stichwoerter"]):
+                preis_t = f"<b>{euro(d['preis'])}</b>" if d.get("preis") else "Preis siehe Deal"
+                bei = f" bei {html.escape(d['haendler'])}" if d.get("haendler") else ""
+                senden("🧪 <i>BEISPIEL Community-Deal (echter aktueller Deal):</i>\n\n"
+                       f"⚡ <b>{html.escape(d['titel'])}</b>\n💶 {preis_t}{bei}\n🏷️ UVP und Details im Deal\n"
+                       f"🔗 <a href=\"{html.escape(d['link'])}\">Zum Deal (Preisjäger-Community)</a>\n#CommunityDeal\n\n"
+                       + cfg["fusszeile"], privat=True)
+                break
+        return
+
     # Rotation: pro Lauf nur einen Teil der Produkte lesen (schont Geizhals)
     n = cfg.get("produkte_pro_lauf", len(produkte))
     start = st.get("naechstes", 0) % len(produkte)
