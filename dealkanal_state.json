@@ -1,7 +1,7 @@
 {
  "verlauf": {
   "RTX 5070": {
-   "2026-12-01": 1066.01
+   "2026-12-01": 1027.93
   },
   "RTX 5070 Ti": {
    "2026-12-01": 1514.21
@@ -10,10 +10,10 @@
    "2026-12-01": 848.99
   },
   "RX 9070 XT": {
-   "2026-12-01": 984.9
+   "2026-12-01": 980.07
   },
   "Ryzen 7 9800X3D": {
-   "2026-12-01": 370.08
+   "2026-12-01": 369.08
   },
   "Ryzen 7 7800X3D": {
    "2026-12-01": 291.43
@@ -74,14 +74,14 @@
   }
  },
  "gepostet": {},
- "naechstes": 21,
- "tagesbericht": "",
+ "naechstes": 6,
+ "tagesbericht": "2026-12-01",
  "letzter_preis": {
-  "RTX 5070": 1066.01,
-  "RTX 5070 Ti": 1514.21,
-  "RX 9070": 848.99,
-  "RX 9070 XT": 984.9,
-  "Ryzen 7 9800X3D": 370.08,
+  "RTX 5070": 1027.93,
+  "RTX 5070 Ti": 1554.54,
+  "RX 9070": 859.9,
+  "RX 9070 XT": 980.07,
+  "Ryzen 7 9800X3D": 369.08,
   "Ryzen 7 7800X3D": 291.43,
   "32 GB DDR5-6000 Kit (günstigstes)": 535.9,
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 191.5,
@@ -298,7 +298,44 @@
   "https://www.mydealz.de/deals/alanya-turkei-7-tage-im-4-hotel-acar-inkl-flug-ab-berlin-all-inclusive-297eur-pp-strand-250-m-marz-august-2027-2887034",
   "https://www.mydealz.de/deals/bosch-bks711mall-unlimited-7-akku-staubsauger-kabellos-beutellos-18-v-akku-led-duse-mit-stiel-mit-umfangreichem-zubehor-mit-cb-275eur-2887018",
   "https://www.mydealz.de/deals/google-fitbit-charge-6-aktivitatstracker-schwarz-3-cashback-6828eur-effektiv-2859781",
-  "https://www.mydealz.de/deals/privatleasing-gewerbeleasing-skoda-karoq-sportline-20tsi-4x4-dsg-fur-179eur-149eur-4x4-190ps-10000kmjahr-lf-038-glf-055-2887026"
+  "https://www.mydealz.de/deals/privatleasing-gewerbeleasing-skoda-karoq-sportline-20tsi-4x4-dsg-fur-179eur-149eur-4x4-190ps-10000kmjahr-lf-038-glf-055-2887026",
+  "https://www.preisjaeger.at/deals/2x-makita-b-36192-bit-bohrer-set-48-teilig-373828",
+  "https://www.preisjaeger.at/deals/philips-sonicare-3100-elektrische-zahnburste-zweierpack-modell-hx367513-373833",
+  "https://www.preisjaeger.at/deals/samsung-rb34c600esaef-kuhl-gefrierkombination-space-max-344l-373836",
+  "https://www.preisjaeger.at/deals/3-kostenlose-assets-fur-unreal-engine-und-unity-im-fab-store-fruher-unreal-engine-marketplace-373839",
+  "https://www.preisjaeger.at/deals/dreh-und-trink-pet-multivitamin-033l-373788",
+  "https://www.preisjaeger.at/deals/peaq-smartwatch-psw-300-pk-pink-373834",
+  "https://www.preisjaeger.at/deals/drivermax-18-jahreslizenz-kostenlos-373793",
+  "https://www.mydealz.de/deals/apple-homepod-mini-2-in-weiss-auf-lager-in-blau-und-rosa-jeweils-nicht-auf-lager-zum-selben-preis-2868857",
+  "https://www.mydealz.de/deals/roborock-saros-10r-set-flacher-premium-saugroboter-mit-wischfunktion-und-multifunktionsstation-2886635",
+  "https://www.mydealz.de/deals/strauss-lunchbag-trinkflasche-tritan-15l-mikrowellen-lunchbox-midi-und-besteck-im-set-2887062",
+  "https://www.mydealz.de/deals/the-cure-songs-of-a-lost-world-songs-of-a-live-world-troxy-london-mmxxiv-deluxe-clear-black-vinyl-edition-2-lp-2887048",
+  "https://www.mydealz.de/deals/humble-choice-dezember-26-doom-the-dark-ages-echo-point-nova-und-mehr-2887149",
+  "https://www.mydealz.de/deals/schogetten-ohne-kundenkarte-ohne-app-kein-gutschein-erforderlich-krugers-supermarkt-2886940",
+  "https://www.mydealz.de/deals/pocketbookde-pocketbook-verta-color-flip-cover-2887100",
+  "https://www.mydealz.de/deals/lego-weihnachtliches-lebkuchenhaus-40809-fur-2799-euro-amazon-prime-2887163",
+  "https://www.mydealz.de/deals/dali-opticon-6-mk2-zum-preis-einer-sonic-7-2887073",
+  "https://www.mydealz.de/deals/skoda-kamiq-essence-10-tsi-95-ps-alufelgen-eu-neuwagen-ab-17985eur-jutten-koolen-2860992",
+  "https://www.mydealz.de/deals/ktm-myroon-comp-29-carbon-mountainbike-2025-black-matt-orangeblack-glossy-2887093",
+  "https://www.mydealz.de/deals/adidas-runfalcon-5-sneaker-2886931",
+  "https://www.mydealz.de/deals/deutschlandticket-uber-vag-nurnberg-50-eur-cashback-nach-12-monate-bzw-25-eur-nach-6-monate-bei-abobeginn-0101-oder-01022027-2887115",
+  "https://www.mydealz.de/deals/borderlands-4-2887057",
+  "https://www.mydealz.de/deals/tropical-islands-tageskarte-ab-25-eur-pp-2887127",
+  "https://www.mydealz.de/deals/prime-sparabo-best-body-nutrition-waldmeister-zerop-vital-zuckerfreier-sirup-1-l-80-l-getrank-2886982",
+  "https://www.mydealz.de/deals/edeka-ritter-sport-bunte-vielfalt-in-verschiedenen-sorten-je-100g-tafel-bis-edeka-app-ab-712-region-minden-hannover-ggf-weitere-2887090",
+  "https://www.mydealz.de/deals/joop-homme-shower-gel-klassischer-duft-als-geschenkidee-prime-2886904",
+  "https://www.mydealz.de/deals/rayman-30th-anniversary-edition-nintendo-switch-fur-1938eur-amazonfr-2886906",
+  "https://www.mydealz.de/deals/rokr-3d-holzpuzzle-dream-gift-factory-2886944",
+  "https://www.mydealz.de/deals/katadyn-hiker-pro-wasserfilter-2-stufiges-reinigungssystem-glasfaser-aktivkohlefilter-bis-zu-1-l-min-filtern-von-bis-zu-1150-l-2886945",
+  "https://www.mydealz.de/deals/argon-audio-studie-3-hifi-klubben-2887032",
+  "https://www.mydealz.de/deals/zuruck-in-die-zukunft-trilogie-4k-ultra-hd-blu-ray-2887070",
+  "https://www.mydealz.de/deals/penny-10-nikolauscoupon-fur-weihnachtsartikel-von-douceur-mit-app-2887083",
+  "https://www.mydealz.de/deals/gog-tropico-reloaded-fur-135eur-tropico-3-gold-edition-fur-409eur-tropico-4-fur-599eur-pc-2851299",
+  "https://www.mydealz.de/deals/geocaching-premium-30-tage-kostenlos-testen-kundigung-notwendig-neukundenruckkehrer-buchung-uber-app-iosandroid-2887066",
+  "https://www.mydealz.de/deals/shoop-x-etoro-110eur-cashback-auf-etoro-kontoeroffnung-fur-neukunden-mind-500eur-einzahlung-1-trade-erforderlich-2886979",
+  "https://www.mydealz.de/deals/edeka-frosta-pfannengerichte-versch-sorten-je-400g-500g-fur-229eur-0712-1212-229eur-mit-der-edeka-app-sonst-249eur-2887003",
+  "https://www.mydealz.de/deals/uptrip-auch-in-dezember-wochentlich-eine-karte-2887072",
+  "https://www.mydealz.de/deals/weinheim-kostenlos-bus-fahren-an-adventssamstagen-lokal-2887082"
  ],
  "whatsapp": "2026-12-01"
 }
