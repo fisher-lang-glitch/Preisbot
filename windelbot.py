@@ -105,9 +105,7 @@ def dm_suche(land, query, debug):
             continue
         prod = _produkte(daten)
         if debug and prod:
-            print(f"  [{land}] Beispiel-Schluessel: {sorted(prod[0].keys())[:30]}")
-            for p in prod:
-                print(f"  [{land}] VOLL: {json.dumps(p, ensure_ascii=False)[:4000]}")
+            print(f"  [{land}] {len(prod)} Treffer")
         if prod:
             return prod, None
         letzte_fehler.append("keine Produkte im JSON")
@@ -165,6 +163,15 @@ def main():
             if ueblich:
                 diff = (je / ueblich - 1) * 100
                 info += f" (üblich {ueblich:.3f} €, {diff:+.0f} %)"
+            alt_preis = (((p.get("tileData") or {}).get("price") or {}).get("price") or {})
+            alt_preis = {k: v for k, v in alt_preis.items() if k != "current"}
+            if alt_preis:
+                info += f" – 🏷️ dm-Aktion ({json.dumps(alt_preis, ensure_ascii=False)[:80]})"
+                if ok and not state["letzte_meldung"].get(schl + "|aktion"):
+                    meldungen.append(f"🏷️ dm zeigt einen Aktionspreis: {name}\n   {info}")
+                    state["letzte_meldung"][schl + "|aktion"] = je
+            else:
+                state["letzte_meldung"].pop(schl + "|aktion", None)
             if not ok:
                 info += " – ❌ nicht lieferbar"
             zeilen.append((je, f"• {name}\n   {info}"))
