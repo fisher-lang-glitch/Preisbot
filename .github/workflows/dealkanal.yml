@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       modus:
-        description: "normal / status (Marktlage jetzt) / beispiel (Beispiel-Posts an dich) / whatsapp (WhatsApp-Vorlage jetzt)"
+        description: "normal / status (Marktlage jetzt) / beispiel (Beispiel-Posts an dich) / whatsapp (WhatsApp-Vorlage jetzt) / willkommen (Begruessung in den Kanal)"
         required: false
         default: "status"
 

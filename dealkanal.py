@@ -8,6 +8,7 @@ Telegram-Ziel:
   sonst                           -> Vorschau an den privaten Chat (TELEGRAM_TOKEN/CHAT_ID)
 """
 import html
+import json
 import os
 import statistics
 import time
@@ -22,7 +23,7 @@ STATE = "dealkanal_state.json"
 MODUS = os.environ.get("BOT_MODUS", "normal").strip().lower()
 
 KANAL_TOKEN = os.environ.get("KANAL_TOKEN", "").strip()
-KANAL_ID = os.environ.get("KANAL_ID", "").strip()
+KANAL_ID = os.environ.get("KANAL_ID", "").strip() or json.load(open("dealkanal_config.json", encoding="utf-8")).get("kanal_id", "")
 PRIV_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 PRIV_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 LIVE = bool(KANAL_TOKEN and KANAL_ID)
@@ -146,6 +147,14 @@ def main():
                        f"🔗 <a href=\"{html.escape(d['link'])}\">Zum Deal</a>\n#CommunityDeal", privat=True)
                 break
         whatsapp_vorlage(cfg, st, jetzt)
+        return
+
+    if MODUS == "willkommen":
+        if not LIVE:
+            senden("⚠️ Kanal nicht erreichbar: KANAL_TOKEN fehlt.", privat=True)
+            return
+        senden(cfg["willkommen"])
+        senden("✅ Willkommens-Post ist im Kanal.", privat=True)
         return
 
     if MODUS == "whatsapp":
