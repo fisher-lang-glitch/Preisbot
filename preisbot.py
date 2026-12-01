@@ -198,10 +198,17 @@ def lager_aus_text(html):
 
 def seite_pruefen(eintrag):
     url = eintrag["url"]
-    try:
-        r = requests.get(url, headers=HEADERS, timeout=25)
-    except requests.RequestException as e:
-        return {"fehler": f"nicht erreichbar ({e.__class__.__name__})"}
+    for versuch in range(2):
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=25)
+        except requests.RequestException as e:
+            return {"fehler": f"nicht erreichbar ({e.__class__.__name__})"}
+        if r.status_code == 429 and versuch == 0:
+            time.sleep(30)  # Geizhals bremst: kurz warten, dann nochmal
+            continue
+        break
+    if r.status_code == 429:
+        return {"fehler": "gebremst", "gebremst": True}
     html = r.text or ""
     if r.status_code in (403, 429, 503) or any(w in html.lower()[:20000] for w in SPERR_WOERTER):
         return {"fehler": f"vom Shop blockiert (HTTP {r.status_code})"}
@@ -260,11 +267,27 @@ def main():
                  "sobald eine Karte unter deinem Wunschpreis auftaucht.")
 
     treffer, zeilen, fehler = [], [], []
+    gebremst = 0
     for e in artikel:
         name = e["name"]
+        if gebremst >= 2:
+            # Geizhals bremst: Rest nicht abfragen, beim naechsten Lauf wieder
+            alt = status["artikel"].get(e["url"], {})
+            if alt.get("preis") is not None:
+                zeilen.append(f"• {name}: {euro(alt['preis'])} (vom letzten Lauf)")
+            continue
         ergebnis = seite_pruefen(e)
         alt = status["artikel"].get(e["url"], {})
-        time.sleep(2)  # Shops schonen
+        time.sleep(8)  # Geizhals schonen
+
+        if ergebnis.get("gebremst"):
+            gebremst += 1
+            if gebremst == 1:
+                fehler.append("• Geizhals hat gebremst – einige Preise sind vom letzten Lauf, der Rest kommt beim nächsten Lauf.")
+            if alt.get("preis") is not None:
+                zeilen.append(f"• {name}: {euro(alt['preis'])} (vom letzten Lauf)")
+            continue
+        gebremst = 0
 
         if "fehler" in ergebnis:
             fehler.append(f"• {name}: {ergebnis['fehler']}")

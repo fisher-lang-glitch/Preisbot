@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: preisbot
+  group: geizhals
   cancel-in-progress: false
 
 jobs:
