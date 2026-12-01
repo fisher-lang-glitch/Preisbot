@@ -339,7 +339,24 @@ def main():
     _, stunde = jetzt_wien()
     heute = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     if MODUS == "status" or (stunde >= std_stunde and status.get("letzte_zusammenfassung") != heute):
-        text = "📋 <b>Preis-Bot – aktueller Stand</b>\n" + ("\n".join(zeilen) or "Keine Preise gelesen.")
+        # Die jeweils guenstigste Karte pro Variante ganz oben
+        beste = {}
+        for e in config["artikel"]:
+            p = status["artikel"].get(e["url"], {}).get("preis")
+            if p is None:
+                continue
+            v = "RX 9070 XT" if "XT" in e.get("muss_enthalten", "") else "RX 9070"
+            if v not in beste or p < beste[v][0]:
+                beste[v] = (p, e)
+        kopf = ""
+        for v in ("RX 9070", "RX 9070 XT"):
+            if v in beste:
+                p, e = beste[v]
+                hersteller = e["name"].split("–")[-1].split("(")[0].replace("alle", "").replace("-Modelle", "").strip()
+                kopf += (f"🏆 Günstigste {v}: <b>{euro(p)}</b>{uvp_text(p, e.get('uvp'))} – {hersteller}\n"
+                         f"<a href=\"{e['url']}\">→ zum Angebot</a>\n")
+        text = ("📋 <b>Preis-Bot – aktueller Stand</b>\n" + (kopf + "\n" if kopf else "")
+                + "<b>Alle Preise:</b>\n" + ("\n".join(zeilen) or "Keine Preise gelesen."))
         if fehler:
             text += "\n\n⚠️ <b>Nicht lesbar:</b>\n" + "\n".join(fehler)
         telegram(text)
