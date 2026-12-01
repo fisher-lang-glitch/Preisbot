@@ -1,0 +1,61 @@
+{
+ "verlauf": {
+  "RTX 5070": {
+   "2026-12-01": 1066.01
+  },
+  "RTX 5070 Ti": {
+   "2026-12-01": 1514.21
+  },
+  "RX 9070": {
+   "2026-12-01": 848.99
+  },
+  "RX 9070 XT": {
+   "2026-12-01": 984.9
+  },
+  "Ryzen 7 9800X3D": {
+   "2026-12-01": 370.08
+  },
+  "Ryzen 7 7800X3D": {
+   "2026-12-01": 291.43
+  },
+  "32 GB DDR5-6000 Kit (günstigstes)": {
+   "2026-12-01": 535.9
+  },
+  "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": {
+   "2026-12-01": 191.5
+  },
+  "Samsung 990 PRO 2 TB": {
+   "2026-12-01": 441.67
+  },
+  "PS5 Pro": {
+   "2026-12-01": 1879.0
+  },
+  "PS5 Digital": {
+   "2026-12-01": 829.0
+  },
+  "PS5 mit Laufwerk": {
+   "2026-12-01": 929.0
+  },
+  "Switch 2": {
+   "2026-12-01": 469.0
+  }
+ },
+ "gepostet": {},
+ "naechstes": 0,
+ "tagesbericht": "",
+ "letzter_preis": {
+  "RTX 5070": 1066.01,
+  "RTX 5070 Ti": 1514.21,
+  "RX 9070": 848.99,
+  "RX 9070 XT": 984.9,
+  "Ryzen 7 9800X3D": 370.08,
+  "Ryzen 7 7800X3D": 291.43,
+  "32 GB DDR5-6000 Kit (günstigstes)": 535.9,
+  "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 191.5,
+  "Samsung 990 PRO 2 TB": 441.67,
+  "PS5 Pro": 1879.0,
+  "PS5 Digital": 829.0,
+  "PS5 mit Laufwerk": 929.0,
+  "Switch 2": 469.0
+ }
+}
