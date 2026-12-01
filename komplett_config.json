@@ -21,30 +21,38 @@
     },
     {
       "teil": "Mainboard",
-      "name": "MSI MAG B850 Tomahawk MAX WIFI",
+      "name": "B850-Board mit WLAN (MSI Tomahawk MAX / ASUS TUF Plus)",
       "urls": [
-        "https://geizhals.at/msi-mag-b850-tomahawk-max-wifi-a3383450.html?hloc=at&hloc=de"
+        "https://geizhals.at/msi-mag-b850-tomahawk-max-wifi-a3383450.html?hloc=at&hloc=de",
+        "https://geizhals.at/a3381526.html?hloc=at&hloc=de"
       ],
       "muss_enthalten": "B850",
       "uvp": null
     },
     {
       "teil": "Arbeitsspeicher",
-      "name": "32 GB DDR5-6000 CL30",
+      "name": "32 GB (2×16) DDR5-6000 CL30, 7 Kits",
       "urls": [
         "https://geizhals.at/g-skill-flare-x5-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-fx5-a2921918.html?hloc=at&hloc=de",
-        "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de"
+        "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de",
+        "https://geizhals.at/a2998430.html?hloc=at&hloc=de",
+        "https://geizhals.at/a2818668.html?hloc=at&hloc=de",
+        "https://geizhals.at/a2815824.html?hloc=at&hloc=de",
+        "https://geizhals.at/a2815884.html?hloc=at&hloc=de",
+        "https://geizhals.at/a3204206.html?hloc=at&hloc=de"
       ],
       "muss_enthalten": "DDR5",
       "uvp": null
     },
     {
       "teil": "SSD",
-      "name": "Samsung 990 PRO 2 TB",
+      "name": "1 TB M.2 PCIe 4.0 (990 PRO / SN850X / KC3000)",
       "urls": [
-        "https://geizhals.at/samsung-ssd-990-pro-2tb-mz-v9p2t0bw-a2795958.html?hloc=at&hloc=de"
+        "https://geizhals.at/a2795961.html?hloc=at&hloc=de",
+        "https://geizhals.at/a2770162.html?hloc=at&hloc=de",
+        "https://geizhals.at/a2621456.html?hloc=at&hloc=de"
       ],
-      "muss_enthalten": "990 PRO",
+      "muss_enthalten": "1TB",
       "uvp": null
     },
     {
@@ -76,22 +84,28 @@
     },
     {
       "teil": "Grafikkarte",
-      "name": "RX 9070 (ASRock/ASUS)",
+      "name": "RX 9070 (alle Hersteller)",
       "variante": "RX 9070",
       "urls": [
+        "https://geizhals.at/sapphire-pulse-radeon-rx-9070-11349-03-20g-a3430020.html?hloc=at&hloc=de",
+        "https://geizhals.at/gigabyte-radeon-rx-9070-gaming-oc-16g-gv-r9070gaming-oc-16gd-a3430841.html?hloc=at&hloc=de",
         "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de",
-        "https://geizhals.at/asus-radeon-rx-9070-v191865.html?hloc=at&hloc=de"
+        "https://geizhals.at/asus-radeon-rx-9070-v191865.html?hloc=at&hloc=de",
+        "https://geizhals.at/powercolor-radeon-rx-9070-v191905.html?hloc=at&hloc=de",
+        "https://geizhals.at/xfx-radeon-rx-9070-v191958.html?hloc=at&hloc=de"
       ],
       "muss_enthalten": "9070",
       "uvp": 629
     },
     {
       "teil": "Grafikkarte",
-      "name": "RX 9070 XT (Gigabyte/PowerColor)",
+      "name": "RX 9070 XT (alle gelisteten)",
       "variante": "RX 9070 XT",
       "urls": [
         "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de",
-        "https://geizhals.at/powercolor-radeon-rx-9070-xt-v188670.html?hloc=at&hloc=de"
+        "https://geizhals.at/powercolor-radeon-rx-9070-xt-v188670.html?hloc=at&hloc=de",
+        "https://geizhals.at/sapphire-pulse-radeon-rx-9070-xt-11348-03-20g-a3429991.html?hloc=at&hloc=de",
+        "https://geizhals.at/sapphire-pure-radeon-rx-9070-xt-11348-02-20g-a3429921.html?hloc=at&hloc=de"
       ],
       "muss_enthalten": "9070 XT",
       "uvp": 689
