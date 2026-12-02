@@ -73,31 +73,37 @@
    "2026-12-02": 199.0
   },
   "Sony WH-1000XM6": {
-   "2026-12-01": 329.75
+   "2026-12-01": 329.75,
+   "2026-12-02": 329.75
   },
   "Meta Quest 3 512 GB": {
-   "2026-12-01": 619.99
+   "2026-12-01": 619.99,
+   "2026-12-02": 619.99
   },
   "Galaxy S26 256 GB": {
-   "2026-12-01": 699.0
+   "2026-12-01": 699.0,
+   "2026-12-02": 699.0
   },
   "Pixel 10 Pro 128 GB": {
-   "2026-12-01": 699.0
+   "2026-12-01": 699.0,
+   "2026-12-02": 699.0
   },
   "iPad 11 (A16) 128 GB WLAN": {
-   "2026-12-01": 439.0
+   "2026-12-01": 439.0,
+   "2026-12-02": 439.0
   },
   "Gigabyte G27Q26 (27 Zoll WQHD, 260 Hz)": {
-   "2026-12-01": 161.24
+   "2026-12-01": 161.24,
+   "2026-12-02": 161.24
   }
  },
  "gepostet": {},
- "naechstes": 18,
+ "naechstes": 3,
  "tagesbericht": "2026-12-01",
  "letzter_preis": {
   "RTX 5070": 1027.93,
   "RTX 5070 Ti": 1554.54,
-  "RX 9070": 868.99,
+  "RX 9070": 869.0,
   "RX 9070 XT": 888.0,
   "Ryzen 7 9800X3D": 369.08,
   "Ryzen 7 7800X3D": 298.0,
@@ -428,7 +434,37 @@
   "https://www.preisjaeger.at/deals/interspar-keksebacken-mit-ingo-gratis-373845",
   "https://www.mydealz.de/deals/notebooksbilliger-acer-swift-lite-16-16-wuxga-ips-1610-intel-core-3-n355-8-gb-ram-256-gb-ssd-14-kg-fur-30799-eur-inkl-versand-2887329",
   "https://www.mydealz.de/deals/penny-15-rabatt-auf-den-gesamten-einkauf-adventskalender-2-turchen-4-tage-gultig-mit-app-2887363",
-  "https://www.mydealz.de/deals/drivermax-18-pro-1-jahreslizenz-windows-kostenlos-im-adventskalender-newsletter-2887126"
+  "https://www.mydealz.de/deals/drivermax-18-pro-1-jahreslizenz-windows-kostenlos-im-adventskalender-newsletter-2887126",
+  "https://www.mydealz.de/deals/connox-vitra-hal-re-wood-in-tiefschwarz-eiche-natur-design-von-jasper-morrison-2010-2871137",
+  "https://www.mydealz.de/deals/lokal-celle-freifahrt-vom-weihnachtsmarkt-nach-hause-2887378",
+  "https://www.mydealz.de/deals/in-the-grey-499eur-hd-digital-apple-tv-2887409",
+  "https://www.mydealz.de/deals/digimon-story-time-stranger-3499eur-playstation-5-ps5-amazon-prime-mediamarkt-saturn-abholung-2887411",
+  "https://www.mydealz.de/deals/stanley-1913-classic-legendary-thermobehalter-094l-fur-essen-halt-bis-zu-20-stunden-heiss-spulmaschinenfest-prime-2887285",
+  "https://www.mydealz.de/deals/trs-knoblauchpulver-100-reiner-knoblauch-gemahlen-100-g-spar-abo-mogl-primejoybuy-2865725",
+  "https://www.mydealz.de/deals/pixi-buch-sonderauflage-paul-und-das-ehrenamt-kostenlos-bestellbar-freebie-2679308",
+  "https://www.mydealz.de/deals/rennrad-giant-tcr-advanced-1-carbon-rahmenssdi2-105-2025-xl-2887324",
+  "https://www.mydealz.de/deals/amazon-philips-65pus706112-65-zoll-smart-tv-ultra-hd-titan-os-dolby-atmos-sound-hdr10-inkl-lieferung-bis-ins-wunschzimmer-2887103",
+  "https://www.mydealz.de/deals/sony-oled-tv-65-zoll-bravia-6-120-hz-nativ-google-tv-2887350",
+  "https://www.mydealz.de/deals/sennheiser-momentum-4-wireless-over-ear-kopfhorer-anc-refurbished-ebay-2887344",
+  "https://www.mydealz.de/deals/hisense-75e7s-pro-75-zoll-tv-qled-4k-fernseher-2887296",
+  "https://www.mydealz.de/deals/cb-pocketbook-era-lite-ebook-reader-stone-green-generaluberholt-mit-cover-2887295",
+  "https://www.mydealz.de/deals/ppreisfehler-ironmaxx-proteinriegl-box-versch-sorten-wie-lava-bar-18x40g-2887420",
+  "https://www.mydealz.de/deals/wenger-carry-on-koffer-handgepack-2885049",
+  "https://www.mydealz.de/deals/mediamarkt-saturn-dreame-x50-ultra-complete-saug-wischroboter-20000-pa-proleap-6-cm-kletterhilfe-80-c-heisswasser-fur-499-eur-2886705",
+  "https://www.mydealz.de/deals/primestanley-1913-quencher-h20-flowstate-trinkbecher-118l-azure-2885862",
+  "https://www.mydealz.de/deals/joyfurnos-aktenschrank-mit-5-ebenen-in-weiss-40-x-80-x-180-cm-stahl-verstellbare-boden-schloss-2886290",
+  "https://www.mydealz.de/deals/corporate-benefits-dyson-airwrap-id-multi-haarstyler-haartrockner-verschiedene-farben-2886043",
+  "https://www.mydealz.de/deals/vrr-rhein-ruhr-eezynrw-2-fahren-1-zahlt-50-zu-zweit-bus-bahn-bis-612-2886834",
+  "https://www.mydealz.de/deals/lokal-edeka-gratis-haribo-150g-diverse-sorten-10eur-mbw-edeka-app-adventskalender-2885152",
+  "https://www.mydealz.de/deals/segmuller-gutscheine-kombinierbar-2886426",
+  "https://www.mydealz.de/deals/akon-trouble-20th-anniversary-reissue-vinyl-2882777",
+  "https://www.mydealz.de/deals/mcfarlane-actionfiguren-ab-1039-zb-wonder-woman-2887002",
+  "https://www.mydealz.de/deals/ebook-kindle-morgan-housel-2025-the-art-of-spending-money-simple-choices-for-a-richer-life-buch-amazon-2882529",
+  "https://www.mydealz.de/deals/brettspiell-trickerion-bgg-80-drei-erweiterungen-2886498",
+  "https://www.mydealz.de/deals/heidepark-flexticket-fur-2027-2886750",
+  "https://www.mydealz.de/deals/prime-the-verve-urban-hymns-vinyl-2lp-2876063",
+  "https://www.mydealz.de/deals/action-silvergear-lasergame-spielset-fur-2-spieler-2-infrarot-blaster-2-brustzielscheiben-licht-soundeffekte-ab-0912-2887158",
+  "https://www.mydealz.de/deals/playmobil-grosse-feuerwache-9462-2884692"
  ],
  "whatsapp": "2026-12-01"
 }
