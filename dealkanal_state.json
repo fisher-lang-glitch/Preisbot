@@ -26,7 +26,7 @@
   },
   "32 GB DDR5-6000 Kit (günstigstes)": {
    "2026-12-01": 535.9,
-   "2026-12-02": 543.91
+   "2026-12-02": 540.0
   },
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": {
    "2026-12-01": 191.5,
@@ -34,7 +34,7 @@
   },
   "Samsung 990 PRO 2 TB": {
    "2026-12-01": 440.8,
-   "2026-12-02": 440.77
+   "2026-12-02": 440.74
   },
   "PS5 Pro": {
    "2026-12-01": 1878.99,
@@ -98,18 +98,18 @@
   }
  },
  "gepostet": {},
- "naechstes": 3,
+ "naechstes": 12,
  "tagesbericht": "2026-12-01",
  "letzter_preis": {
   "RTX 5070": 1027.93,
   "RTX 5070 Ti": 1554.54,
   "RX 9070": 869.0,
   "RX 9070 XT": 888.0,
-  "Ryzen 7 9800X3D": 369.08,
+  "Ryzen 7 9800X3D": 370.08,
   "Ryzen 7 7800X3D": 298.0,
-  "32 GB DDR5-6000 Kit (günstigstes)": 543.91,
+  "32 GB DDR5-6000 Kit (günstigstes)": 540.0,
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 191.5,
-  "Samsung 990 PRO 2 TB": 440.77,
+  "Samsung 990 PRO 2 TB": 440.74,
   "PS5 Pro": 1878.99,
   "PS5 Digital": 829.0,
   "PS5 mit Laufwerk": 929.0,
@@ -464,7 +464,43 @@
   "https://www.mydealz.de/deals/heidepark-flexticket-fur-2027-2886750",
   "https://www.mydealz.de/deals/prime-the-verve-urban-hymns-vinyl-2lp-2876063",
   "https://www.mydealz.de/deals/action-silvergear-lasergame-spielset-fur-2-spieler-2-infrarot-blaster-2-brustzielscheiben-licht-soundeffekte-ab-0912-2887158",
-  "https://www.mydealz.de/deals/playmobil-grosse-feuerwache-9462-2884692"
+  "https://www.mydealz.de/deals/playmobil-grosse-feuerwache-9462-2884692",
+  "https://www.preisjaeger.at/deals/payback-osterreich-5-rabatt-im-payback-pramienshop-auf-alle-gutscheine-bis-03012027-373853",
+  "https://www.preisjaeger.at/gutschein/libropagro-15-fur-150-os-jo-app-373854",
+  "https://www.preisjaeger.at/deals/der-nikolo-kommt-in-die-westfield-shopping-city-sud-373851",
+  "https://www.preisjaeger.at/gutschein/interspar-nur-am-812-bis-20-auf-alle-spielwaren-online-und-in-den-filialen-373852",
+  "https://www.preisjaeger.at/deals/elegoo-pla-cf-3d-druck-filament-5-kg-fur-1144-eurkg-alle-farben-technisches-filament-fur-deinen-3d-drucker-373846",
+  "https://www.preisjaeger.at/deals/christbaum-bei-ikea-bratislava-fur-effektiv-12-euro-373847",
+  "https://www.mydealz.de/deals/15-pack-7500-blatt-viking-economy-din-a4-druckerpapier-80-gm2-fur-3898eur-packpreis-260eur-5-cb-mit-topcashback-viking-erstbesteller-2887475",
+  "https://www.mydealz.de/deals/bruder-mannesmann-schlosserhammer-300-g-din-1041-stahlstiel-m76503-500g-462eur-prime-2870685",
+  "https://www.mydealz.de/deals/lego-creator-3in1-spaceshuttle-31134-144-teile-ab-6-jahren-prime-2887477",
+  "https://www.mydealz.de/deals/amiibo-meta-knight-schatten-stern-kirby-air-riders-nintendo-switch-2-otto-up-plus-2845279",
+  "https://www.mydealz.de/deals/einhell-e-case-gratis-zu-einhell-power-x-change-aktionsprodukt-2887509",
+  "https://www.mydealz.de/deals/victorinox-swiss-made-korkenzieher-mit-integriertem-kapselschneider-prime-2841112",
+  "https://www.mydealz.de/deals/european-sleeper-flash-sale-nachtzug-berlin-paris-brussel-prag-fur-39eur-inkl-5er-liegeabteil-2887367",
+  "https://www.mydealz.de/deals/code-vein-ii-playstation-5-fur-2999eur-amazon-prime-media-markt-abholung-2875610",
+  "https://www.mydealz.de/deals/tonies-milas-weihnachtsreise-fur-1499-eur-adventskalender-tonie-2026-hugendubel-2887465",
+  "https://www.mydealz.de/deals/lokal-dusseldorf-kostenloser-weihnachtsbaum-bei-obi-fur-schulen-kitas-und-soziale-einrichtungen-2887514",
+  "https://www.mydealz.de/deals/edifier-es850nb-kabellose-over-ear-kopfhorer-versch-farben-45-db-anc-hi-res-audio-wireless-ldac-92h-spielzeit-multipoint-2887473",
+  "https://www.mydealz.de/deals/e-mtb-light-lapierre-ezesty-am-84-carbonfazua-480whlyriksuper-deluxe186kg-m-2887455",
+  "https://www.mydealz.de/deals/razer-ps5-controller-schnellladestation-midnight-black-fur-1699eur-media-markt-abholung-2873722",
+  "https://www.mydealz.de/deals/hagebau-ninja-heissluft-fritteuse-foodi-af200eu-2882497",
+  "https://www.mydealz.de/deals/cb-dyson-supersonic-r-haartrockner-2879521",
+  "https://www.mydealz.de/deals/old-spice-captain-3-in-1-duschgel-fur-haar-gesicht-und-korper-250-ml-prime-spar-abo-2887461",
+  "https://www.mydealz.de/deals/sparpreisangebote-bahn-sncf-tgv-nach-frankreich-ab-2999-euro-2887349",
+  "https://www.mydealz.de/deals/thalia-apple-ebookde-weihnachtskusse-am-leuchtturm-verliebte-kusse-1-eigenstandiger-roman-411190-bew-2887488",
+  "https://www.mydealz.de/deals/multigutschein-premier-inn-fur-zwei-personen-inkl-fruhstuck-2887252",
+  "https://www.mydealz.de/deals/rewe-frosta-pfannengerichte-500g-packungen-sowie-480g-packungen-vegetarisch-und-diese-fur-rechnerisch-fur-192eur-durch-rewe-bonus-2887347",
+  "https://www.mydealz.de/deals/starvault-vr-kostenlos-fur-steam-pc-2887495",
+  "https://www.mydealz.de/deals/by-amazon-cola-24-x-330-ml-2887337",
+  "https://www.mydealz.de/deals/dead-space-digital-deluxe-edition-xbox-series-xs-microsoft-2887361",
+  "https://www.mydealz.de/deals/bluebrixx-pro-109576-the-grinch-mt-crumpit-spielset-2438-klemmbausteine-24-centteil-2887306",
+  "https://www.mydealz.de/deals/375-zinsen-commerzbank-fur-6-monate-tagesgeld-girokonto-2887322",
+  "https://www.mydealz.de/deals/amazon-brennenstuhl-steckdosenadapter-mit-uberspannungsschutz-13500-a-fur-625-eur-im-spar-abo-2887318",
+  "https://www.mydealz.de/deals/jayo-pla-matte-748eurkg-2884474",
+  "https://www.mydealz.de/deals/evektiv-1579eur-apple-macbook-air-15-2026-m524512gb-5-cashback-2885296",
+  "https://www.mydealz.de/deals/sonos-era-100-sl-paar-streaming-lautsprecher-schwarz-doppelpack-2886634",
+  "https://www.mydealz.de/deals/samsung-gq77s94hatxzg-s94h-77-oled-2887122"
  ],
  "whatsapp": "2026-12-01"
 }
