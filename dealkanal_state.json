@@ -30,11 +30,11 @@
   },
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": {
    "2026-12-01": 191.5,
-   "2026-12-02": 191.5
+   "2026-12-02": 189.9
   },
   "Samsung 990 PRO 2 TB": {
    "2026-12-01": 440.8,
-   "2026-12-02": 440.74
+   "2026-12-02": 439.98
   },
   "PS5 Pro": {
    "2026-12-01": 1878.99,
@@ -58,7 +58,7 @@
   },
   "iPhone 17 Pro 256 GB": {
    "2026-12-01": 1198.0,
-   "2026-12-02": 1198.0
+   "2026-12-02": 1169.0
   },
   "iPhone 17 256 GB": {
    "2026-12-01": 970.0,
@@ -98,7 +98,7 @@
   }
  },
  "gepostet": {},
- "naechstes": 6,
+ "naechstes": 15,
  "tagesbericht": "2026-12-01",
  "letzter_preis": {
   "RTX 5070": 1027.96,
@@ -107,15 +107,15 @@
   "RX 9070 XT": 906.42,
   "Ryzen 7 9800X3D": 369.08,
   "Ryzen 7 7800X3D": 298.0,
-  "32 GB DDR5-6000 Kit (günstigstes)": 540.0,
-  "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 191.5,
-  "Samsung 990 PRO 2 TB": 440.74,
-  "PS5 Pro": 1878.99,
+  "32 GB DDR5-6000 Kit (günstigstes)": 543.85,
+  "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 189.9,
+  "Samsung 990 PRO 2 TB": 439.98,
+  "PS5 Pro": 1879.0,
   "PS5 Digital": 829.0,
   "PS5 mit Laufwerk": 929.0,
   "Switch 2": 469.0,
   "RTX 5080": 1999.0,
-  "iPhone 17 Pro 256 GB": 1198.0,
+  "iPhone 17 Pro 256 GB": 1169.0,
   "iPhone 17 256 GB": 988.0,
   "Galaxy S26 Ultra 256 GB": 1005.0,
   "AirPods Pro 3": 199.0,
@@ -574,7 +574,42 @@
   "https://www.mydealz.de/deals/xpeng-p7-plus-lr-mit-749kwh-rwd-313-ps-dt-neuwagenforderfahig-2887618",
   "https://www.mydealz.de/deals/emden-stadtbusse-gratis-zum-weihnachtsmarkt-100-fr-ab-13-uhr-bis-so-4-2012-2887640",
   "https://www.mydealz.de/deals/lisen-240w-usb-c-ladekabel-set-4-stuck-2x-1m-2x-15m-pd-31-e-marker-30-chip-48-fach-geflochten-macbook-iphone-etc-prime-2887621",
-  "https://www.mydealz.de/deals/philips-barista-brew-psa321801-halbautomatische-espressomaschine-58mm-siebtrager-pid-regelung-vorbruhen-integriertes-mahlwerk-2852400"
+  "https://www.mydealz.de/deals/philips-barista-brew-psa321801-halbautomatische-espressomaschine-58mm-siebtrager-pid-regelung-vorbruhen-integriertes-mahlwerk-2852400",
+  "https://www.preisjaeger.at/deals/mediamarkt-gratis-versand-auf-alles-371187",
+  "https://www.preisjaeger.at/deals/doyourfitness-multifunktionshante-set-flexibel-einfach-zwischen-3-24-kg-austauschbar-373878",
+  "https://www.preisjaeger.at/deals/lego-harry-potter-buchstutze-hogwarts-express-373355",
+  "https://www.preisjaeger.at/deals/overclocked-a-history-of-violence-pc-kostenlos-bei-gog-holen-und-behalten-373879",
+  "https://www.preisjaeger.at/deals/lego-technic-42227-jeep-wrangler-rubicon-gelandewagen-373872",
+  "https://www.mydealz.de/deals/mein-schiff-angebote-der-woche-7-nachte-kanaren-madeira-aussenkabine-899eur-pp-14-17-nachte-karibik-inkl-flug-ab-2199eur-vollpension-2887822",
+  "https://www.mydealz.de/deals/gravitrax-base-adventskalender-slopes-2025-von-ravensburger-fur-1499eur-buecherdethalia-2887802",
+  "https://www.mydealz.de/deals/einhell-akku-laubblaser-gp-lb-18200-li-e-solo-brushless-200-kmh-670-m3h-ohne-akku-ladegerat-2887546",
+  "https://www.mydealz.de/deals/asics-sportstyle-saucony-originals-sale-zb-saucony-azura-og-asics-gt-2160-saucony-grid-aura-x-grossen-siehe-dealtext-2860390",
+  "https://www.mydealz.de/deals/amazon-fujinon-xf150-600mmf56-8-r-lm-ois-wr-300eur-cashback-moglich-2887634",
+  "https://www.mydealz.de/deals/etnies-cinch-smu-kinder-bzw-damen-sneaker-gr-275-38-12-skater-schuhe-mit-spinnen-print-2863595",
+  "https://www.mydealz.de/deals/mattel-games-phase-10-strategy-brettspiel-amazon-primejoybuy-plus-2867866",
+  "https://www.mydealz.de/deals/hhrpers-bazaar-1-jahr-kostenlos-2887793",
+  "https://www.mydealz.de/deals/joybuy-marstek-venus-e-30-512-kwh-2887662",
+  "https://www.mydealz.de/deals/hawesko-weihnachtspakete-2887735",
+  "https://www.mydealz.de/deals/frankfurt-nord-knut-shuttle-gratis-100-12-1912-mit-jadvent-2887690",
+  "https://www.mydealz.de/deals/paw-patrol-helfer-auf-vier-pfoten-dinowelt-nintendo-switch-kinderspiel-fur-2708-eur-inkl-versand-amazonfr-2887574",
+  "https://www.mydealz.de/deals/verfugbarkeitsdeal-steam-machine-512-gb-direkt-verfugbar-ohne-warteschlange-2878219",
+  "https://www.mydealz.de/deals/bosch-akku-schlagbohrschrauber-gsb-18v-21-55-nm-inkl-2-20-ah-und-ladegerat-mit-softbag-2887804",
+  "https://www.mydealz.de/deals/uhu-rollafix-packband-braun-50-m-x-50-mm-3er-eco-pack-prime-2887577",
+  "https://www.mydealz.de/deals/sammeldeal-new-balance-610t-3-farben-bis-gr-465-fur-5460eur-versand-einzelstucke-ab-4550eur-versand-2887767",
+  "https://www.mydealz.de/deals/philips-sonicare-8000-diamond-clean-schallzahnburste-schwarz-inkl-reiseetui-mit-25-dm-app-coupon-7fach-payback-2887669",
+  "https://www.mydealz.de/deals/galeria-advendskalender-nur-heute-30-rabatt-auf-pullover-strick-2887715",
+  "https://www.mydealz.de/deals/london-im-januar-hin-und-ruckflug-ab-kolnbonn-fur-3999-eur-2887702",
+  "https://www.mydealz.de/deals/roborock-qrevo-s-pro-saugroboterwischroboter-effektiv-29766eur-uber-topcashback-moglich-2887532",
+  "https://www.mydealz.de/deals/fluge-nach-vietnam-hanoi-inkl-ruckflug-von-munchen-dusseldorf-und-frankfurt-dez-mai-etihad-2887247",
+  "https://www.mydealz.de/deals/tirol-4-nachte-all-inclusive-2-tages-skipass-glungezer-gasthof-stangl-bei-innsbruck-ab-599-eur-fur-2-inkl-ortstaxe-jan-marz-2887687",
+  "https://www.mydealz.de/deals/daemon-x-machina-titanic-scion-playstation-5-fur-3499eur-amazon-prime-2887765",
+  "https://www.mydealz.de/deals/kosmos-monkey-fun-die-affen-sind-los-brettspiel-683740-bgg-610-ab-8-jahren-fur-1-4-personen-2887766",
+  "https://www.mydealz.de/deals/limango-paperblanks-kalender-und-notizbucher-ab-899-eur-vsk-mbw-von-999-eur-journaling-2887637",
+  "https://www.mydealz.de/deals/nintendo-switch-2-konsole-38590eur-eff-346eur-mit-cashback-eu-version-33eur-rabatt-bei-paypal-zahlung-black-friday-2887783",
+  "https://www.mydealz.de/deals/coros-pace-4-fur-nur-215eur-statt-269eur-2887535",
+  "https://www.mydealz.de/deals/fischer-flickbox-9-teiliges-fahrrad-reparaturset-prime-2887711",
+  "https://www.mydealz.de/deals/disney-lorcana-tcg-unbekannte-wildnis-schatzkiste-der-luminari-8-booster-packs-2887677",
+  "https://www.mydealz.de/deals/nintendo-switch-sports-resort-3499eur-nintendo-switch-2-2887794"
  ],
  "whatsapp": "2026-12-01"
 }
