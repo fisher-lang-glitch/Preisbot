@@ -1,315 +1,364 @@
 {
-  "_hinweis": "Öffentlicher Deal-Kanal (Gaming-Hardware DACH). Postet nur echte 30-Tage-Tiefstpreise.",
-  "produkte_pro_lauf": 9,
-  "pause_sekunden": 8,
-  "mindest_tage_verlauf": 5,
-  "neues_tief_ab_prozent": 1,
-  "unter_schnitt_ab_prozent": 4,
-  "erneut_posten_ab_prozent": 2,
-  "posten_von": 7,
-  "posten_bis": 23,
-  "tagesbericht_um": 19,
-  "fusszeile": "",
-  "produkte": [
-    {
-      "kategorie": "Grafikkarten",
-      "name": "RTX 5070",
-      "urls": [
-        "https://geizhals.at/pny-geforce-rtx-5070-triple-fan-a3395746.html?hloc=at&hloc=de",
-        "https://geizhals.at/asus-prime-geforce-rtx-5070-a3382475.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "5070",
-      "uvp": 649
-    },
-    {
-      "kategorie": "Grafikkarten",
-      "name": "RTX 5070 Ti",
-      "urls": [
-        "https://geizhals.at/msi-geforce-rtx-5070-ti-16g-gaming-trio-oc-a3445122.html?hloc=at&hloc=de",
-        "https://geizhals.at/msi-geforce-rtx-5070-ti-16g-ventus-3x-pz-oc-a3796343.html?hloc=at&hloc=de",
-        "https://geizhals.at/asus-prime-geforce-rtx-5070-ti-a3382469.html?hloc=at&hloc=de",
-        "https://geizhals.at/pny-geforce-rtx-5070-ti-argb-epic-x-rgb-overclocked-triple-fan-a3395484.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "5070 Ti",
-      "uvp": 879
-    },
-    {
-      "kategorie": "Grafikkarten",
-      "name": "RX 9070",
-      "urls": [
-        "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de",
-        "https://geizhals.at/asus-radeon-rx-9070-v191865.html?hloc=at&hloc=de",
-        "https://geizhals.at/powercolor-radeon-rx-9070-v191905.html?hloc=at&hloc=de",
-        "https://geizhals.at/xfx-radeon-rx-9070-v191958.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "9070",
-      "uvp": 629
-    },
-    {
-      "kategorie": "Grafikkarten",
-      "name": "RX 9070 XT",
-      "urls": [
-        "https://geizhals.at/sapphire-radeon-rx-9070-xt-v191840.html?hloc=at&hloc=de",
-        "https://geizhals.at/xfx-radeon-rx-9070-xt-v191876.html?hloc=at&hloc=de",
-        "https://geizhals.at/asus-radeon-rx-9070-xt-v191864.html?hloc=at&hloc=de",
-        "https://geizhals.at/asrock-radeon-rx-9070-xt-v191853.html?hloc=at&hloc=de",
-        "https://geizhals.at/powercolor-radeon-rx-9070-xt-v188670.html?hloc=at&hloc=de",
-        "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "9070 XT",
-      "uvp": 689
-    },
-    {
-      "kategorie": "Grafikkarten",
-      "name": "RTX 5080",
-      "urls": [
-        "https://geizhals.at/gigabyte-geforce-rtx-5080-v186706.html?hloc=at&hloc=de",
-        "https://geizhals.at/msi-geforce-rtx-5080-v186760.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "5080",
-      "uvp": 1169
-    },
-    {
-      "kategorie": "Prozessoren",
-      "name": "Ryzen 7 9800X3D",
-      "urls": [
-        "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "9800X3D",
-      "uvp": 529
-    },
-    {
-      "kategorie": "Prozessoren",
-      "name": "Ryzen 7 7800X3D",
-      "urls": [
-        "https://geizhals.at/amd-ryzen-7-7800x3d-100-100000910wof-a2872148.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "7800X3D",
-      "uvp": 499
-    },
-    {
-      "kategorie": "Arbeitsspeicher",
-      "name": "32 GB DDR5-6000 Kit (günstigstes)",
-      "urls": [
-        "https://geizhals.at/g-skill-flare-x5-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-fx5-a2921918.html?hloc=at&hloc=de",
-        "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de",
-        "https://geizhals.at/corsair-vengeance-grau-dimm-kit-32gb-cmk32gx5m2b6000z30-a2998430.html?hloc=at&hloc=de",
-        "https://geizhals.at/corsair-vengeance-rgb-grau-dimm-kit-32gb-cmh32gx5m2b6000z30k-a2866139.html?hloc=at&hloc=de",
-        "https://geizhals.at/g-skill-trident-z5-neo-rgb-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-tz5nr-a2815824.html?hloc=at&hloc=de",
-        "https://geizhals.at/g-skill-trident-z5-neo-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-tz5n-a2815884.html?hloc=at&hloc=de",
-        "https://geizhals.at/patriot-viper-venom-rgb-dimm-32gb-pvv532g600c30k-a3204206.html?hloc=at&hloc=de",
-        "https://geizhals.at/crucial-pro-overclocking-dimm-kit-32gb-cp2k16g60c36u5b-a3138650.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "DDR5",
-      "uvp": null
-    },
-    {
-      "kategorie": "SSDs",
-      "name": "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)",
-      "urls": [
-        "https://geizhals.at/samsung-ssd-990-pro-1tb-mz-v9p1t0bw-a2795961.html?hloc=at&hloc=de",
-        "https://geizhals.at/western-digital-wd-black-sn850x-nvme-ssd-1tb-wds100t2x0e-a2770162.html?hloc=at&hloc=de",
-        "https://geizhals.at/kingston-kc3000-pcie-4-0-nvme-ssd-1tb-skc3000s-1024g-a2621456.html?hloc=at&hloc=de",
-        "https://geizhals.at/western-digital-wd-black-sn7100-nvme-ssd-1tb-wds100t4x0e-00cja0-a3372709.html?hloc=at&hloc=de",
-        "https://geizhals.at/lexar-nm790-1tb-lnm790x001t-rnnng-a2956604.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "1TB",
-      "uvp": null
-    },
-    {
-      "kategorie": "SSDs",
-      "name": "Samsung 990 PRO 2 TB",
-      "urls": [
-        "https://geizhals.at/samsung-ssd-990-pro-2tb-mz-v9p2t0bw-a2795958.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "990 PRO",
-      "uvp": 324.9
-    },
-    {
-      "kategorie": "Konsolen",
-      "name": "PS5 Pro",
-      "urls": [
-        "https://geizhals.at/sony-playstation-5-pro-a3298140.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "5 Pro",
-      "uvp": 899.99
-    },
-    {
-      "kategorie": "Konsolen",
-      "name": "PS5 Digital",
-      "urls": [
-        "https://geizhals.at/sony-playstation-5-slim-digital-edition-a3607040.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "Digital",
-      "uvp": 599.99
-    },
-    {
-      "kategorie": "Konsolen",
-      "name": "PS5 mit Laufwerk",
-      "urls": [
-        "https://geizhals.at/sony-playstation-5-slim-a3039116.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "PlayStation 5",
-      "uvp": 649.99
-    },
-    {
-      "kategorie": "Konsolen",
-      "name": "Switch 2",
-      "urls": [
-        "https://geizhals.at/nintendo-switch-2-a3461948.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "Switch 2",
-      "uvp": 499.99
-    },
-    {
-      "kategorie": "Smartphones",
-      "name": "iPhone 17 Pro 256 GB",
-      "urls": [
-        "https://geizhals.at/apple-iphone-17-pro-256gb-tiefblau-a3587161.html?hloc=at&hloc=de",
-        "https://geizhals.at/apple-iphone-17-pro-256gb-cosmic-orange-a3587160.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "17 Pro",
-      "uvp": 1299
-    },
-    {
-      "kategorie": "Smartphones",
-      "name": "iPhone 17 256 GB",
-      "urls": [
-        "https://geizhals.at/apple-iphone-17-256gb-schwarz-a3587125.html?hloc=at&hloc=de",
-        "https://geizhals.at/apple-iphone-17-256gb-nebelblau-a3587147.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "iPhone 17",
-      "uvp": 949
-    },
-    {
-      "kategorie": "Smartphones",
-      "name": "Galaxy S26 Ultra 256 GB",
-      "urls": [
-        "https://geizhals.at/samsung-galaxy-s26-ultra-256gb-schwarz-sm-s948bzkd-a3735687.html?hloc=at&hloc=de",
-        "https://geizhals.at/samsung-galaxy-s26-ultra-256gb-silver-shadow-sm-s948bzsd-a3736459.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "S26 Ultra",
-      "uvp": 1099
-    },
-    {
-      "kategorie": "Audio & VR",
-      "name": "AirPods Pro 3",
-      "urls": [
-        "https://geizhals.at/apple-airpods-pro-3-a3587143.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "AirPods Pro",
-      "uvp": 249
-    },
-    {
-      "kategorie": "Audio & VR",
-      "name": "Sony WH-1000XM6",
-      "urls": [
-        "https://geizhals.at/sony-wh-1000xm6-a3494150.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "1000XM6",
-      "uvp": 449
-    },
-    {
-      "kategorie": "Audio & VR",
-      "name": "Meta Quest 3 512 GB",
-      "urls": [
-        "https://geizhals.at/meta-quest-3-512gb-a2961000.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "Quest 3",
-      "uvp": 619.99
-    },
-    {
-      "kategorie": "Smartphones",
-      "name": "Galaxy S26 256 GB",
-      "urls": [
-        "https://geizhals.at/samsung-galaxy-s26-256gb-schwarz-sm-s942bzkg-a3735551.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "S26",
-      "uvp": null
-    },
-    {
-      "kategorie": "Smartphones",
-      "name": "Pixel 10 Pro 128 GB",
-      "urls": [
-        "https://geizhals.at/google-pixel-10-pro-128gb-obsidian-a3567784.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "Pixel 10 Pro",
-      "uvp": 1099
-    },
-    {
-      "kategorie": "Tablets & Monitore",
-      "name": "iPad 11 (A16) 128 GB WLAN",
-      "urls": [
-        "https://geizhals.at/apple-ipad-11-a16-silber-128gb-2025-a3433234.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "iPad",
-      "uvp": null
-    },
-    {
-      "kategorie": "Tablets & Monitore",
-      "name": "Gigabyte G27Q26 (27 Zoll WQHD, 260 Hz)",
-      "urls": [
-        "https://geizhals.at/gigabyte-g27q26-a3958653.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "G27Q26",
-      "uvp": null
-    }
-  ],
-  "feeds": {
-    "urls": [
-      "https://www.preisjaeger.at/rss/hot",
-      "https://www.mydealz.de/rss/hot"
-    ],
-    "max_pro_lauf": 3,
-    "stichwoerter": [
-      "rtx",
-      "radeon",
-      "rx 9",
-      "ryzen",
-      "core ultra",
-      "ddr5",
-      "ssd",
-      "nvme",
-      "iphone",
-      "galaxy",
-      "pixel",
-      "ipad",
-      "macbook",
-      "airpods",
-      "playstation",
-      "ps5",
-      "switch 2",
-      "xbox",
-      "steam deck",
-      "monitor",
-      "oled",
-      "grafikkarte",
-      "notebook",
-      "laptop",
-      "quest",
-      "kopfhörer",
-      "sony wh",
-      "apple watch",
-      "saugroboter",
-      "dreame",
-      "roborock"
-    ],
-    "ausschliessen": [
-      "hülle",
-      "case ",
-      "schutzfolie",
-      "panzerglas",
-      "kabel",
-      "adapter",
-      "vertrag",
-      "tarif",
-      "gutschein",
-      "refurbished",
-      "gebraucht"
-    ]
+ "_hinweis": "Öffentlicher Deal-Kanal (Gaming-Hardware DACH). Postet nur echte 30-Tage-Tiefstpreise.",
+ "produkte_pro_lauf": 9,
+ "pause_sekunden": 8,
+ "mindest_tage_verlauf": 5,
+ "neues_tief_ab_prozent": 1,
+ "unter_schnitt_ab_prozent": 4,
+ "erneut_posten_ab_prozent": 2,
+ "posten_von": 7,
+ "posten_bis": 23,
+ "tagesbericht_um": 19,
+ "fusszeile": "",
+ "produkte": [
+  {
+   "kategorie": "Grafikkarten",
+   "name": "RTX 5070",
+   "urls": [
+    "https://geizhals.at/pny-geforce-rtx-5070-triple-fan-a3395746.html?hloc=at&hloc=de",
+    "https://geizhals.at/asus-prime-geforce-rtx-5070-a3382475.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "5070",
+   "uvp": 649
   },
-  "whatsapp_um": 17,
-  "kanal_link": "t.me/techniksnipes",
-  "kanal_id": "@techniksnipes",
-  "willkommen": "👋 <b>Willkommen bei TechnikSnipes!</b>\n\nHier landen automatisch Technik-Deals für Österreich und Deutschland: Grafikkarten, Prozessoren, Konsolen, Smartphones, Kopfhörer und mehr.\n\n🔥 <b>Preis-Tiefs</b> – nur wenn ein Produkt wirklich günstiger ist als in den letzten 30 Tagen\n🏷️ <b>Immer mit UVP</b> zum Vergleich\n⚡ <b>Community-Deals</b> – die heißesten Technik-Angebote des Tages\n📊 <b>Marktlage</b> – jeden Abend alle Preise auf einen Blick\n\nPreise ohne Gewähr, Versandkosten nicht eingerechnet."
+  {
+   "kategorie": "Grafikkarten",
+   "name": "RTX 5070 Ti",
+   "urls": [
+    "https://geizhals.at/msi-geforce-rtx-5070-ti-16g-gaming-trio-oc-a3445122.html?hloc=at&hloc=de",
+    "https://geizhals.at/msi-geforce-rtx-5070-ti-16g-ventus-3x-pz-oc-a3796343.html?hloc=at&hloc=de",
+    "https://geizhals.at/asus-prime-geforce-rtx-5070-ti-a3382469.html?hloc=at&hloc=de",
+    "https://geizhals.at/pny-geforce-rtx-5070-ti-argb-epic-x-rgb-overclocked-triple-fan-a3395484.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "5070 Ti",
+   "uvp": 879
+  },
+  {
+   "kategorie": "Grafikkarten",
+   "name": "RX 9070",
+   "urls": [
+    "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de",
+    "https://geizhals.at/asus-radeon-rx-9070-v191865.html?hloc=at&hloc=de",
+    "https://geizhals.at/powercolor-radeon-rx-9070-v191905.html?hloc=at&hloc=de",
+    "https://geizhals.at/xfx-radeon-rx-9070-v191958.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "9070",
+   "uvp": 629
+  },
+  {
+   "kategorie": "Grafikkarten",
+   "name": "RX 9070 XT",
+   "urls": [
+    "https://geizhals.at/sapphire-radeon-rx-9070-xt-v191840.html?hloc=at&hloc=de",
+    "https://geizhals.at/xfx-radeon-rx-9070-xt-v191876.html?hloc=at&hloc=de",
+    "https://geizhals.at/asus-radeon-rx-9070-xt-v191864.html?hloc=at&hloc=de",
+    "https://geizhals.at/asrock-radeon-rx-9070-xt-v191853.html?hloc=at&hloc=de",
+    "https://geizhals.at/powercolor-radeon-rx-9070-xt-v188670.html?hloc=at&hloc=de",
+    "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "9070 XT",
+   "uvp": 689
+  },
+  {
+   "kategorie": "Grafikkarten",
+   "name": "RTX 5080",
+   "urls": [
+    "https://geizhals.at/gigabyte-geforce-rtx-5080-v186706.html?hloc=at&hloc=de",
+    "https://geizhals.at/msi-geforce-rtx-5080-v186760.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "5080",
+   "uvp": 1169
+  },
+  {
+   "kategorie": "Prozessoren",
+   "name": "Ryzen 7 9800X3D",
+   "urls": [
+    "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "9800X3D",
+   "uvp": 529
+  },
+  {
+   "kategorie": "Prozessoren",
+   "name": "Ryzen 7 7800X3D",
+   "urls": [
+    "https://geizhals.at/amd-ryzen-7-7800x3d-100-100000910wof-a2872148.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "7800X3D",
+   "uvp": 499
+  },
+  {
+   "kategorie": "Arbeitsspeicher",
+   "name": "32 GB DDR5-6000 Kit (günstigstes)",
+   "urls": [
+    "https://geizhals.at/g-skill-flare-x5-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-fx5-a2921918.html?hloc=at&hloc=de",
+    "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de",
+    "https://geizhals.at/corsair-vengeance-grau-dimm-kit-32gb-cmk32gx5m2b6000z30-a2998430.html?hloc=at&hloc=de",
+    "https://geizhals.at/corsair-vengeance-rgb-grau-dimm-kit-32gb-cmh32gx5m2b6000z30k-a2866139.html?hloc=at&hloc=de",
+    "https://geizhals.at/g-skill-trident-z5-neo-rgb-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-tz5nr-a2815824.html?hloc=at&hloc=de",
+    "https://geizhals.at/g-skill-trident-z5-neo-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-tz5n-a2815884.html?hloc=at&hloc=de",
+    "https://geizhals.at/patriot-viper-venom-rgb-dimm-32gb-pvv532g600c30k-a3204206.html?hloc=at&hloc=de",
+    "https://geizhals.at/crucial-pro-overclocking-dimm-kit-32gb-cp2k16g60c36u5b-a3138650.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "DDR5",
+   "uvp": null
+  },
+  {
+   "kategorie": "SSDs",
+   "name": "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)",
+   "urls": [
+    "https://geizhals.at/samsung-ssd-990-pro-1tb-mz-v9p1t0bw-a2795961.html?hloc=at&hloc=de",
+    "https://geizhals.at/western-digital-wd-black-sn850x-nvme-ssd-1tb-wds100t2x0e-a2770162.html?hloc=at&hloc=de",
+    "https://geizhals.at/kingston-kc3000-pcie-4-0-nvme-ssd-1tb-skc3000s-1024g-a2621456.html?hloc=at&hloc=de",
+    "https://geizhals.at/western-digital-wd-black-sn7100-nvme-ssd-1tb-wds100t4x0e-00cja0-a3372709.html?hloc=at&hloc=de",
+    "https://geizhals.at/lexar-nm790-1tb-lnm790x001t-rnnng-a2956604.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "1TB",
+   "uvp": null
+  },
+  {
+   "kategorie": "SSDs",
+   "name": "Samsung 990 PRO 2 TB",
+   "urls": [
+    "https://geizhals.at/samsung-ssd-990-pro-2tb-mz-v9p2t0bw-a2795958.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "990 PRO",
+   "uvp": 324.9
+  },
+  {
+   "kategorie": "Konsolen",
+   "name": "PS5 Pro",
+   "urls": [
+    "https://geizhals.at/sony-playstation-5-pro-a3298140.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "5 Pro",
+   "uvp": 899.99
+  },
+  {
+   "kategorie": "Konsolen",
+   "name": "PS5 Digital",
+   "urls": [
+    "https://geizhals.at/sony-playstation-5-slim-digital-edition-a3607040.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "Digital",
+   "uvp": 599.99
+  },
+  {
+   "kategorie": "Konsolen",
+   "name": "PS5 mit Laufwerk",
+   "urls": [
+    "https://geizhals.at/sony-playstation-5-slim-a3039116.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "PlayStation 5",
+   "uvp": 649.99
+  },
+  {
+   "kategorie": "Konsolen",
+   "name": "Switch 2",
+   "urls": [
+    "https://geizhals.at/nintendo-switch-2-a3461948.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "Switch 2",
+   "uvp": 499.99
+  },
+  {
+   "kategorie": "Smartphones",
+   "name": "iPhone 17 Pro 256 GB",
+   "urls": [
+    "https://geizhals.at/apple-iphone-17-pro-256gb-tiefblau-a3587161.html?hloc=at&hloc=de",
+    "https://geizhals.at/apple-iphone-17-pro-256gb-cosmic-orange-a3587160.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "17 Pro",
+   "uvp": 1299
+  },
+  {
+   "kategorie": "Smartphones",
+   "name": "iPhone 17 256 GB",
+   "urls": [
+    "https://geizhals.at/apple-iphone-17-256gb-schwarz-a3587125.html?hloc=at&hloc=de",
+    "https://geizhals.at/apple-iphone-17-256gb-nebelblau-a3587147.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "iPhone 17",
+   "uvp": 949
+  },
+  {
+   "kategorie": "Smartphones",
+   "name": "Galaxy S26 Ultra 256 GB",
+   "urls": [
+    "https://geizhals.at/samsung-galaxy-s26-ultra-256gb-schwarz-sm-s948bzkd-a3735687.html?hloc=at&hloc=de",
+    "https://geizhals.at/samsung-galaxy-s26-ultra-256gb-silver-shadow-sm-s948bzsd-a3736459.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "S26 Ultra",
+   "uvp": 1099
+  },
+  {
+   "kategorie": "Audio & VR",
+   "name": "AirPods Pro 3",
+   "urls": [
+    "https://geizhals.at/apple-airpods-pro-3-a3587143.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "AirPods Pro",
+   "uvp": 249
+  },
+  {
+   "kategorie": "Audio & VR",
+   "name": "Sony WH-1000XM6",
+   "urls": [
+    "https://geizhals.at/sony-wh-1000xm6-a3494150.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "1000XM6",
+   "uvp": 449
+  },
+  {
+   "kategorie": "Audio & VR",
+   "name": "Meta Quest 3 512 GB",
+   "urls": [
+    "https://geizhals.at/meta-quest-3-512gb-a2961000.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "Quest 3",
+   "uvp": 619.99
+  },
+  {
+   "kategorie": "Smartphones",
+   "name": "Galaxy S26 256 GB",
+   "urls": [
+    "https://geizhals.at/samsung-galaxy-s26-256gb-schwarz-sm-s942bzkg-a3735551.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "S26",
+   "uvp": null
+  },
+  {
+   "kategorie": "Smartphones",
+   "name": "Pixel 10 Pro 128 GB",
+   "urls": [
+    "https://geizhals.at/google-pixel-10-pro-128gb-obsidian-a3567784.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "Pixel 10 Pro",
+   "uvp": 1099
+  },
+  {
+   "kategorie": "Tablets & Monitore",
+   "name": "iPad 11 (A16) 128 GB WLAN",
+   "urls": [
+    "https://geizhals.at/apple-ipad-11-a16-silber-128gb-2025-a3433234.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "iPad",
+   "uvp": null
+  },
+  {
+   "kategorie": "Tablets & Monitore",
+   "name": "Gigabyte G27Q26 (27 Zoll WQHD, 260 Hz)",
+   "urls": [
+    "https://geizhals.at/gigabyte-g27q26-a3958653.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "G27Q26",
+   "uvp": null
+  }
+ ],
+ "feeds": {
+  "urls": [
+   "https://www.preisjaeger.at/rss/hot",
+   "https://www.mydealz.de/rss/hot"
+  ],
+  "max_pro_lauf": 3,
+  "stichwoerter": [
+   "rtx",
+   "radeon",
+   "rx 9",
+   "ryzen",
+   "core ultra",
+   "ddr5",
+   "ssd",
+   "nvme",
+   "iphone",
+   "galaxy",
+   "pixel",
+   "ipad",
+   "macbook",
+   "airpods",
+   "playstation",
+   "ps5",
+   "switch 2",
+   "xbox",
+   "steam deck",
+   "monitor",
+   "oled",
+   "grafikkarte",
+   "notebook",
+   "laptop",
+   "meta quest",
+   "kopfhörer",
+   "sony wh",
+   "apple watch",
+   "saugroboter",
+   "dreame",
+   "roborock"
+  ],
+  "ausschliessen": [
+   "hülle",
+   "case ",
+   "schutzfolie",
+   "panzerglas",
+   "kabel",
+   "adapter",
+   "vertrag",
+   "tarif",
+   "gutschein",
+   "refurbished",
+   "gebraucht"
+  ],
+  "konsolen_woerter": [
+   "playstation",
+   "ps5",
+   "switch 2",
+   "xbox"
+  ],
+  "hardware_woerter": [
+   "\\bkonsole",
+   "\\bconsole",
+   "controller",
+   "dualsense",
+   "dualshock",
+   "joy-con",
+   "\\bbundle",
+   "\\bslim\\b",
+   "\\bpro\\b",
+   "digital edition",
+   "disc edition",
+   "series [xs]\\b",
+   "\\bportal\\b",
+   "headset",
+   "\\bpulse\\b",
+   "laufwerk",
+   "\\boled\\b",
+   "^(nintendo )?switch 2\\b(?! edition)",
+   "^(sony )?(playstation 5|ps5)\\b(?! spiel)",
+   "^(microsoft )?xbox series"
+  ],
+  "spiel_muster": [
+   "\\bdlc\\b",
+   "season pass",
+   "game pass",
+   "\\bpsn\\b",
+   "guthaben",
+   "\\bkey\\b",
+   "\\(ps[45]\\)",
+   "\\[ps[45]\\]",
+   "\\(switch 2\\)",
+   "\\[switch 2\\]",
+   "\\(xbox",
+   "\\[xbox",
+   "ps4/ps5",
+   "ps5/ps4",
+   "für (die )?(ps5|playstation|switch 2|xbox)",
+   "switch 2 edition",
+   "\\bremaster",
+   "\\bspiel\\b",
+   "\\bgame of the year\\b"
+  ]
+ },
+ "whatsapp_um": 17,
+ "kanal_link": "t.me/techniksnipes",
+ "kanal_id": "@techniksnipes",
+ "willkommen": "👋 <b>Willkommen bei TechnikSnipes!</b>\n\nHier landen automatisch Technik-Deals für Österreich und Deutschland: Grafikkarten, Prozessoren, Konsolen, Smartphones, Kopfhörer und mehr.\n\n🔥 <b>Preis-Tiefs</b> – nur wenn ein Produkt wirklich günstiger ist als in den letzten 30 Tagen\n🏷️ <b>Immer mit UVP</b> zum Vergleich\n⚡ <b>Community-Deals</b> – die heißesten Technik-Angebote des Tages\n📊 <b>Marktlage</b> – jeden Abend alle Preise auf einen Blick\n\nPreise ohne Gewähr, Versandkosten nicht eingerechnet."
 }

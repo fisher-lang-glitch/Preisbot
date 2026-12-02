@@ -8,6 +8,7 @@ Telegram-Ziel:
   sonst                           -> Vorschau an den privaten Chat (TELEGRAM_TOKEN/CHAT_ID)
 """
 import html
+import re
 import json
 import os
 import statistics
@@ -28,6 +29,20 @@ PRIV_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 PRIV_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 LIVE = bool(KANAL_TOKEN and KANAL_ID)
 
+
+
+def ist_spiel(t, fcfg):
+    """True, wenn der Deal ein einzelnes Spiel (oder DLC/Guthaben) ist und keine Hardware."""
+    if any(re.search(m, t) for m in fcfg.get("spiel_muster", [])):
+        return True
+    konsolen = fcfg.get("konsolen_woerter", [])
+    andere = [w for w in fcfg["stichwoerter"] if w not in konsolen]
+    if any(w in t for w in andere):
+        return False  # z. B. Monitor, SSD, Grafikkarte im Titel -> Hardware
+    if any(w in t for w in konsolen):
+        # Nur Konsolen-Stichwort: als Hardware nur zaehlen, wenn ein Geraete-Wort dabei ist
+        return not any(re.search(h, t) for h in fcfg.get("hardware_woerter", []))
+    return False
 
 def senden(text, privat=False):
     if privat or not LIVE:
@@ -232,6 +247,8 @@ def main():
             gesehen.append(d["guid"])
             t = d["titel"].lower()
             if not any(w in t for w in fcfg["stichwoerter"]) or any(w in t for w in fcfg["ausschliessen"]):
+                continue
+            if ist_spiel(t, fcfg):
                 continue
             neue.append((d, quelle))
     st["feed_gesehen"] = gesehen[-800:]
