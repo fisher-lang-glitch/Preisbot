@@ -9,7 +9,7 @@
    "preis": 370.08,
    "link": "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de",
    "tiefst": 369.08,
-   "zeit": "02.12. 03:43"
+   "zeit": "02.12. 06:32"
   },
   "MSI MAG B850 Tomahawk MAX WIFI": {
    "verlauf": {
@@ -43,33 +43,36 @@
   },
   "be quiet! Pure Power 12 850W": {
    "verlauf": {
-    "2026-12-01": 97.0
+    "2026-12-01": 97.0,
+    "2026-12-02": 97.0
    },
-   "gestern": null,
+   "gestern": 97.0,
    "preis": 97.0,
    "link": "https://geizhals.at/be-quiet-pure-power-12-850w-atx-3-1-bp004eu-a3346932.html?hloc=at&hloc=de",
    "tiefst": 97.0,
-   "zeit": "02.12. 00:02"
+   "zeit": "02.12. 06:34"
   },
   "Arctic Liquid Freezer III Pro 360": {
    "verlauf": {
-    "2026-12-01": 74.9
+    "2026-12-01": 74.9,
+    "2026-12-02": 79.55
    },
-   "gestern": null,
+   "gestern": 74.9,
    "preis": 79.55,
    "link": "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-a-rgb-schwarz-acfre00184a-a3455390.html?hloc=at&hloc=de",
    "tiefst": 74.9,
-   "zeit": "02.12. 00:02"
+   "zeit": "02.12. 06:34"
   },
   "Fractal Design North TG Dark": {
    "verlauf": {
-    "2026-12-01": 129.0
+    "2026-12-01": 129.0,
+    "2026-12-02": 129.0
    },
-   "gestern": null,
+   "gestern": 129.0,
    "preis": 129.0,
    "link": "https://geizhals.at/fractal-design-north-charcoal-black-tg-dark-fd-c-nor1c-02-a2861682.html?hloc=at&hloc=de",
    "tiefst": 129.0,
-   "zeit": "02.12. 00:02"
+   "zeit": "02.12. 06:35"
   },
   "RX 9070 (ASRock/ASUS)": {
    "verlauf": {
@@ -93,13 +96,14 @@
   },
   "B850-Board mit WLAN (MSI Tomahawk MAX / ASUS TUF Plus)": {
    "verlauf": {
-    "2026-12-01": 174.99
+    "2026-12-01": 174.99,
+    "2026-12-02": 174.99
    },
-   "gestern": null,
+   "gestern": 174.99,
    "preis": 174.99,
    "link": "https://geizhals.at/asus-tuf-gaming-b850-plus-wifi-90mb1j30-m0eay0-a3381526.html?hloc=at&hloc=de",
    "tiefst": 174.99,
-   "zeit": "02.12. 00:00"
+   "zeit": "02.12. 06:32"
   },
   "32 GB (2×16) DDR5-6000 CL30, 7 Kits": {
    "verlauf": {
@@ -123,13 +127,14 @@
   },
   "RX 9070 (alle Hersteller)": {
    "verlauf": {
-    "2026-12-01": 824.06
+    "2026-12-01": 824.06,
+    "2026-12-02": 869.0
    },
-   "gestern": null,
-   "preis": 868.99,
+   "gestern": 824.06,
+   "preis": 869.0,
    "link": "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de",
    "tiefst": 824.06,
-   "zeit": "02.12. 00:03"
+   "zeit": "02.12. 06:35"
   },
   "RX 9070 XT (alle gelisteten)": {
    "verlauf": {
@@ -143,23 +148,25 @@
   },
   "32 GB (2×16) DDR5-6000 CL30/CL36": {
    "verlauf": {
-    "2026-12-01": 535.9
+    "2026-12-01": 535.9,
+    "2026-12-02": 543.9
    },
-   "gestern": null,
-   "preis": 543.91,
+   "gestern": 535.9,
+   "preis": 543.9,
    "link": "https://geizhals.at/patriot-viper-venom-rgb-dimm-32gb-pvv532g600c30k-a3204206.html?hloc=at&hloc=de",
    "tiefst": 535.9,
-   "zeit": "02.12. 00:01"
+   "zeit": "02.12. 06:33"
   },
   "1 TB M.2 PCIe 4.0 (5 Modelle)": {
    "verlauf": {
-    "2026-12-01": 191.5
+    "2026-12-01": 191.5,
+    "2026-12-02": 191.5
    },
-   "gestern": null,
+   "gestern": 191.5,
    "preis": 191.5,
    "link": "https://geizhals.at/western-digital-wd-black-sn7100-nvme-ssd-1tb-wds100t4x0e-00cja0-a3372709.html?hloc=at&hloc=de",
    "tiefst": 191.5,
-   "zeit": "02.12. 00:02"
+   "zeit": "02.12. 06:34"
   },
   "Arctic LF III 360 (Wasser) / Peerless Assassin 120 SE (Luft)": {
    "verlauf": {
@@ -183,19 +190,20 @@
   },
   "RX 9070 XT (alle Hersteller)": {
    "verlauf": {
-    "2026-12-01": 968.9
+    "2026-12-01": 968.9,
+    "2026-12-02": 888.0
    },
-   "gestern": null,
-   "preis": 968.9,
-   "link": "https://geizhals.at/xfx-radeon-rx-9070-xt-v191876.html?hloc=at&hloc=de",
-   "tiefst": 968.9,
-   "zeit": "02.12. 00:04"
+   "gestern": 968.9,
+   "preis": 888.0,
+   "link": "https://geizhals.at/asus-radeon-rx-9070-xt-v191864.html?hloc=at&hloc=de",
+   "tiefst": 888.0,
+   "zeit": "02.12. 06:36"
   }
  },
  "gemeldet": {},
  "letzte_uebersicht": "2026-12-01",
  "tiefst_gesamt": {
   "RX 9070": 2400.31,
-  "RX 9070 XT": 2545.42
+  "RX 9070 XT": 2474.02
  }
 }
