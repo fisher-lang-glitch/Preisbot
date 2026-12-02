@@ -6,11 +6,11 @@
   },
   "RTX 5070 Ti": {
    "2026-12-01": 1514.21,
-   "2026-12-02": 1554.54
+   "2026-12-02": 1540.24
   },
   "RX 9070": {
    "2026-12-01": 848.99,
-   "2026-12-02": 868.99
+   "2026-12-02": 811.94
   },
   "RX 9070 XT": {
    "2026-12-01": 980.07,
@@ -98,14 +98,14 @@
   }
  },
  "gepostet": {},
- "naechstes": 21,
+ "naechstes": 6,
  "tagesbericht": "2026-12-01",
  "letzter_preis": {
-  "RTX 5070": 1027.93,
-  "RTX 5070 Ti": 1554.54,
-  "RX 9070": 869.0,
-  "RX 9070 XT": 888.0,
-  "Ryzen 7 9800X3D": 370.08,
+  "RTX 5070": 1027.96,
+  "RTX 5070 Ti": 1540.24,
+  "RX 9070": 811.94,
+  "RX 9070 XT": 906.42,
+  "Ryzen 7 9800X3D": 369.08,
   "Ryzen 7 7800X3D": 298.0,
   "32 GB DDR5-6000 Kit (günstigstes)": 540.0,
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 191.5,
@@ -536,7 +536,45 @@
   "https://www.mydealz.de/deals/sharkoon-tk4-rgb-midi-tower-atx-glasfront-seite-4x-argb-lufter-vorinstalliert-fur-2999-eur-mit-code-2870394",
   "https://www.mydealz.de/deals/die-sims-4-marktplatz-13-kostenlose-maker-packs-creator-drops-bis-14012027-aktuell-herbstkleid-bereit-fur-rock-gratis-2886478",
   "https://www.mydealz.de/deals/h-rewards-app-adventskalender-taglich-300-punkte-sammeln-2887019",
-  "https://www.mydealz.de/deals/outcast-11-175eur-outcast-2-second-contact-149eur-at-gog-2887144"
+  "https://www.mydealz.de/deals/outcast-11-175eur-outcast-2-second-contact-149eur-at-gog-2887144",
+  "https://www.preisjaeger.at/deals/sharkoon-elite-shark-ca500-pc-gehause-373874",
+  "https://www.preisjaeger.at/deals/silva-homeline-pk-r-066-raclette-373869",
+  "https://www.preisjaeger.at/deals/muller-50-auf-adventskalender-grosse-auswahl-373873",
+  "https://www.preisjaeger.at/deals/pre-winter-sale-40-auf-ausgewahlte-artikel-sparen-373859",
+  "https://www.preisjaeger.at/deals/lieferando-gutschein-15-ehr-10-13-373868",
+  "https://www.preisjaeger.at/deals/sharkoon-tk4-rgb-atx-midi-tower-gehause-373867",
+  "https://www.preisjaeger.at/gutschein/nkd-30-auf-weihnachtsdeko-373856",
+  "https://www.preisjaeger.at/deals/grand-theft-auto-vi-xbox-series-xs-cd-key-373870",
+  "https://www.mydealz.de/deals/stuttgart-eiswelt-kinder-bis-12-gratis-100-fur-7-12-nikolaus-am-612-2887694",
+  "https://www.mydealz.de/deals/chip-adventskalender-wise-duplicate-finder-pro-windows-voraktivierte-vollversion-kein-key-kostenlos-statt-1875eur-2887709",
+  "https://www.mydealz.de/deals/pbb-direkt-festgeld-10-jahre-40-pa-5-jahre-39-pa-3-jahre-38-pa-2-jahre-37-1-jahr-34-de-steuereinfach-2887725",
+  "https://www.mydealz.de/deals/detmold-stadtbus-gratis-100-10-tage-im-advent-und-uber-weihnachten-2887688",
+  "https://www.mydealz.de/deals/urlaubsgruss-adventskalender-gratis-postkarte-klappkarte-rabatt-auf-andere-ug-produkte-2887386",
+  "https://www.mydealz.de/deals/mepal-muslibecher-lunchpot-ellipse-500ml-2887606",
+  "https://www.mydealz.de/deals/videoproc-adventskalender-converter-ai-v78-24-vollversionen-gratis-heute-winoptimizer-28-2887531",
+  "https://www.mydealz.de/deals/specialized-sirrus-x-30-fitnessbike-xsxxs-auch-sirrus-20-fur-279eur-2887719",
+  "https://www.mydealz.de/deals/penny-app-melitta-barista-mit-app-fur-1099eur-15-auf-den-einkaufadventskalender-tur-2-personalisiert-950eur-fur-1kg-kaffee-2887612",
+  "https://www.mydealz.de/deals/clinique-xmas-adventskalender-24-days-of-clinique-2884258",
+  "https://www.mydealz.de/deals/mazda-6e-ev-elektro-68-kwh-takumi-258-ps-360-monitor-led-sony-sound-system-uvm-dt-neuf-m-tz-6-jahre-garantie-lr-ab-35600eur-2887731",
+  "https://www.mydealz.de/deals/ahrensburg-hvv-bus-bahn-gratis-100-5-12-19-24-und-3112-auch-heiligabend-silvester-2887641",
+  "https://www.mydealz.de/deals/free-goodie-key-world-of-warships-2861568",
+  "https://www.mydealz.de/deals/14-rabatt-auch-fur-gta-vi-2887255",
+  "https://www.mydealz.de/deals/hasbro-games-junior-collection-nintendo-switch-2-monopolycluedospiel-des-lebens-junior-fur-2707-eur-inkl-versand-amazonfr-2887573",
+  "https://www.mydealz.de/deals/lidl-lammfell-handschuhe-faustlinge-2883081",
+  "https://www.mydealz.de/deals/app-store-carryonfit-ar-handgepack-scanner-pro-lifetime-kostenlos-70-airlines-statt-999eur-2887416",
+  "https://www.mydealz.de/deals/old-spice-epic-legend-3-in-1-duschgel-400ml-fur-161-eur-bzw-156-eur-ohne-eile-prime-sparabo-2887642",
+  "https://www.mydealz.de/deals/sammel-deal-funko-pop-figuren-fur-je-5eur-zb-naruto-hiruzen-sarutobi-fur-5eur-2887665",
+  "https://www.mydealz.de/deals/tefal-ingenio-unlimited-on-l39593-13-tlg-topf-pfannenset-titanium-6x-induktion-2-abnehmbare-griffe-2887358",
+  "https://www.mydealz.de/deals/jelex-trikot-fur-599eur-495eur-vsk-11-varianten-verfugbar-deutschland-italien-portugal-niederlande-argentinien-usw-grossen-s-bis-xxl-2887691",
+  "https://www.mydealz.de/deals/fluge-manila-philippinen-april-juni-ab-frankfurt-mit-oman-air-inkl-gepack-ab-460eur-fur-hin-ruckflug-2887607",
+  "https://www.mydealz.de/deals/jbl-partybox-encore-2-kabelloser-bluetooth-partylautsprecher-schwarz-2887615",
+  "https://www.mydealz.de/deals/resident-evil-requiem-playstation-5-bei-joybuy-2887658",
+  "https://www.mydealz.de/deals/mullercb-20-11-auf-schallplatten-vinyl-beispiele-sbeschreibung-onlineoffline-at-muller-corporate-benefits-2887654",
+  "https://www.mydealz.de/deals/tk-maxx-online-tonies-sale-horfiguren-tonieplay-games-bis-60-z-b-tonieplay-games-999-eur-statt-2499-eur-uvp-2887620",
+  "https://www.mydealz.de/deals/xpeng-p7-plus-lr-mit-749kwh-rwd-313-ps-dt-neuwagenforderfahig-2887618",
+  "https://www.mydealz.de/deals/emden-stadtbusse-gratis-zum-weihnachtsmarkt-100-fr-ab-13-uhr-bis-so-4-2012-2887640",
+  "https://www.mydealz.de/deals/lisen-240w-usb-c-ladekabel-set-4-stuck-2x-1m-2x-15m-pd-31-e-marker-30-chip-48-fach-geflochten-macbook-iphone-etc-prime-2887621",
+  "https://www.mydealz.de/deals/philips-barista-brew-psa321801-halbautomatische-espressomaschine-58mm-siebtrager-pid-regelung-vorbruhen-integriertes-mahlwerk-2852400"
  ],
  "whatsapp": "2026-12-01"
 }
