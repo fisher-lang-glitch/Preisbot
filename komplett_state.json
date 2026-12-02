@@ -2,13 +2,14 @@
  "teile": {
   "Ryzen 7 9800X3D": {
    "verlauf": {
-    "2026-12-01": 369.08
+    "2026-12-01": 369.08,
+    "2026-12-02": 370.08
    },
-   "gestern": null,
-   "preis": 369.08,
+   "gestern": 369.08,
+   "preis": 370.08,
    "link": "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de",
    "tiefst": 369.08,
-   "zeit": "01.12. 23:59"
+   "zeit": "02.12. 03:43"
   },
   "MSI MAG B850 Tomahawk MAX WIFI": {
    "verlauf": {
