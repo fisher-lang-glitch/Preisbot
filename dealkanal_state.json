@@ -33,35 +33,44 @@
    "2026-12-02": 191.5
   },
   "Samsung 990 PRO 2 TB": {
-   "2026-12-01": 440.8
+   "2026-12-01": 440.8,
+   "2026-12-02": 440.77
   },
   "PS5 Pro": {
-   "2026-12-01": 1878.99
+   "2026-12-01": 1878.99,
+   "2026-12-02": 1878.99
   },
   "PS5 Digital": {
-   "2026-12-01": 829.0
+   "2026-12-01": 829.0,
+   "2026-12-02": 829.0
   },
   "PS5 mit Laufwerk": {
-   "2026-12-01": 929.0
+   "2026-12-01": 929.0,
+   "2026-12-02": 929.0
   },
   "Switch 2": {
-   "2026-12-01": 469.0
+   "2026-12-01": 469.0,
+   "2026-12-02": 469.0
   },
   "RTX 5080": {
    "2026-12-01": 1999.0,
    "2026-12-02": 1999.0
   },
   "iPhone 17 Pro 256 GB": {
-   "2026-12-01": 1198.0
+   "2026-12-01": 1198.0,
+   "2026-12-02": 1198.0
   },
   "iPhone 17 256 GB": {
-   "2026-12-01": 970.0
+   "2026-12-01": 970.0,
+   "2026-12-02": 988.0
   },
   "Galaxy S26 Ultra 256 GB": {
-   "2026-12-01": 1005.0
+   "2026-12-01": 1005.0,
+   "2026-12-02": 1005.0
   },
   "AirPods Pro 3": {
-   "2026-12-01": 199.0
+   "2026-12-01": 199.0,
+   "2026-12-02": 199.0
   },
   "Sony WH-1000XM6": {
    "2026-12-01": 329.75
@@ -83,7 +92,7 @@
   }
  },
  "gepostet": {},
- "naechstes": 9,
+ "naechstes": 18,
  "tagesbericht": "2026-12-01",
  "letzter_preis": {
   "RTX 5070": 1027.93,
@@ -94,7 +103,7 @@
   "Ryzen 7 7800X3D": 298.0,
   "32 GB DDR5-6000 Kit (günstigstes)": 543.91,
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 191.5,
-  "Samsung 990 PRO 2 TB": 440.8,
+  "Samsung 990 PRO 2 TB": 440.77,
   "PS5 Pro": 1878.99,
   "PS5 Digital": 829.0,
   "PS5 mit Laufwerk": 929.0,
@@ -415,7 +424,11 @@
   "https://www.mydealz.de/deals/lokal-strassburg-weihnachtsmarkt-temporarer-pr-zenith-wochenenden-bis-2412-tagesticket-parken-opnv-bis-7-pers-2887317",
   "https://www.mydealz.de/deals/shoop-x-verivox-60eur-cashback-fur-den-validen-abschluss-einer-kfz-versicherung-pkw-bis-zum-25102026-fur-privat-neukunden-2846061",
   "https://www.mydealz.de/deals/ibood-2er-set-toughbuilt-c550-sage-und-arbeitsbock-2-in-1-bis-998-kg-traglast-im-paar-hohenverstellbar-2887311",
-  "https://www.mydealz.de/deals/lokal-koln-bei-nutzung-ausgewahlter-parkhauser-kostenlos-mit-bis-zu-5-personen-den-ganzen-tag-bus-bahn-fahren-kvb-adventsaktion-2026-2887262"
+  "https://www.mydealz.de/deals/lokal-koln-bei-nutzung-ausgewahlter-parkhauser-kostenlos-mit-bis-zu-5-personen-den-ganzen-tag-bus-bahn-fahren-kvb-adventsaktion-2026-2887262",
+  "https://www.preisjaeger.at/deals/interspar-keksebacken-mit-ingo-gratis-373845",
+  "https://www.mydealz.de/deals/notebooksbilliger-acer-swift-lite-16-16-wuxga-ips-1610-intel-core-3-n355-8-gb-ram-256-gb-ssd-14-kg-fur-30799-eur-inkl-versand-2887329",
+  "https://www.mydealz.de/deals/penny-15-rabatt-auf-den-gesamten-einkauf-adventskalender-2-turchen-4-tage-gultig-mit-app-2887363",
+  "https://www.mydealz.de/deals/drivermax-18-pro-1-jahreslizenz-windows-kostenlos-im-adventskalender-newsletter-2887126"
  ],
  "whatsapp": "2026-12-01"
 }
