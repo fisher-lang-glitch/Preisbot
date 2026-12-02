@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       modus:
-        description: "normal / test (Testnachricht) / status (Uebersicht jetzt schicken)"
+        description: "normal / test (Testnachricht) / status (Uebersicht jetzt schicken) / idealo_test"
         required: false
         default: "status"
 

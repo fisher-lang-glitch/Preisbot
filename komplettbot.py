@@ -9,6 +9,10 @@ Meldet per Telegram:
 - jeden Morgen eine Übersicht (alle Teile, UVP, Gesamtpreis, Veränderung)
 - sofort, wenn ein Teil deutlich unter seinen üblichen Preis fällt
 - sofort, wenn ein Gesamtpreis unter dein Ziel fällt (falls eingestellt)
+- sofort, wenn auf mydealz / Preisjäger ein Deal zu einem deiner Teile auftaucht
+  (findet auch Shops, die auf Geizhals fehlen oder zu spät aktualisiert werden)
+
+Ältere Version ohne Deal-Feeds: Branch 'komplettbot-alt' im Repo.
 
 Einstellungen: komplett_config.json. Läuft über .github/workflows/komplettbot.yml.
 Die Seiten werden mit denselben Funktionen gelesen wie beim Wiederverkauf-Bot.
@@ -20,12 +24,12 @@ import statistics
 import sys
 from datetime import datetime, timedelta, timezone
 
-from dealbot import euro, jetzt_wien, laden, seite_lesen, speichern, telegram, uvp_text
+from dealbot import euro, jetzt_wien, laden, passt, rss_lesen, seite_lesen, speichern, telegram, uvp_text
 
 BASIS = os.path.dirname(os.path.abspath(__file__))
 CONFIG_DATEI = os.path.join(BASIS, "komplett_config.json")
 STATUS_DATEI = os.path.join(BASIS, "komplett_state.json")
-MODUS = os.environ.get("BOT_MODUS", "normal").strip().lower()  # normal | test | status
+MODUS = os.environ.get("BOT_MODUS", "normal").strip().lower()  # normal | test | status | idealo_test
 OHNE_NETZ = os.environ.get("DEALBOT_OFFLINE", "")
 TITEL = "🖥️ <b>Komplettsystem-Bot</b>"
 
@@ -57,6 +61,62 @@ def median_vorher(verlauf, heute, tage=7):
     return statistics.median(werte) if len(werte) >= 3 else None
 
 
+def deals_pruefen(cfg, status):
+    """Durchsucht mydealz/Preisjäger-Feeds nach Deals zu den Teilen -> Liste von Meldungen."""
+    dcfg = cfg.get("deal_feeds") or {}
+    if not dcfg.get("aktiv", True) or OHNE_NETZ:
+        return []
+    gemeldet = status.setdefault("deal_gemeldet", [])
+    meldungen, gesehen = [], set()
+    for url in dcfg.get("urls", []):
+        deals, err = rss_lesen(url)
+        if err:
+            print(f"[!] Feed {url}: {err}")
+            continue
+        print(f"[feed] {url}: {len(deals)} Deals")
+        for d in deals:
+            if d["guid"] in gemeldet or d["guid"] in gesehen:
+                continue
+            for t in cfg.get("teile", []):
+                if t.get("fester_preis") is not None or not t.get("deal_suchwoerter"):
+                    continue
+                if not passt(d["titel"], {"suchwoerter": t["deal_suchwoerter"],
+                                          "ausschliessen": t.get("deal_ausschliessen", [])}):
+                    continue
+                gesehen.add(d["guid"])
+                bot = status["teile"].get(t["name"], {}).get("preis")
+                zeile_preis = f"<b>{euro(d['preis'])}</b>" if d.get("preis") else "Preis siehe Deal"
+                vergleich = f"\nZum Vergleich, Geizhals zuletzt: {euro(bot)}" if bot else ""
+                if d.get("preis") and bot:
+                    diff = bot - d["preis"]
+                    vergleich += f" ({'−' if diff >= 0 else '+'}{euro(abs(diff))})"
+                uvp = uvp_text(d["preis"], t.get("uvp")) if d.get("preis") else ""
+                haendler = f" bei {d['haendler']}" if d.get("haendler") else ""
+                meldungen.append(
+                    f"{TITEL}\n🔥 <b>Deal zu deinem System</b> ({t['teil']})\n{d['titel']}\n"
+                    f"{zeile_preis}{uvp}{haendler}{vergleich}\n{d['link']}")
+                print(f"[deal] {t['name']}: {d['titel']}")
+                break
+    status["deal_gemeldet"] = (gemeldet + sorted(gesehen))[-400:]
+    return meldungen
+
+
+def idealo_test(cfg):
+    """Prüft nur, ob idealo von GitHub aus lesbar ist (Testmodus, schickt nichts)."""
+    import requests
+    from dealbot import HEADERS
+    for q in cfg.get("idealo_test_suchen", ["7800X3D"]):
+        url = f"https://www.idealo.at/preisvergleich/MainSearchProductCategory.html?q={q}"
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=25)
+            text = r.text.lower()
+            gesperrt = any(w in text for w in ("captcha", "access denied", "zugriff verweigert", "are you a robot"))
+            print(f"[idealo] {q}: HTTP {r.status_code}, {len(r.text)} Zeichen, "
+                  f"{'GESPERRT' if gesperrt else 'lesbar'}, Preise im Text: {text.count('€')}")
+        except Exception as e:  # noqa: BLE001
+            print(f"[idealo] {q}: Fehler {e.__class__.__name__}")
+
+
 def main():
     cfg = laden(CONFIG_DATEI, {})
     status = laden(STATUS_DATEI, {})
@@ -68,6 +128,10 @@ def main():
     pause = float(cfg.get("pause_sekunden", 8))
     sperre = [0]
     meldungen, fehler = [], []
+
+    if MODUS == "idealo_test":
+        idealo_test(cfg)
+        return 0
 
     if MODUS == "test":
         telegram(f"{TITEL}\n✅ Läuft! Ich beobachte {len(teile)} Teile für dein neues System "
@@ -135,6 +199,9 @@ def main():
                                  f"<b>{euro(summe)}</b> – dein Ziel: {euro(ziel)}")
         elif ziel and summe > ziel:
             status["gemeldet"].pop(key, None)
+
+    if MODUS == "normal":
+        meldungen += deals_pruefen(cfg, status)
 
     for m in meldungen:
         telegram(m)

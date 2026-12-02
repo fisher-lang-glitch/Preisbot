@@ -18,7 +18,11 @@
    ],
    "muss_enthalten": "9800X3D",
    "uvp": 529,
-   "variante": "9800X3D"
+   "variante": "9800X3D",
+   "deal_suchwoerter": [
+    "9800x3d"
+   ],
+   "deal_ausschliessen": []
   },
   {
    "teil": "Prozessor",
@@ -28,7 +32,11 @@
     "https://geizhals.at/amd-ryzen-7-7800x3d-100-100000910wof-a2872148.html?hloc=at&hloc=de"
    ],
    "muss_enthalten": "7800X3D",
-   "uvp": 499
+   "uvp": 499,
+   "deal_suchwoerter": [
+    "7800x3d"
+   ],
+   "deal_ausschliessen": []
   },
   {
    "teil": "Mainboard",
@@ -37,7 +45,11 @@
     "https://geizhals.at/asus-tuf-gaming-b850-plus-wifi-90mb1j30-m0eay0-a3381526.html?hloc=at&hloc=de"
    ],
    "muss_enthalten": "B850",
-   "uvp": null
+   "uvp": null,
+   "deal_suchwoerter": [
+    "b850+tuf"
+   ],
+   "deal_ausschliessen": []
   },
   {
    "teil": "Arbeitsspeicher",
@@ -53,7 +65,16 @@
     "https://geizhals.at/crucial-pro-overclocking-dimm-kit-32gb-cp2k16g60c36u5b-a3138650.html?hloc=at&hloc=de"
    ],
    "muss_enthalten": "DDR5",
-   "uvp": null
+   "uvp": null,
+   "deal_suchwoerter": [
+    "ddr5+6000+32"
+   ],
+   "deal_ausschliessen": [
+    "so-dimm",
+    "sodimm",
+    "notebook",
+    "laptop"
+   ]
   },
   {
    "teil": "SSD",
@@ -66,7 +87,15 @@
     "https://geizhals.at/lexar-nm790-1tb-lnm790x001t-rnnng-a2956604.html?hloc=at&hloc=de"
    ],
    "muss_enthalten": "1TB",
-   "uvp": null
+   "uvp": null,
+   "deal_suchwoerter": [
+    "sn7100",
+    "sn850x",
+    "990 pro",
+    "kc3000",
+    "nm790"
+   ],
+   "deal_ausschliessen": []
   },
   {
    "teil": "Netzteil",
@@ -75,7 +104,11 @@
     "https://geizhals.at/be-quiet-pure-power-12-850w-atx-3-1-bp004eu-a3346932.html?hloc=at&hloc=de"
    ],
    "muss_enthalten": "Pure Power 12",
-   "uvp": null
+   "uvp": null,
+   "deal_suchwoerter": [
+    "pure power 12+850"
+   ],
+   "deal_ausschliessen": []
   },
   {
    "teil": "Kühler",
@@ -84,7 +117,11 @@
     "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-a-rgb-schwarz-acfre00184a-a3455390.html?hloc=at&hloc=de"
    ],
    "muss_enthalten": "Liquid Freezer III",
-   "uvp": null
+   "uvp": null,
+   "deal_suchwoerter": [
+    "liquid freezer iii+360"
+   ],
+   "deal_ausschliessen": []
   },
   {
    "teil": "Gehäuse",
@@ -93,7 +130,11 @@
     "https://geizhals.at/fractal-design-north-xl-charcoal-black-tg-dark-fd-c-nor1x-02-a3146991.html?hloc=at&hloc=de"
    ],
    "muss_enthalten": "North XL",
-   "uvp": null
+   "uvp": null,
+   "deal_suchwoerter": [
+    "north xl"
+   ],
+   "deal_ausschliessen": []
   },
   {
    "teil": "Grafikkarte",
@@ -102,5 +143,20 @@
    "urls": [],
    "uvp": 689
   }
+ ],
+ "deal_feeds": {
+  "aktiv": true,
+  "_hinweis": "Deals zu deinen Teilen von mydealz und Preisjäger. Suchwörter: 'a+b' = beide Wörter müssen im Titel stehen.",
+  "urls": [
+   "https://www.preisjaeger.at/rss/hot",
+   "https://www.preisjaeger.at/rss/new",
+   "https://www.mydealz.de/rss/hot",
+   "https://www.mydealz.de/rss/new"
+  ]
+ },
+ "idealo_test_suchen": [
+  "7800X3D",
+  "North XL",
+  "SN7100"
  ]
 }
