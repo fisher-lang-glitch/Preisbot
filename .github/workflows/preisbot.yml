@@ -2,7 +2,7 @@ name: Preis-Bot
 
 on:
   schedule:
-    - cron: "*/20 * * * *"   # alle 20 Minuten (GitHub startet manchmal etwas spaeter)
+    - cron: "58 * * * *"   # jede Stunde, versetzt zu den anderen Bots
   workflow_dispatch:
     inputs:
       modus:

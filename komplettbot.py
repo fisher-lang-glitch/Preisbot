@@ -75,6 +75,12 @@ def main():
 
     for t in teile:
         st = status["teile"].setdefault(t["name"], {"verlauf": {}})
+        if t.get("fester_preis") is not None:
+            # Bereits gekauft: fester Preis, keine Abfrage bei Geizhals
+            st.update({"preis": float(t["fester_preis"]), "link": "", "gestern": None,
+                       "zeit": jetzt_wien().strftime("%d.%m. %H:%M")})
+            print(f"[fix] {t['name']}: {t['fester_preis']} € (gekauft)")
+            continue
         preis, link, err = teil_lesen(t, pause, sperre)
         if err:
             if "pausiert" not in err:
@@ -151,7 +157,8 @@ def main():
             if g:
                 d = p - g
                 diff = " ±0" if abs(d) < 0.5 else f" {'▲' if d > 0 else '▼'}{euro(abs(d))}"
-            zeilen.append(f"• {t['teil']}: {t['name']} – <b>{euro(p)}</b>{diff}{uvp_text(p, t.get('uvp'))}")
+            fix = " ✅ gekauft" if t.get("fester_preis") is not None else ""
+            zeilen.append(f"• {t['teil']}: {t['name']} – <b>{euro(p)}</b>{diff}{uvp_text(p, t.get('uvp'))}{fix}")
         text = f"{TITEL} – Übersicht\n" + "\n".join(zeilen)
         if summen:
             text += "\n\n<b>Gesamtpreis</b>:"

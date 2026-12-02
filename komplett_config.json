@@ -1,119 +1,93 @@
 {
-  "_hinweis": "Komplettsystem-Bot: alle Teile für ein neues System. 'variante' = Grafikkarte, für jede Variante wird ein eigener Gesamtpreis gerechnet. UVP in Euro, null = keine offizielle UVP bekannt.",
-  "uebersicht_um": 8,
-  "vergleich_tage": 7,
-  "teil_melden_ab_prozent_unter_ueblich": 5,
-  "pause_sekunden": 8,
-  "ziel_gesamt": {
-    "RX 9070": null,
-    "RX 9070 XT": null
+ "_hinweis": "Komplettsystem-Bot: alle Teile für das neue System. 'variante' = Prozessor-Option, für jede wird ein eigener Gesamtpreis gerechnet. 'fester_preis' = bereits gekauft, wird nicht mehr abgefragt. UVP in Euro, null = keine offizielle UVP bekannt.",
+ "uebersicht_um": 8,
+ "vergleich_tage": 7,
+ "teil_melden_ab_prozent_unter_ueblich": 5,
+ "pause_sekunden": 8,
+ "ziel_gesamt": {
+  "9800X3D": null,
+  "7800X3D": null
+ },
+ "_ziel_hinweis": "Hier einen Wunsch-Gesamtpreis eintragen (z. B. 2300), dann kommt eine Meldung, sobald das System so wenig kostet.",
+ "teile": [
+  {
+   "teil": "Prozessor",
+   "name": "Ryzen 7 9800X3D",
+   "urls": [
+    "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "9800X3D",
+   "uvp": 529,
+   "variante": "9800X3D"
   },
-  "_ziel_hinweis": "Hier einen Wunsch-Gesamtpreis eintragen (z. B. 2300), dann kommt eine Meldung, sobald das System so wenig kostet.",
-  "teile": [
-    {
-      "teil": "Prozessor",
-      "name": "Ryzen 7 9800X3D",
-      "urls": [
-        "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "9800X3D",
-      "uvp": 529
-    },
-    {
-      "teil": "Mainboard",
-      "name": "B850-Board mit WLAN (MSI Tomahawk MAX / ASUS TUF Plus)",
-      "urls": [
-        "https://geizhals.at/msi-mag-b850-tomahawk-max-wifi-a3383450.html?hloc=at&hloc=de",
-        "https://geizhals.at/asus-tuf-gaming-b850-plus-wifi-90mb1j30-m0eay0-a3381526.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "B850",
-      "uvp": null
-    },
-    {
-      "teil": "Arbeitsspeicher",
-      "name": "32 GB (2×16) DDR5-6000 CL30/CL36",
-      "urls": [
-        "https://geizhals.at/g-skill-flare-x5-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-fx5-a2921918.html?hloc=at&hloc=de",
-        "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de",
-        "https://geizhals.at/corsair-vengeance-grau-dimm-kit-32gb-cmk32gx5m2b6000z30-a2998430.html?hloc=at&hloc=de",
-        "https://geizhals.at/corsair-vengeance-rgb-grau-dimm-kit-32gb-cmh32gx5m2b6000z30k-a2866139.html?hloc=at&hloc=de",
-        "https://geizhals.at/g-skill-trident-z5-neo-rgb-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-tz5nr-a2815824.html?hloc=at&hloc=de",
-        "https://geizhals.at/g-skill-trident-z5-neo-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-tz5n-a2815884.html?hloc=at&hloc=de",
-        "https://geizhals.at/patriot-viper-venom-rgb-dimm-32gb-pvv532g600c30k-a3204206.html?hloc=at&hloc=de",
-        "https://geizhals.at/crucial-pro-overclocking-dimm-kit-32gb-cp2k16g60c36u5b-a3138650.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "DDR5",
-      "uvp": null
-    },
-    {
-      "teil": "SSD",
-      "name": "1 TB M.2 PCIe 4.0 (5 Modelle)",
-      "urls": [
-        "https://geizhals.at/samsung-ssd-990-pro-1tb-mz-v9p1t0bw-a2795961.html?hloc=at&hloc=de",
-        "https://geizhals.at/western-digital-wd-black-sn850x-nvme-ssd-1tb-wds100t2x0e-a2770162.html?hloc=at&hloc=de",
-        "https://geizhals.at/kingston-kc3000-pcie-4-0-nvme-ssd-1tb-skc3000s-1024g-a2621456.html?hloc=at&hloc=de",
-        "https://geizhals.at/western-digital-wd-black-sn7100-nvme-ssd-1tb-wds100t4x0e-00cja0-a3372709.html?hloc=at&hloc=de",
-        "https://geizhals.at/lexar-nm790-1tb-lnm790x001t-rnnng-a2956604.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "1TB",
-      "uvp": null
-    },
-    {
-      "teil": "Netzteil",
-      "name": "be quiet! Pure Power 12 850W",
-      "urls": [
-        "https://geizhals.at/be-quiet-pure-power-12-850w-atx-3-1-bp004eu-a3346932.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "Pure Power 12",
-      "uvp": null
-    },
-    {
-      "teil": "Kühler",
-      "name": "Arctic Liquid Freezer III Pro 360",
-      "urls": [
-        "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-a-rgb-schwarz-acfre00184a-a3455390.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "Liquid Freezer III",
-      "uvp": null
-    },
-    {
-      "teil": "Gehäuse",
-      "name": "Fractal Design North TG Dark",
-      "urls": [
-        "https://geizhals.at/fractal-design-north-charcoal-black-tg-dark-fd-c-nor1c-02-a2861682.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "North",
-      "uvp": null
-    },
-    {
-      "teil": "Grafikkarte",
-      "name": "RX 9070 (alle Hersteller)",
-      "variante": "RX 9070",
-      "urls": [
-        "https://geizhals.at/sapphire-pulse-radeon-rx-9070-11349-03-20g-a3430020.html?hloc=at&hloc=de",
-        "https://geizhals.at/gigabyte-radeon-rx-9070-gaming-oc-16g-gv-r9070gaming-oc-16gd-a3430841.html?hloc=at&hloc=de",
-        "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de",
-        "https://geizhals.at/asus-radeon-rx-9070-v191865.html?hloc=at&hloc=de",
-        "https://geizhals.at/powercolor-radeon-rx-9070-v191905.html?hloc=at&hloc=de",
-        "https://geizhals.at/xfx-radeon-rx-9070-v191958.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "9070",
-      "uvp": 629
-    },
-    {
-      "teil": "Grafikkarte",
-      "name": "RX 9070 XT (alle Hersteller)",
-      "variante": "RX 9070 XT",
-      "urls": [
-        "https://geizhals.at/sapphire-radeon-rx-9070-xt-v191840.html?hloc=at&hloc=de",
-        "https://geizhals.at/xfx-radeon-rx-9070-xt-v191876.html?hloc=at&hloc=de",
-        "https://geizhals.at/asus-radeon-rx-9070-xt-v191864.html?hloc=at&hloc=de",
-        "https://geizhals.at/asrock-radeon-rx-9070-xt-v191853.html?hloc=at&hloc=de",
-        "https://geizhals.at/powercolor-radeon-rx-9070-xt-v188670.html?hloc=at&hloc=de",
-        "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "9070 XT",
-      "uvp": 689
-    }
-  ]
+  {
+   "teil": "Prozessor",
+   "name": "Ryzen 7 7800X3D",
+   "variante": "7800X3D",
+   "urls": [
+    "https://geizhals.at/amd-ryzen-7-7800x3d-100-100000910wof-a2872148.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "7800X3D",
+   "uvp": 499
+  },
+  {
+   "teil": "Mainboard",
+   "name": "ASUS TUF Gaming B850-Plus WiFi",
+   "urls": [
+    "https://geizhals.at/asus-tuf-gaming-b850-plus-wifi-90mb1j30-m0eay0-a3381526.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "B850",
+   "uvp": null
+  },
+  {
+   "teil": "Arbeitsspeicher",
+   "name": "32 GB (2×16) DDR5-6000 CL30/CL36",
+   "urls": [
+    "https://geizhals.at/g-skill-flare-x5-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-fx5-a2921918.html?hloc=at&hloc=de",
+    "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de",
+    "https://geizhals.at/corsair-vengeance-grau-dimm-kit-32gb-cmk32gx5m2b6000z30-a2998430.html?hloc=at&hloc=de",
+    "https://geizhals.at/corsair-vengeance-rgb-grau-dimm-kit-32gb-cmh32gx5m2b6000z30k-a2866139.html?hloc=at&hloc=de",
+    "https://geizhals.at/g-skill-trident-z5-neo-rgb-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-tz5nr-a2815824.html?hloc=at&hloc=de",
+    "https://geizhals.at/g-skill-trident-z5-neo-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-tz5n-a2815884.html?hloc=at&hloc=de",
+    "https://geizhals.at/patriot-viper-venom-rgb-dimm-32gb-pvv532g600c30k-a3204206.html?hloc=at&hloc=de",
+    "https://geizhals.at/crucial-pro-overclocking-dimm-kit-32gb-cp2k16g60c36u5b-a3138650.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "DDR5",
+   "uvp": null
+  },
+  {
+   "teil": "Netzteil",
+   "name": "be quiet! Pure Power 12 850W",
+   "urls": [
+    "https://geizhals.at/be-quiet-pure-power-12-850w-atx-3-1-bp004eu-a3346932.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "Pure Power 12",
+   "uvp": null
+  },
+  {
+   "teil": "Kühler",
+   "name": "Arctic Liquid Freezer III Pro 360",
+   "urls": [
+    "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-a-rgb-schwarz-acfre00184a-a3455390.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "Liquid Freezer III",
+   "uvp": null
+  },
+  {
+   "teil": "Gehäuse",
+   "name": "Fractal Design North TG Dark",
+   "urls": [
+    "https://geizhals.at/fractal-design-north-charcoal-black-tg-dark-fd-c-nor1c-02-a2861682.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "North",
+   "uvp": null
+  },
+  {
+   "teil": "Grafikkarte",
+   "name": "ASUS Prime RX 9070 XT OC",
+   "fester_preis": 894.39,
+   "urls": [],
+   "uvp": 689
+  }
+ ]
 }

@@ -2,7 +2,7 @@ name: Komplettsystem-Bot
 
 on:
   schedule:
-    - cron: "23 * * * *"   # jede Stunde (GitHub startet manchmal spaeter)
+    - cron: "28 * * * *"   # jede Stunde, versetzt zu den anderen Bots
   workflow_dispatch:
     inputs:
       modus:
