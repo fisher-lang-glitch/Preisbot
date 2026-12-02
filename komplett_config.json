@@ -56,6 +56,19 @@
    "uvp": null
   },
   {
+   "teil": "SSD",
+   "name": "1 TB M.2 PCIe 4.0 (5 Modelle)",
+   "urls": [
+    "https://geizhals.at/samsung-ssd-990-pro-1tb-mz-v9p1t0bw-a2795961.html?hloc=at&hloc=de",
+    "https://geizhals.at/western-digital-wd-black-sn850x-nvme-ssd-1tb-wds100t2x0e-a2770162.html?hloc=at&hloc=de",
+    "https://geizhals.at/kingston-kc3000-pcie-4-0-nvme-ssd-1tb-skc3000s-1024g-a2621456.html?hloc=at&hloc=de",
+    "https://geizhals.at/western-digital-wd-black-sn7100-nvme-ssd-1tb-wds100t4x0e-00cja0-a3372709.html?hloc=at&hloc=de",
+    "https://geizhals.at/lexar-nm790-1tb-lnm790x001t-rnnng-a2956604.html?hloc=at&hloc=de"
+   ],
+   "muss_enthalten": "1TB",
+   "uvp": null
+  },
+  {
    "teil": "Netzteil",
    "name": "be quiet! Pure Power 12 850W",
    "urls": [
