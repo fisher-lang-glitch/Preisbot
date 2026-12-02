@@ -1,28 +1,36 @@
 {
  "verlauf": {
   "RTX 5070": {
-   "2026-12-01": 1027.93
+   "2026-12-01": 1027.93,
+   "2026-12-02": 1027.93
   },
   "RTX 5070 Ti": {
-   "2026-12-01": 1514.21
+   "2026-12-01": 1514.21,
+   "2026-12-02": 1554.54
   },
   "RX 9070": {
-   "2026-12-01": 848.99
+   "2026-12-01": 848.99,
+   "2026-12-02": 868.99
   },
   "RX 9070 XT": {
-   "2026-12-01": 980.07
+   "2026-12-01": 980.07,
+   "2026-12-02": 888.0
   },
   "Ryzen 7 9800X3D": {
-   "2026-12-01": 369.08
+   "2026-12-01": 369.08,
+   "2026-12-02": 369.08
   },
   "Ryzen 7 7800X3D": {
-   "2026-12-01": 291.43
+   "2026-12-01": 291.43,
+   "2026-12-02": 298.0
   },
   "32 GB DDR5-6000 Kit (günstigstes)": {
-   "2026-12-01": 535.9
+   "2026-12-01": 535.9,
+   "2026-12-02": 543.91
   },
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": {
-   "2026-12-01": 191.5
+   "2026-12-01": 191.5,
+   "2026-12-02": 191.5
   },
   "Samsung 990 PRO 2 TB": {
    "2026-12-01": 440.8
@@ -40,7 +48,8 @@
    "2026-12-01": 469.0
   },
   "RTX 5080": {
-   "2026-12-01": 1999.0
+   "2026-12-01": 1999.0,
+   "2026-12-02": 1999.0
   },
   "iPhone 17 Pro 256 GB": {
    "2026-12-01": 1198.0
@@ -74,16 +83,16 @@
   }
  },
  "gepostet": {},
- "naechstes": 0,
+ "naechstes": 9,
  "tagesbericht": "2026-12-01",
  "letzter_preis": {
   "RTX 5070": 1027.93,
   "RTX 5070 Ti": 1554.54,
-  "RX 9070": 859.9,
-  "RX 9070 XT": 980.07,
+  "RX 9070": 868.99,
+  "RX 9070 XT": 888.0,
   "Ryzen 7 9800X3D": 369.08,
   "Ryzen 7 7800X3D": 298.0,
-  "32 GB DDR5-6000 Kit (günstigstes)": 535.92,
+  "32 GB DDR5-6000 Kit (günstigstes)": 543.91,
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 191.5,
   "Samsung 990 PRO 2 TB": 440.8,
   "PS5 Pro": 1878.99,
@@ -391,7 +400,22 @@
   "https://www.mydealz.de/deals/aliexpress-nintendo-switch-2-eu-version-fur-38597-eur-mit-cashback-bis-zu-34547-eur-moglich-2887288",
   "https://www.mydealz.de/deals/blade-runner-2049-2017-4k-hdr-kauffilm-imdb-80-at-amazon-video-apple-tv-2887068",
   "https://www.mydealz.de/deals/alnatura-10-treue-rabatt-auf-den-einkauf-ab-25eur-01122026-19122026-2887250",
-  "https://www.mydealz.de/deals/pokemon-prismatische-entwickungen-boosterbundle-2886989"
+  "https://www.mydealz.de/deals/pokemon-prismatische-entwickungen-boosterbundle-2886989",
+  "https://www.preisjaeger.at/deals/penny-aperol-07l-11-gratis-373840",
+  "https://www.mydealz.de/deals/payback-12fach-punkte-auf-kraftstoffe-bei-der-aral-2887356",
+  "https://www.mydealz.de/deals/corporate-benefits-krups-3mix-9000-handmixer-gn9121-2886676",
+  "https://www.mydealz.de/deals/tabasco-salsa-picante-gratis-2887362",
+  "https://www.mydealz.de/deals/parfumdreamscbflaconi-emporio-armani-stronger-with-you-powerfully-eau-de-parfum-100ml-50ml-4001eur-o-flaconi-fur-alle-57704302eur-2887308",
+  "https://www.mydealz.de/deals/govolta-mit-dem-direktzug-nach-amsterdam-ab-berlin-hannover-osnabruck-fur-2250eur-hin-ruckfahrt-3750eur-bis-marz-2027-2887313",
+  "https://www.mydealz.de/deals/offline-media-markt-50eur-gutschein-kaufen-5eur-coupon-dazu-10-rabatt-bis-550eur-2887331",
+  "https://www.mydealz.de/deals/parkside-tischbohrmaschine-ptbmod-710-d4-mit-elektronischer-drehzahlregelung-2843233",
+  "https://www.mydealz.de/deals/norwegen-die-komplette-toiletten-tour-7550-695325-eurotrump-2887153",
+  "https://www.mydealz.de/deals/lidl-lokal-tiptoi-exit-adventskalender-sowie-diverse-tiptoi-spiele-fur-je-999-eur-mit-lidl-plus-ggf-noch-gunstiger-2887301",
+  "https://www.mydealz.de/deals/kostenloses-messeticket-fur-die-fachmesse-elektrotechnik-2027-in-dortmund-uber-abb-statt-23-eur-2887275",
+  "https://www.mydealz.de/deals/lokal-strassburg-weihnachtsmarkt-temporarer-pr-zenith-wochenenden-bis-2412-tagesticket-parken-opnv-bis-7-pers-2887317",
+  "https://www.mydealz.de/deals/shoop-x-verivox-60eur-cashback-fur-den-validen-abschluss-einer-kfz-versicherung-pkw-bis-zum-25102026-fur-privat-neukunden-2846061",
+  "https://www.mydealz.de/deals/ibood-2er-set-toughbuilt-c550-sage-und-arbeitsbock-2-in-1-bis-998-kg-traglast-im-paar-hohenverstellbar-2887311",
+  "https://www.mydealz.de/deals/lokal-koln-bei-nutzung-ausgewahlter-parkhauser-kostenlos-mit-bis-zu-5-personen-den-ganzen-tag-bus-bahn-fahren-kvb-adventsaktion-2026-2887262"
  ],
  "whatsapp": "2026-12-01"
 }
