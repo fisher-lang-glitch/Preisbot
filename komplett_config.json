@@ -5,8 +5,7 @@
   "teil_melden_ab_prozent_unter_ueblich": 5,
   "pause_sekunden": 8,
   "ziel_gesamt": {
-    "9800X3D": null,
-    "7800X3D": null
+    "9800X3D": null
   },
   "_ziel_hinweis": "Hier einen Wunsch-Gesamtpreis eintragen (z. B. 2300), dann kommt eine Meldung, sobald das System so wenig kostet.",
   "teile": [
@@ -21,20 +20,6 @@
       "variante": "9800X3D",
       "deal_suchwoerter": [
         "9800x3d"
-      ],
-      "deal_ausschliessen": []
-    },
-    {
-      "teil": "Prozessor",
-      "name": "Ryzen 7 7800X3D",
-      "variante": "7800X3D",
-      "urls": [
-        "https://geizhals.at/amd-ryzen-7-7800x3d-100-100000910wof-a2872148.html?hloc=at&hloc=de"
-      ],
-      "muss_enthalten": "7800X3D",
-      "uvp": 499,
-      "deal_suchwoerter": [
-        "7800x3d"
       ],
       "deal_ausschliessen": []
     },
