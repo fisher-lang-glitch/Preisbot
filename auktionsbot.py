@@ -255,7 +255,7 @@ def senden(kopf, liste):
 
 def main():
     state = lade_state()
-    gesehen = set(state["gesehen"])
+    gesehen = set() if MODUS == "test" else set(state["gesehen"])
     lab, ver = labor(), justiz() + edikte()
     neu_lab = [p for p in lab if p["id"] not in gesehen]
     neu_ver = [p for p in ver if p["id"] not in gesehen]
