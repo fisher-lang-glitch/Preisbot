@@ -27,27 +27,33 @@
   },
   "Ryzen 7 7800X3D": {
    "2026-12-01": 291.43,
-   "2026-12-02": 298.0
+   "2026-12-02": 298.0,
+   "2026-12-03": 298.0
   },
   "32 GB DDR5-6000 Kit (günstigstes)": {
    "2026-12-01": 535.9,
-   "2026-12-02": 540.0
+   "2026-12-02": 540.0,
+   "2026-12-03": 543.72
   },
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": {
    "2026-12-01": 191.5,
-   "2026-12-02": 189.9
+   "2026-12-02": 189.9,
+   "2026-12-03": 191.5
   },
   "Samsung 990 PRO 2 TB": {
    "2026-12-01": 440.8,
-   "2026-12-02": 439.98
+   "2026-12-02": 439.98,
+   "2026-12-03": 439.96
   },
   "PS5 Pro": {
    "2026-12-01": 1878.99,
-   "2026-12-02": 1878.99
+   "2026-12-02": 1878.99,
+   "2026-12-03": 1879.0
   },
   "PS5 Digital": {
    "2026-12-01": 829.0,
-   "2026-12-02": 829.0
+   "2026-12-02": 829.0,
+   "2026-12-03": 829.0
   },
   "PS5 mit Laufwerk": {
    "2026-12-01": 929.0,
@@ -57,7 +63,7 @@
   "Switch 2": {
    "2026-12-01": 469.0,
    "2026-12-02": 469.0,
-   "2026-12-03": 469.0
+   "2026-12-03": 429.0
   },
   "RTX 5080": {
    "2026-12-01": 1999.0,
@@ -116,7 +122,7 @@
   }
  },
  "gepostet": {},
- "naechstes": 6,
+ "naechstes": 15,
  "tagesbericht": "2026-12-02",
  "letzter_preis": {
   "RTX 5070": 1037.02,
@@ -125,13 +131,13 @@
   "RX 9070 XT": 892.9,
   "Ryzen 7 9800X3D": 369.08,
   "Ryzen 7 7800X3D": 298.0,
-  "32 GB DDR5-6000 Kit (günstigstes)": 543.82,
+  "32 GB DDR5-6000 Kit (günstigstes)": 543.72,
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 191.5,
-  "Samsung 990 PRO 2 TB": 439.98,
+  "Samsung 990 PRO 2 TB": 439.96,
   "PS5 Pro": 1879.0,
   "PS5 Digital": 829.0,
   "PS5 mit Laufwerk": 929.0,
-  "Switch 2": 469.0,
+  "Switch 2": 429.0,
   "RTX 5080": 2040.0,
   "iPhone 17 Pro 256 GB": 1169.0,
   "iPhone 17 256 GB": 989.0,
@@ -791,7 +797,49 @@
   "https://www.mydealz.de/deals/ecovacs-deebot-t30c-omni-gen2-saugroboter-mit-wischfunktion-2883625",
   "https://www.mydealz.de/deals/asterix-erobert-rom-asterix-kleopatra-asterix-der-gallier-mehr-je-399eur-hd-digital-apple-tv-amazon-video-set-2499-sammeldeal-2888075",
   "https://www.mydealz.de/deals/bomb-busters-upgrade-kit-erweiteiterung-zum-bestpreis-2887298",
-  "https://www.mydealz.de/deals/dell-optiplex-7060-micro-mini-pc-intel-i5-8500-8gb-ddr4-ram-upgradebar-usb-c-refurbished-office-pc-diy-proxmox-server-klasse-a-2888106"
+  "https://www.mydealz.de/deals/dell-optiplex-7060-micro-mini-pc-intel-i5-8500-8gb-ddr4-ram-upgradebar-usb-c-refurbished-office-pc-diy-proxmox-server-klasse-a-2888106",
+  "https://www.preisjaeger.at/deals/monster-hunter-stories-3-twisted-reflection-fur-ps5-373908",
+  "https://www.preisjaeger.at/gutschein/15-eur-rabatt-ab-100-eur3-bei-lego-star-wars-sets-373907",
+  "https://www.preisjaeger.at/deals/halma-aus-holz-373905",
+  "https://www.preisjaeger.at/deals/smart-10-das-revolutionare-quizspiel-373904",
+  "https://www.preisjaeger.at/deals/50-auf-adventkalender-373901",
+  "https://www.preisjaeger.at/gutschein/pagrolibro-15-auf-einen-einkauf-jo-373897",
+  "https://www.preisjaeger.at/deals/15-auf-oticket-gutscheine-erste-bank-kunden-373900",
+  "https://www.preisjaeger.at/deals/prime-waterpik-ultra-wp-662-pro-munddusche-373871",
+  "https://www.preisjaeger.at/deals/bipa-sticker-auf-der-oe24-in-wien-bei-der-u-bahn-373895",
+  "https://www.preisjaeger.at/deals/hofer-30-auf-alle-zwiebeln-kartoffeln-und-wurzelgemuse-alle-sorten-und-packungsgrossen-373728",
+  "https://www.preisjaeger.at/deals/sunlu-engineering-3d-druck-filament-2-kg-bundles-ab-2050-eurkg-easy-pa-pa6-gf-pa6-cf-pa12-cf-15-rabatt-10-coupon-fdm-drucker-373889",
+  "https://www.preisjaeger.at/deals/dm-app-adventkalender-2026-mit-payback-coupons-gratis-produkte-372695",
+  "https://www.mydealz.de/deals/amzon-kindle-kalte-stille-cold-silence-kalte-gerechtigkeit-most-wanted-1-abgeschlossener-fall-ebook-441000-bew-2888274",
+  "https://www.mydealz.de/deals/logitech-g-rs50-system-8-nm-direct-drive-xboxpc-rs-h-shifter-oder-shifter-handbrake-gratis-fur-45519-eur-2888083",
+  "https://www.mydealz.de/deals/decathlon-quechua-dachzelt-freshblack-aufblasbar-van-fur-2-personen-2888094",
+  "https://www.mydealz.de/deals/all-inclusive-light-8-tage-bayerischer-wald-landhotel-das-karoli-in-waldkirchen-ab-209eur-pp-2888155",
+  "https://www.mydealz.de/deals/red-wing-boots-verschiedene-modelle-40-reduziert-wenige-grossem-zb-moc-toe-215eur-blacksmith-234eur-2888204",
+  "https://www.mydealz.de/deals/werkstattwagen-tw-1150-abholung-2888211",
+  "https://www.mydealz.de/deals/apixos-apex-watchface-google-playstore-2888245",
+  "https://www.mydealz.de/deals/2-musik-apps-equalizer-bass-booster-pro-und-kx-music-player-pro-google-play-storeandroid-2888173",
+  "https://www.mydealz.de/deals/flying-goose-sriracha-mayoo-sauce-pikante-mayonnaise-leicht-scharf-orange-kappe-wurzsauce-aus-thailand-1-x-455-ml-2888186",
+  "https://www.mydealz.de/deals/witten-gratis-familien-workshop-im-markischen-museum-wandbild-weben-in-gebardensprache-512-2888025",
+  "https://www.mydealz.de/deals/appletv-adventskalender-anaconda-2025-4k-komodie-jack-black-und-paul-rudd-2888085",
+  "https://www.mydealz.de/deals/rfn-evo-racing-20-e-laufrad-dirt-bike-fur-kinder-ab-10-j-bis-800w-leistung-270wh-max-35kmh-max-zuladung-50-kg-gewicht-223-kg-2880512",
+  "https://www.mydealz.de/deals/telekom-magentatv-smart-inkl-rtl-monatlich-wechselbar-hbo-max-netflix-oder-disney-6-monate-0eur-18-monate-17eur-eff-1275eur-2882536",
+  "https://www.mydealz.de/deals/japanischer-palmfarn-cycas-revoluta-40-60cm-inkl-anzuchttopf-1x-2468eur-2x-3704eur-2888205",
+  "https://www.mydealz.de/deals/prime-lagavulin-12-jahre-cask-strength-special-release-2023-the-ink-of-legends-564-single-malt-scotch-whisky-whiskybase-8597-2888222",
+  "https://www.mydealz.de/deals/konstantins-erbe-sein-erster-unfreiwilliger-fall-2888163",
+  "https://www.mydealz.de/deals/lokal-20-v-akku-werkzeug-kombiset-mit-2-akkus-mit-ladegerat-7-tlg-2888206",
+  "https://www.mydealz.de/deals/pokemon-booster-2er-blister-keine-versandkosten-bei-lieferung-in-die-filiale-2888213",
+  "https://www.mydealz.de/deals/shoop-thalia-bis-zu-15-cashback-und-sale-spare-bis-zu-70-auf-gebrauchte-bucher-ebooks-spielzeug-2888119",
+  "https://www.mydealz.de/deals/sonos-era-100-weiss-2888220",
+  "https://www.mydealz.de/deals/teil-gzg-ab-040127-hochland-11-gratis-aktion-1x-cheese-sauce-1x-sandwich-scheiben-kaufen-1x-geld-zuruck-2888196",
+  "https://www.mydealz.de/deals/diablo-iv-xbox-series-x-fur-1398eur-fnac-2888176",
+  "https://www.mydealz.de/deals/only-sons-herren-jeans-onsweft-reg-one-mbd-5094-gr-30-38-prime-2888218",
+  "https://www.mydealz.de/deals/cube-agree-c62-race-ultegra-di2-carbon-rennrad-lrs-50mm-4iiii-powermeter-79kg-gr-56cm-modell-2026-cb-2888223",
+  "https://www.mydealz.de/deals/battlefield-6-phantom-edition-ps5-deutsch-2861424",
+  "https://www.mydealz.de/deals/amazonjoybuy-tcl-55t8d-55-qd-mini-led-4k-fernseher-google-tv-144-hz-vrr-dolby-vision-hdr10-atmos-fur-499-eur-inkl-versand-2881234",
+  "https://www.mydealz.de/deals/the-legend-of-zelda-echoes-of-wisdom-nintendo-switch-physisches-modul-2888193",
+  "https://www.mydealz.de/deals/dehner-blumenzwiebeln-tulpen-schachbrett-hyazinthe-narzissen-etc-fur-1-euro-lokal-nohra-ulla-bei-weimar-2887628",
+  "https://www.mydealz.de/deals/wera-kraftform-kompakt-100-set-52-teilig-kostenloser-versand-2888109",
+  "https://www.mydealz.de/deals/schoner-wohnen-wandfarbe-polarweiss-10-liter-fur-3959-euro-bauhaus-tpg-2888169"
  ],
  "whatsapp": "2026-12-02"
 }
