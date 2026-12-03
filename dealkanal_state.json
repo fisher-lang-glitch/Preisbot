@@ -2,23 +2,28 @@
  "verlauf": {
   "RTX 5070": {
    "2026-12-01": 1027.93,
-   "2026-12-02": 1027.93
+   "2026-12-02": 1027.93,
+   "2026-12-03": 1037.02
   },
   "RTX 5070 Ti": {
    "2026-12-01": 1514.21,
-   "2026-12-02": 1540.24
+   "2026-12-02": 1540.24,
+   "2026-12-03": 1554.54
   },
   "RX 9070": {
    "2026-12-01": 848.99,
-   "2026-12-02": 811.94
+   "2026-12-02": 811.94,
+   "2026-12-03": 869.0
   },
   "RX 9070 XT": {
    "2026-12-01": 980.07,
-   "2026-12-02": 888.0
+   "2026-12-02": 888.0,
+   "2026-12-03": 892.9
   },
   "Ryzen 7 9800X3D": {
    "2026-12-01": 369.08,
-   "2026-12-02": 369.08
+   "2026-12-02": 369.08,
+   "2026-12-03": 369.08
   },
   "Ryzen 7 7800X3D": {
    "2026-12-01": 291.43,
@@ -56,7 +61,8 @@
   },
   "RTX 5080": {
    "2026-12-01": 1999.0,
-   "2026-12-02": 1999.0
+   "2026-12-02": 1999.0,
+   "2026-12-03": 2040.0
   },
   "iPhone 17 Pro 256 GB": {
    "2026-12-01": 1198.0,
@@ -95,25 +101,28 @@
   },
   "Pixel 10 Pro 128 GB": {
    "2026-12-01": 699.0,
-   "2026-12-02": 699.0
+   "2026-12-02": 699.0,
+   "2026-12-03": 679.9
   },
   "iPad 11 (A16) 128 GB WLAN": {
    "2026-12-01": 439.0,
-   "2026-12-02": 439.0
+   "2026-12-02": 439.0,
+   "2026-12-03": 457.01
   },
   "Gigabyte G27Q26 (27 Zoll WQHD, 260 Hz)": {
    "2026-12-01": 161.24,
-   "2026-12-02": 161.24
+   "2026-12-02": 161.24,
+   "2026-12-03": 161.24
   }
  },
  "gepostet": {},
- "naechstes": 21,
+ "naechstes": 6,
  "tagesbericht": "2026-12-02",
  "letzter_preis": {
-  "RTX 5070": 1036.99,
+  "RTX 5070": 1037.02,
   "RTX 5070 Ti": 1554.54,
   "RX 9070": 869.0,
-  "RX 9070 XT": 968.9,
+  "RX 9070 XT": 892.9,
   "Ryzen 7 9800X3D": 369.08,
   "Ryzen 7 7800X3D": 298.0,
   "32 GB DDR5-6000 Kit (günstigstes)": 543.82,
@@ -131,8 +140,8 @@
   "Sony WH-1000XM6": 329.75,
   "Meta Quest 3 512 GB": 619.99,
   "Galaxy S26 256 GB": 710.0,
-  "Pixel 10 Pro 128 GB": 699.0,
-  "iPad 11 (A16) 128 GB WLAN": 439.0,
+  "Pixel 10 Pro 128 GB": 679.9,
+  "iPad 11 (A16) 128 GB WLAN": 457.01,
   "Gigabyte G27Q26 (27 Zoll WQHD, 260 Hz)": 161.24
  },
  "feed_gesehen": [
@@ -750,7 +759,39 @@
   "https://www.mydealz.de/deals/apple-app-store-supershot-lange-screenshots-pro-lifetime-aktuell-gratis-statt-999-eur-jahrlich-2888017",
   "https://www.mydealz.de/deals/kosmos-exit-das-spiel-der-herr-der-ringe-schatten-uber-mittelerde-level-einsteiger-prime-2888024",
   "https://www.mydealz.de/deals/weber-gasgrill-spirit-ep-435-gbs-schwarz-grillflache-625-x-44-cm-fur-599-euro-globus-baumarkt-2888005",
-  "https://www.mydealz.de/deals/brettspiel-nova-roma-queen-games-de-fur-2999-eur-bei-amazon-bis-zu-32-gratisversand-bei-qualifizierter-erstbestellung-2887882"
+  "https://www.mydealz.de/deals/brettspiel-nova-roma-queen-games-de-fur-2999-eur-bei-amazon-bis-zu-32-gratisversand-bei-qualifizierter-erstbestellung-2887882",
+  "https://www.preisjaeger.at/deals/billa-immer-gut-adventkalender-999-373898",
+  "https://www.preisjaeger.at/deals/gratis-balea-dusche-300ml-373896",
+  "https://www.mydealz.de/deals/old-spice-captain-deostick-fur-manner-6x50ml-ohne-aluminiumsalze-prime-2888104",
+  "https://www.mydealz.de/deals/bank11-411-pa-tagesgeld-neukunden-2888154",
+  "https://www.mydealz.de/deals/pc-cyberpunk-2077-ultimate-fur-1261eur-standarddlc-jeweils-704eur-vpn-2888077",
+  "https://www.mydealz.de/deals/tomb-raider-definitive-survivor-trilogy-461eur-hu-3-spiele-xbox-store-2888051",
+  "https://www.mydealz.de/deals/prime-revell-engineers-adventskalender-ultra-crane-71-cm-kran-licht-greifer-2883409",
+  "https://www.mydealz.de/deals/dyson-airstrait-haarglatter-haartrockner-plumcopper-amazon-prime-2853712",
+  "https://www.mydealz.de/deals/parfumdreams-uber-geizhalscb-dior-sauvage-eau-de-parfum-3060100200ml-fur-42725283719110432-eur-2887927",
+  "https://www.mydealz.de/deals/aral-payback-15fach-punkte-auf-kraftstoff-und-erdgas-oder-die-nachste-ladung-bei-aral-pulse-2888072",
+  "https://www.mydealz.de/deals/hamburgkostenlos-adventskalender-der-hamburgischen-staatsoper-23-kostenlose-mini-konzerte-uberraschungsprogramme-112-23122026-2888061",
+  "https://www.mydealz.de/deals/apixos-nixie-watchface-google-playstore-2888112",
+  "https://www.mydealz.de/deals/wizarding-world-11-film-collection-harry-potter-phantastische-tierwesen-2888088",
+  "https://www.mydealz.de/deals/dortmund-eving-winterzauber-kinderkarussell-rentier-rodeo-eisstockschiessen-gratis-5-612-2888022",
+  "https://www.mydealz.de/deals/seidensticker-merinowoll-pullover-in-4-farben-gr-s-bis-3xl-fur-2995eur-versand-oder-seidensticker-pullover-mit-14-zip-4-farben-2495eur-v-2888058",
+  "https://www.mydealz.de/deals/bs-resterampe-nike-air-force-1-07-sammeldeal-4899eur-7199eur-2888073",
+  "https://www.mydealz.de/deals/notebooksbilliger-dell-kb740-kabellose-tastatur-qwertz-bluetooth-usb-fur-2398-eur-inkl-versand-27-2887853",
+  "https://www.mydealz.de/deals/gewerbe-renault-trafic-kastenwagen-komfort-l1h1-dci-110-kamera-holzboden-sofort-verfugbar-fur-23200-eur-netto-inkl-uf-43-2887953",
+  "https://www.mydealz.de/deals/epic-games-store-kostenlos-mafia-hotel-03122026-07122026-2888124",
+  "https://www.mydealz.de/deals/legacy-of-kain-defiance-remastered-514eur-deluxe-612eur-xbox-one-xbox-series-xs-pc-xbox-store-is-xbox-play-anywhere-2888057",
+  "https://www.mydealz.de/deals/kaiserslautern-gratis-adventskino-fur-senioren-mit-sekt-und-geback-am-7-und-16-dezember-2888081",
+  "https://www.mydealz.de/deals/ing-5eur-pramie-ab-2x-50eur-bargeldabhebung-im-supermarkt-2888087",
+  "https://www.mydealz.de/deals/angermunde-kinderweihnachtsmarkt-gratis-karussell-und-mini-eisenbahn-freier-eintritt-4-612-2887850",
+  "https://www.mydealz.de/deals/bestsecret-adidas-ultraboost-5-flash-aqua-38-23-47-13-5839eur-8560eur-2888091",
+  "https://www.mydealz.de/deals/rollercoaster-tycoon-3-complete-edition-612eur-simulation-xbox-one-xbox-series-xs-is-xbox-store-2888059",
+  "https://www.mydealz.de/deals/essen-nikolaus-suche-im-domschatz-eintritt-fur-familien-gratis-statt-bis-zu-12-eur-100-612-2888056",
+  "https://www.mydealz.de/deals/glance-x-health-polar-n-digital-2-watch-face-amoledwatchfaces-wearos-watchfacegoogle-play-store-2888089",
+  "https://www.mydealz.de/deals/lenovo-thunderbolt-3-dockingstation-40ac-mit-135w-psu-tb-kabel-2x-4k-3840x2160-bei-60-hz-2x-dp-1x-hdmi-usb-c-tb3-lan-refurbished-2865087",
+  "https://www.mydealz.de/deals/ecovacs-deebot-t30c-omni-gen2-saugroboter-mit-wischfunktion-2883625",
+  "https://www.mydealz.de/deals/asterix-erobert-rom-asterix-kleopatra-asterix-der-gallier-mehr-je-399eur-hd-digital-apple-tv-amazon-video-set-2499-sammeldeal-2888075",
+  "https://www.mydealz.de/deals/bomb-busters-upgrade-kit-erweiteiterung-zum-bestpreis-2887298",
+  "https://www.mydealz.de/deals/dell-optiplex-7060-micro-mini-pc-intel-i5-8500-8gb-ddr4-ram-upgradebar-usb-c-refurbished-office-pc-diy-proxmox-server-klasse-a-2888106"
  ],
  "whatsapp": "2026-12-02"
 }
