@@ -175,5 +175,458 @@
   },
   "edikte": {
     "plz_anfang": ""
-  }
+  },
+  "kosten_faktor": {
+    "Surplex": 1.45,
+    "Troostwijk": 1.45,
+    "NetBid": 1.45,
+    "Justiz-Auktion": 1.0
+  },
+  "werte": [
+    {
+      "name": "Ultrazentrifuge",
+      "wenn": [
+        "ultrazentrifuge",
+        "ultracentrifuge",
+        "optima"
+      ],
+      "neu": [
+        60000,
+        110000
+      ],
+      "gebraucht": [
+        6000,
+        25000
+      ]
+    },
+    {
+      "name": "Mikrozentrifuge",
+      "wenn": [
+        "5415",
+        "5424",
+        "5418",
+        "minispin",
+        "mikrozentrifuge",
+        "microcentrifuge"
+      ],
+      "neu": [
+        1500,
+        3500
+      ],
+      "gebraucht": [
+        150,
+        600
+      ]
+    },
+    {
+      "name": "Laborzentrifuge (Standgerät/Kühl)",
+      "wenn": [
+        "zentrifuge",
+        "centrifuge"
+      ],
+      "neu": [
+        5000,
+        20000
+      ],
+      "gebraucht": [
+        800,
+        4000
+      ]
+    },
+    {
+      "name": "CO₂-Inkubator",
+      "wenn": [
+        "co2",
+        "heracell",
+        "inkubator",
+        "incubator",
+        "brutschrank"
+      ],
+      "neu": [
+        7000,
+        16000
+      ],
+      "gebraucht": [
+        1000,
+        4000
+      ]
+    },
+    {
+      "name": "Inkubationsschüttler",
+      "wenn": [
+        "incubation shaker",
+        "inkubationsschüttler",
+        "innova",
+        "multitron"
+      ],
+      "neu": [
+        5000,
+        15000
+      ],
+      "gebraucht": [
+        800,
+        3500
+      ]
+    },
+    {
+      "name": "−80 °C-Gefrierschrank",
+      "wenn": [
+        "-80",
+        "ult ",
+        "ultra-niedertemperatur",
+        "ultra low",
+        "ultratiefkühl",
+        "cryocube",
+        "tsx700"
+      ],
+      "neu": [
+        9000,
+        20000
+      ],
+      "gebraucht": [
+        1200,
+        5000
+      ]
+    },
+    {
+      "name": "Bioreaktor-System",
+      "wenn": [
+        "bioreaktor",
+        "bioreactor",
+        "fermenter"
+      ],
+      "neu": [
+        30000,
+        400000
+      ],
+      "gebraucht": [
+        3000,
+        40000
+      ]
+    },
+    {
+      "name": "ÄKTA/FPLC",
+      "wenn": [
+        "äkta",
+        "akta",
+        "fplc"
+      ],
+      "neu": [
+        40000,
+        120000
+      ],
+      "gebraucht": [
+        6000,
+        30000
+      ]
+    },
+    {
+      "name": "HPLC/UPLC",
+      "wenn": [
+        "hplc",
+        "uplc"
+      ],
+      "neu": [
+        30000,
+        90000
+      ],
+      "gebraucht": [
+        4000,
+        20000
+      ]
+    },
+    {
+      "name": "Digital-PCR",
+      "wenn": [
+        "digital pcr",
+        "absolute q",
+        "dpcr"
+      ],
+      "neu": [
+        60000,
+        120000
+      ],
+      "gebraucht": [
+        8000,
+        30000
+      ]
+    },
+    {
+      "name": "Thermocycler/PCR",
+      "wenn": [
+        "thermocycler",
+        "pcr",
+        "quantstudio"
+      ],
+      "neu": [
+        5000,
+        40000
+      ],
+      "gebraucht": [
+        500,
+        8000
+      ]
+    },
+    {
+      "name": "Plattenleser",
+      "wenn": [
+        "plate reader",
+        "plattenleser",
+        "spark",
+        "varioskan",
+        "clariostar"
+      ],
+      "neu": [
+        20000,
+        60000
+      ],
+      "gebraucht": [
+        3000,
+        12000
+      ]
+    },
+    {
+      "name": "Analysenwaage",
+      "wenn": [
+        "analytical balance",
+        "analysenwaage",
+        "mse124",
+        "mce124",
+        "cubis",
+        "xs205",
+        "xpe"
+      ],
+      "neu": [
+        3000,
+        7000
+      ],
+      "gebraucht": [
+        500,
+        1800
+      ]
+    },
+    {
+      "name": "Laborwaage",
+      "wenn": [
+        "waage",
+        "balance"
+      ],
+      "neu": [
+        500,
+        3000
+      ],
+      "gebraucht": [
+        100,
+        700
+      ]
+    },
+    {
+      "name": "Stereomikroskop",
+      "wenn": [
+        "stereo microscope",
+        "stereomikroskop",
+        "stemi"
+      ],
+      "neu": [
+        1500,
+        4000
+      ],
+      "gebraucht": [
+        300,
+        1000
+      ]
+    },
+    {
+      "name": "Mikroskop",
+      "wenn": [
+        "mikroskop",
+        "microscope"
+      ],
+      "neu": [
+        3000,
+        30000
+      ],
+      "gebraucht": [
+        400,
+        5000
+      ]
+    },
+    {
+      "name": "Sicherheitswerkbank",
+      "wenn": [
+        "sicherheitswerkbank",
+        "laminar",
+        "crossflow",
+        "croosflow",
+        "biosafety",
+        "msc-advantage",
+        "herasafe"
+      ],
+      "neu": [
+        7000,
+        16000
+      ],
+      "gebraucht": [
+        1000,
+        4000
+      ]
+    },
+    {
+      "name": "Autoklav",
+      "wenn": [
+        "autoklav",
+        "autoclave",
+        "sterilisator"
+      ],
+      "neu": [
+        8000,
+        40000
+      ],
+      "gebraucht": [
+        1500,
+        8000
+      ]
+    },
+    {
+      "name": "Gefriertrockner",
+      "wenn": [
+        "lyophil",
+        "gefriertrockner",
+        "freeze dryer"
+      ],
+      "neu": [
+        15000,
+        80000
+      ],
+      "gebraucht": [
+        3000,
+        15000
+      ]
+    },
+    {
+      "name": "Rotationsverdampfer",
+      "wenn": [
+        "rotationsverdampfer",
+        "rotavap",
+        "rotary evaporator"
+      ],
+      "neu": [
+        5000,
+        12000
+      ],
+      "gebraucht": [
+        800,
+        3000
+      ]
+    },
+    {
+      "name": "Temperier-/Thermostat",
+      "wenn": [
+        "thermostat",
+        "lauda",
+        "julabo",
+        "huber"
+      ],
+      "neu": [
+        2000,
+        8000
+      ],
+      "gebraucht": [
+        300,
+        1800
+      ]
+    },
+    {
+      "name": "Spektralphotometer",
+      "wenn": [
+        "spektrophotometer",
+        "spectrophotometer",
+        "photometer",
+        "nanodrop"
+      ],
+      "neu": [
+        5000,
+        15000
+      ],
+      "gebraucht": [
+        800,
+        4000
+      ]
+    },
+    {
+      "name": "Titrator",
+      "wenn": [
+        "titrator"
+      ],
+      "neu": [
+        8000,
+        20000
+      ],
+      "gebraucht": [
+        1500,
+        5000
+      ]
+    },
+    {
+      "name": "pH-Meter",
+      "wenn": [
+        "ph-meter",
+        "ph meter"
+      ],
+      "neu": [
+        500,
+        2000
+      ],
+      "gebraucht": [
+        80,
+        400
+      ]
+    },
+    {
+      "name": "Trockenschrank",
+      "wenn": [
+        "trockenschrank",
+        "drying oven",
+        "wärmeschrank",
+        "heraeus oven"
+      ],
+      "neu": [
+        1500,
+        6000
+      ],
+      "gebraucht": [
+        300,
+        1500
+      ]
+    },
+    {
+      "name": "Laborschüttler",
+      "wenn": [
+        "schüttler",
+        "shaker"
+      ],
+      "neu": [
+        500,
+        3000
+      ],
+      "gebraucht": [
+        60,
+        500
+      ]
+    },
+    {
+      "name": "Pipette",
+      "wenn": [
+        "pipett"
+      ],
+      "neu": [
+        250,
+        450
+      ],
+      "gebraucht": [
+        40,
+        150
+      ]
+    }
+  ]
 }

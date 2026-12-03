@@ -40,6 +40,51 @@ def text(s):
     return re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
 
+def zahl(t):
+    try:
+        return float(t.replace(".", "").replace(",", "."))
+    except (ValueError, AttributeError):
+        return 0.0
+
+
+def eur(x):
+    return f"{x:,.0f} €".replace(",", ".")
+
+
+def einschaetzung(p):
+    """Grobe Wert-Einschätzung aus der Richtwert-Tabelle in auktions_config.json + Link zu verkauften eBay-Angeboten."""
+    from urllib.parse import quote_plus
+    t = p["titel"].lower()
+    zeilen = []
+    for w in CFG["werte"]:
+        if any(k in t for k in w["wenn"]):
+            zeilen.append(f"💶 Richtwert {w['name']}: neu ca. {eur(w['neu'][0])}–{eur(w['neu'][1])} (Listenpreis), "
+                          f"gebraucht realistisch {eur(w['gebraucht'][0])}–{eur(w['gebraucht'][1])}")
+            g = p.get("gebot_eur") or 0
+            if g and p["quelle"] != "BMF-Edikt":
+                f = CFG["kosten_faktor"].get(p["quelle"], 1.0)
+                k = g * f
+                lo = w["gebraucht"][0]
+                if k < lo * 0.5:
+                    urteil = "🟢 aktuell deutlich unter Gebrauchtwert"
+                elif k < lo:
+                    urteil = "🟡 aktuell unter Gebrauchtwert"
+                else:
+                    urteil = "🔴 aktuell kein Schnäppchen mehr"
+                extra = " inkl. ca. Aufgeld + MwSt" if f > 1 else ""
+                zeilen.append(f"{urteil} (dein Preis jetzt ≈ {eur(k)}{extra}, ohne Transport; Gebote steigen bis zum Ende)")
+            break
+    else:
+        if p["quelle"] != "BMF-Edikt":
+            zeilen.append("💶 Kein Richtwert hinterlegt – Vergleich über den Link unten")
+    if p["quelle"] != "BMF-Edikt":
+        q = quote_plus(re.sub(r"\b(19|20)\d\d\b|\(.*?\)", "", p["titel"])[:70])
+        zeilen.append(f'<a href="https://www.ebay.de/sch/i.html?_nkw={q}&LH_Sold=1&LH_Complete=1">eBay: tatsächlich verkauft</a>'
+                      + (f' · <a href="https://www.willhaben.at/iad/kaufen-und-verkaufen/marktplatz?keyword={q}">willhaben</a>'
+                         if p["quelle"] == "Justiz-Auktion" else ""))
+    return zeilen
+
+
 def trifft(titel, woerter, aus):
     t = titel.lower()
     if any(a in t for a in aus):
@@ -76,6 +121,7 @@ def tbauctions(name, basis, url):
             "quelle": name,
             "titel": l.get("title") or "",
             "preis": f"{geb/100:,.0f} €".replace(",", ".") if geb else "kein Gebot",
+            "gebot_eur": geb / 100 if geb else 0,
             "gebote": l.get("bidsCount", 0),
             "ende": ende_txt(l.get("endDate")),
             "ort": f"{ort.get('city','')} ({(ort.get('countryCode') or '').upper()})",
@@ -144,6 +190,7 @@ def justiz():
             land = re.search(r"Bundesland:\s*([A-Za-zäöüÄÖÜ]+)", block)
             out.append({"id": f"Justiz:{aid}", "quelle": "Justiz-Auktion", "titel": titel,
                         "preis": f"{gebot.group(2)} € (Start {gebot.group(1)} €)" if gebot else "?",
+                        "gebot_eur": max(zahl(gebot.group(1)), zahl(gebot.group(2))) if gebot else 0,
                         "gebote": "", "ende": ende.group(1) if ende else "?",
                         "ort": (land.group(1) if land else "") + (" · Versand" if "Versand" in block else ""),
                         "link": "https://www.justiz-auktion.de/" + slug})
@@ -183,6 +230,7 @@ def zeile(p):
                                    f"Ende {p['ende']}" if p["ende"] else "", p["ort"]] if x)
     if info:
         teile.append(info)
+    teile += einschaetzung(p)
     teile.append(f"{p['quelle']} · <a href=\"{p['link']}\">ansehen</a>")
     return "\n".join(teile)
 
@@ -193,7 +241,7 @@ def senden(kopf, liste):
     block, nachrichten = kopf, []
     for p in liste:
         z = "\n\n" + zeile(p)
-        if len(block) + len(z) > 3800:
+        if len(block) + len(z) > 3600:
             nachrichten.append(block)
             block = kopf + " (Forts.)"
         block += z
