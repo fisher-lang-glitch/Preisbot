@@ -1,166 +1,166 @@
 {
- "_hinweis": "Komplettsystem-Bot: alle Teile für das neue System. 'variante' = Prozessor-Option, für jede wird ein eigener Gesamtpreis gerechnet. 'fester_preis' = bereits gekauft, wird nicht mehr abgefragt. UVP in Euro, null = keine offizielle UVP bekannt.",
- "uebersicht_um": 8,
- "vergleich_tage": 7,
- "teil_melden_ab_prozent_unter_ueblich": 5,
- "pause_sekunden": 8,
- "ziel_gesamt": {
-  "9800X3D": null,
-  "7800X3D": null
- },
- "_ziel_hinweis": "Hier einen Wunsch-Gesamtpreis eintragen (z. B. 2300), dann kommt eine Meldung, sobald das System so wenig kostet.",
- "teile": [
-  {
-   "teil": "Prozessor",
-   "name": "Ryzen 7 9800X3D",
-   "urls": [
-    "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de"
-   ],
-   "muss_enthalten": "9800X3D",
-   "uvp": 529,
-   "variante": "9800X3D",
-   "deal_suchwoerter": [
-    "9800x3d"
-   ],
-   "deal_ausschliessen": []
+  "_hinweis": "Komplettsystem-Bot: alle Teile für das neue System. 'variante' = Prozessor-Option, für jede wird ein eigener Gesamtpreis gerechnet. 'fester_preis' = bereits gekauft, wird nicht mehr abgefragt. UVP in Euro, null = keine offizielle UVP bekannt.",
+  "uebersicht_um": 8,
+  "vergleich_tage": 7,
+  "teil_melden_ab_prozent_unter_ueblich": 5,
+  "pause_sekunden": 8,
+  "ziel_gesamt": {
+    "9800X3D": null,
+    "7800X3D": null
   },
-  {
-   "teil": "Prozessor",
-   "name": "Ryzen 7 7800X3D",
-   "variante": "7800X3D",
-   "urls": [
-    "https://geizhals.at/amd-ryzen-7-7800x3d-100-100000910wof-a2872148.html?hloc=at&hloc=de"
-   ],
-   "muss_enthalten": "7800X3D",
-   "uvp": 499,
-   "deal_suchwoerter": [
-    "7800x3d"
-   ],
-   "deal_ausschliessen": []
+  "_ziel_hinweis": "Hier einen Wunsch-Gesamtpreis eintragen (z. B. 2300), dann kommt eine Meldung, sobald das System so wenig kostet.",
+  "teile": [
+    {
+      "teil": "Prozessor",
+      "name": "Ryzen 7 9800X3D",
+      "urls": [
+        "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "9800X3D",
+      "uvp": 529,
+      "variante": "9800X3D",
+      "deal_suchwoerter": [
+        "9800x3d"
+      ],
+      "deal_ausschliessen": []
+    },
+    {
+      "teil": "Prozessor",
+      "name": "Ryzen 7 7800X3D",
+      "variante": "7800X3D",
+      "urls": [
+        "https://geizhals.at/amd-ryzen-7-7800x3d-100-100000910wof-a2872148.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "7800X3D",
+      "uvp": 499,
+      "deal_suchwoerter": [
+        "7800x3d"
+      ],
+      "deal_ausschliessen": []
+    },
+    {
+      "teil": "Mainboard",
+      "name": "ASUS TUF Gaming B850-Plus WiFi",
+      "urls": [
+        "https://geizhals.at/asus-tuf-gaming-b850-plus-wifi-90mb1j30-m0eay0-a3381526.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "B850",
+      "uvp": null,
+      "deal_suchwoerter": [
+        "b850+tuf"
+      ],
+      "deal_ausschliessen": []
+    },
+    {
+      "teil": "Arbeitsspeicher",
+      "name": "32 GB (2×16) DDR5-6000 CL30, flach ohne RGB",
+      "urls": [
+        "https://geizhals.at/g-skill-flare-x5-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-fx5-a2921918.html?hloc=at&hloc=de",
+        "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de",
+        "https://geizhals.at/corsair-vengeance-grau-dimm-kit-32gb-cmk32gx5m2b6000z30-a2998430.html?hloc=at&hloc=de",
+        "https://geizhals.at/?fs=KF560C30BBEK2-32&hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "DDR5",
+      "uvp": null,
+      "deal_suchwoerter": [
+        "ddr5+6000+32+cl30"
+      ],
+      "deal_ausschliessen": [
+        "laptop",
+        "notebook",
+        "rgb",
+        "so-dimm",
+        "sodimm"
+      ]
+    },
+    {
+      "teil": "SSD",
+      "name": "1 TB M.2 PCIe 4.0 (5 Modelle)",
+      "urls": [
+        "https://geizhals.at/samsung-ssd-990-pro-1tb-mz-v9p1t0bw-a2795961.html?hloc=at&hloc=de",
+        "https://geizhals.at/western-digital-wd-black-sn850x-nvme-ssd-1tb-wds100t2x0e-a2770162.html?hloc=at&hloc=de",
+        "https://geizhals.at/kingston-kc3000-pcie-4-0-nvme-ssd-1tb-skc3000s-1024g-a2621456.html?hloc=at&hloc=de",
+        "https://geizhals.at/western-digital-wd-black-sn7100-nvme-ssd-1tb-wds100t4x0e-00cja0-a3372709.html?hloc=at&hloc=de",
+        "https://geizhals.at/lexar-nm790-1tb-lnm790x001t-rnnng-a2956604.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "1TB",
+      "uvp": null,
+      "deal_suchwoerter": [
+        "sn7100",
+        "sn850x",
+        "990 pro",
+        "kc3000",
+        "nm790"
+      ],
+      "deal_ausschliessen": []
+    },
+    {
+      "teil": "Netzteil",
+      "name": "be quiet! Pure Power 12 850W",
+      "urls": [
+        "https://geizhals.at/be-quiet-pure-power-12-850w-atx-3-1-bp004eu-a3346932.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "Pure Power 12",
+      "uvp": null,
+      "deal_suchwoerter": [
+        "pure power 12+850"
+      ],
+      "deal_ausschliessen": []
+    },
+    {
+      "teil": "Kühler",
+      "name": "Arctic Liquid Freezer III Pro 360 (schwarz, ohne RGB)",
+      "urls": [
+        "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-acfre00180a-a3455404.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "Liquid Freezer III",
+      "uvp": null,
+      "deal_suchwoerter": [
+        "liquid freezer iii+360"
+      ],
+      "deal_ausschliessen": [
+        "a-rgb",
+        "argb",
+        "rgb",
+        "280",
+        "240",
+        "420"
+      ]
+    },
+    {
+      "teil": "Gehäuse",
+      "name": "Fractal Design North XL TG Dark",
+      "urls": [
+        "https://geizhals.at/fractal-design-north-xl-charcoal-black-tg-dark-fd-c-nor1x-02-a3146991.html?hloc=at&hloc=de"
+      ],
+      "muss_enthalten": "North XL",
+      "uvp": null,
+      "deal_suchwoerter": [
+        "north xl"
+      ],
+      "deal_ausschliessen": []
+    },
+    {
+      "teil": "Grafikkarte",
+      "name": "ASUS Prime RX 9070 XT OC",
+      "fester_preis": 894.39,
+      "urls": [],
+      "uvp": 689
+    }
+  ],
+  "deal_feeds": {
+    "aktiv": true,
+    "_hinweis": "Deals zu deinen Teilen von mydealz und Preisjäger. Suchwörter: 'a+b' = beide Wörter müssen im Titel stehen.",
+    "urls": [
+      "https://www.preisjaeger.at/rss/hot",
+      "https://www.preisjaeger.at/rss/new",
+      "https://www.mydealz.de/rss/hot",
+      "https://www.mydealz.de/rss/new"
+    ]
   },
-  {
-   "teil": "Mainboard",
-   "name": "ASUS TUF Gaming B850-Plus WiFi",
-   "urls": [
-    "https://geizhals.at/asus-tuf-gaming-b850-plus-wifi-90mb1j30-m0eay0-a3381526.html?hloc=at&hloc=de"
-   ],
-   "muss_enthalten": "B850",
-   "uvp": null,
-   "deal_suchwoerter": [
-    "b850+tuf"
-   ],
-   "deal_ausschliessen": []
-  },
-  {
-   "teil": "Arbeitsspeicher",
-   "name": "32 GB (2×16) DDR5-6000, flach ohne RGB",
-   "urls": [
-    "https://geizhals.at/g-skill-flare-x5-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-fx5-a2921918.html?hloc=at&hloc=de",
-    "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de",
-    "https://geizhals.at/corsair-vengeance-grau-dimm-kit-32gb-cmk32gx5m2b6000z30-a2998430.html?hloc=at&hloc=de",
-    "https://geizhals.at/crucial-pro-overclocking-dimm-kit-32gb-cp2k16g60c36u5b-a3138650.html?hloc=at&hloc=de"
-   ],
-   "muss_enthalten": "DDR5",
-   "uvp": null,
-   "deal_suchwoerter": [
-    "ddr5+6000+32"
-   ],
-   "deal_ausschliessen": [
-    "laptop",
-    "notebook",
-    "rgb",
-    "so-dimm",
-    "sodimm"
-   ]
-  },
-  {
-   "teil": "SSD",
-   "name": "1 TB M.2 PCIe 4.0 (5 Modelle)",
-   "urls": [
-    "https://geizhals.at/samsung-ssd-990-pro-1tb-mz-v9p1t0bw-a2795961.html?hloc=at&hloc=de",
-    "https://geizhals.at/western-digital-wd-black-sn850x-nvme-ssd-1tb-wds100t2x0e-a2770162.html?hloc=at&hloc=de",
-    "https://geizhals.at/kingston-kc3000-pcie-4-0-nvme-ssd-1tb-skc3000s-1024g-a2621456.html?hloc=at&hloc=de",
-    "https://geizhals.at/western-digital-wd-black-sn7100-nvme-ssd-1tb-wds100t4x0e-00cja0-a3372709.html?hloc=at&hloc=de",
-    "https://geizhals.at/lexar-nm790-1tb-lnm790x001t-rnnng-a2956604.html?hloc=at&hloc=de"
-   ],
-   "muss_enthalten": "1TB",
-   "uvp": null,
-   "deal_suchwoerter": [
-    "sn7100",
-    "sn850x",
-    "990 pro",
-    "kc3000",
-    "nm790"
-   ],
-   "deal_ausschliessen": []
-  },
-  {
-   "teil": "Netzteil",
-   "name": "be quiet! Pure Power 12 850W",
-   "urls": [
-    "https://geizhals.at/be-quiet-pure-power-12-850w-atx-3-1-bp004eu-a3346932.html?hloc=at&hloc=de"
-   ],
-   "muss_enthalten": "Pure Power 12",
-   "uvp": null,
-   "deal_suchwoerter": [
-    "pure power 12+850"
-   ],
-   "deal_ausschliessen": []
-  },
-  {
-   "teil": "Kühler",
-   "name": "Arctic Liquid Freezer III Pro 360 (schwarz, ohne RGB)",
-   "urls": [
-    "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-acfre00180a-a3455404.html?hloc=at&hloc=de"
-   ],
-   "muss_enthalten": "Liquid Freezer III",
-   "uvp": null,
-   "deal_suchwoerter": [
-    "liquid freezer iii+360"
-   ],
-   "deal_ausschliessen": [
-    "a-rgb",
-    "argb",
-    "rgb",
-    "280",
-    "240",
-    "420"
-   ]
-  },
-  {
-   "teil": "Gehäuse",
-   "name": "Fractal Design North XL TG Dark",
-   "urls": [
-    "https://geizhals.at/fractal-design-north-xl-charcoal-black-tg-dark-fd-c-nor1x-02-a3146991.html?hloc=at&hloc=de"
-   ],
-   "muss_enthalten": "North XL",
-   "uvp": null,
-   "deal_suchwoerter": [
-    "north xl"
-   ],
-   "deal_ausschliessen": []
-  },
-  {
-   "teil": "Grafikkarte",
-   "name": "ASUS Prime RX 9070 XT OC",
-   "fester_preis": 894.39,
-   "urls": [],
-   "uvp": 689
-  }
- ],
- "deal_feeds": {
-  "aktiv": true,
-  "_hinweis": "Deals zu deinen Teilen von mydealz und Preisjäger. Suchwörter: 'a+b' = beide Wörter müssen im Titel stehen.",
-  "urls": [
-   "https://www.preisjaeger.at/rss/hot",
-   "https://www.preisjaeger.at/rss/new",
-   "https://www.mydealz.de/rss/hot",
-   "https://www.mydealz.de/rss/new"
+  "idealo_test_suchen": [
+    "7800X3D",
+    "North XL",
+    "SN7100"
   ]
- },
- "idealo_test_suchen": [
-  "7800X3D",
-  "North XL",
-  "SN7100"
- ]
 }
