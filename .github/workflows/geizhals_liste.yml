@@ -1,0 +1,20 @@
+name: Geizhals-Liste (einmalig)
+on:
+  workflow_dispatch:
+    inputs:
+      suche:
+        description: "Suchbegriffe, mit ; getrennt"
+        required: true
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: |
+          IFS=';' read -ra ARGS <<< "${{ github.event.inputs.suche }}"
+          python geizhals_liste.py "${ARGS[@]}"
