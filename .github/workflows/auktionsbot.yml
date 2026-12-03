@@ -1,0 +1,30 @@
+name: Auktions-Bot
+
+on:
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "normal / probe / test"
+        required: false
+        default: "probe"
+
+permissions:
+  contents: write
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Abhaengigkeiten
+        run: pip install requests
+      - name: Auktionen pruefen
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BOT_MODUS: ${{ github.event.inputs.modus || 'normal' }}
+        run: python auktionsbot.py
