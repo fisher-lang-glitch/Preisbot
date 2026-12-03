@@ -10,7 +10,7 @@
    "preis": 369.08,
    "link": "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de",
    "tiefst": 369.08,
-   "zeit": "03.12. 13:45"
+   "zeit": "03.12. 16:07"
   },
   "MSI MAG B850 Tomahawk MAX WIFI": {
    "verlauf": {
@@ -242,7 +242,7 @@
    "preis": 894.39,
    "link": "",
    "gestern": null,
-   "zeit": "03.12. 13:47"
+   "zeit": "03.12. 16:08"
   },
   "32 GB (2×16) DDR5-6000, flach ohne RGB": {
    "verlauf": {
@@ -263,6 +263,9 @@
    "link": "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-acfre00180a-a3455404.html?hloc=at&hloc=de",
    "tiefst": 70.79,
    "zeit": "03.12. 13:47"
+  },
+  "32 GB (2×16) DDR5-6000 CL30, flach ohne RGB": {
+   "verlauf": {}
   }
  },
  "gemeldet": {},
