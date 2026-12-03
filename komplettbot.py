@@ -19,6 +19,7 @@ Die Seiten werden mit denselben Funktionen gelesen wie beim Wiederverkauf-Bot.
 """
 
 import json
+import re
 import os
 import statistics
 import sys
@@ -32,6 +33,19 @@ STATUS_DATEI = os.path.join(BASIS, "komplett_state.json")
 MODUS = os.environ.get("BOT_MODUS", "normal").strip().lower()  # normal | test | status | idealo_test
 OHNE_NETZ = os.environ.get("DEALBOT_OFFLINE", "")
 TITEL = "🖥️ <b>Komplettsystem-Bot</b>"
+
+
+def verlauf_schreiben(teilname, url, preis):
+    """Jeder gemessene Preis landet mit Zeitstempel in preisverlauf.csv (für die Preishistorie)."""
+    import csv
+    datei = os.path.join(os.path.dirname(os.path.abspath(__file__)), "preisverlauf.csv")
+    neu = not os.path.exists(datei)
+    produkt = re.sub(r"\.html.*$", "", url.rsplit("/", 1)[-1])
+    with open(datei, "a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        if neu:
+            w.writerow(["zeit", "teil", "produkt", "preis"])
+        w.writerow([jetzt_wien().strftime("%Y-%m-%d %H:%M"), teilname, produkt, f"{preis:.2f}"])
 
 
 def teil_lesen(teil, pause, sperre):
@@ -48,6 +62,8 @@ def teil_lesen(teil, pause, sperre):
             time.sleep(pause)
         sperre[0] = sperre[0] + 1 if war_429 else 0
         print(f"    {'ok ' if not err else 'ERR'} {p if not err else err} | {url}")
+        if not err and not OHNE_NETZ:
+            verlauf_schreiben(teil["name"], url, p)
         if err:
             fehler = fehler or err
         elif bester is None or p < bester:
