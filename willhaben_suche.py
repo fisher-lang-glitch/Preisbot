@@ -41,6 +41,9 @@ for s in SUCHEN:
         print(f"\n### {s}: Struktur unbekannt: {list(d['props']['pageProps'].keys())[:15]}")
         continue
     print(f"\n### {s}: {len(liste)} Anzeigen")
+    if liste and s == SUCHEN[0]:
+        print("ATTR:", [(x.get("name"), (x.get("values") or [""])[0][:40]) for x in liste[0].get("attributes", {}).get("attribute", [])])
+        print("KEYS:", list(liste[0].keys()))
     for a in liste:
         titel = a.get("description") or attr(a, "HEADING")
         text = (titel + " " + attr(a, "BODY_DYN")).lower()
