@@ -10,7 +10,7 @@
    "preis": 369.08,
    "link": "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de",
    "tiefst": 369.08,
-   "zeit": "03.12. 05:00"
+   "zeit": "03.12. 07:55"
   },
   "MSI MAG B850 Tomahawk MAX WIFI": {
    "verlauf": {
@@ -242,7 +242,13 @@
    "preis": 894.39,
    "link": "",
    "gestern": null,
-   "zeit": "03.12. 05:03"
+   "zeit": "03.12. 07:56"
+  },
+  "32 GB (2×16) DDR5-6000, flach ohne RGB": {
+   "verlauf": {}
+  },
+  "Arctic Liquid Freezer III Pro 360 (schwarz, ohne RGB)": {
+   "verlauf": {}
   }
  },
  "gemeldet": {},
@@ -250,8 +256,8 @@
  "tiefst_gesamt": {
   "RX 9070": 2393.93,
   "RX 9070 XT": 2470.1099999999997,
-  "9800X3D": 2516.49,
-  "7800X3D": 2445.41
+  "9800X3D": 1905.6299999999999,
+  "7800X3D": 1834.55
  },
  "deal_gemeldet": []
 }
