@@ -43,7 +43,7 @@
   "Samsung 990 PRO 2 TB": {
    "2026-12-01": 440.8,
    "2026-12-02": 439.98,
-   "2026-12-03": 439.96
+   "2026-12-03": 439.8
   },
   "PS5 Pro": {
    "2026-12-01": 1878.99,
@@ -122,7 +122,7 @@
   }
  },
  "gepostet": {},
- "naechstes": 9,
+ "naechstes": 18,
  "tagesbericht": "2026-12-02",
  "letzter_preis": {
   "RTX 5070": 1037.02,
@@ -133,7 +133,7 @@
   "Ryzen 7 7800X3D": 298.0,
   "32 GB DDR5-6000 Kit (günstigstes)": 543.72,
   "1 TB M.2 NVMe PCIe 4.0 (günstigste Marken-SSD)": 191.5,
-  "Samsung 990 PRO 2 TB": 439.96,
+  "Samsung 990 PRO 2 TB": 439.8,
   "PS5 Pro": 1879.0,
   "PS5 Digital": 829.0,
   "PS5 mit Laufwerk": 929.0,
@@ -151,7 +151,6 @@
   "Gigabyte G27Q26 (27 Zoll WQHD, 260 Hz)": 161.24
  },
  "feed_gesehen": [
-  "https://www.preisjaeger.at/deals/james-bond-007-24-filme-im-zdf-mediathekviewweb-373813",
   "https://www.preisjaeger.at/deals/aelo-raumdufte-20-rabatt-auf-das-gesamte-sortiment-ab-59eur-373774",
   "https://www.preisjaeger.at/deals/amazon-der-sportliche-preisjager-apple-beats-powerbeats-fit-verschiedene-farben-zum-sprinterpreis-372581",
   "https://www.preisjaeger.at/deals/bilaabilla-monster-ab-4-dosen-084eur-373811",
@@ -912,7 +911,46 @@
   "https://www.mydealz.de/deals/mario-kart-world-switch-2-2888362",
   "https://www.mydealz.de/deals/rancilio-silvia-e-v6-siebtrager-espressomaschine-edelstahl-einkreiser-1100-watt-11-bar-wassertank-25-l-2888410",
   "https://www.mydealz.de/deals/aida-crime-sea-7-nachte-eventreise-mit-fitzek-und-weiteren-gasten-true-crime-special-inkl-vollpension-ab-hamburg-ab-759eur-pp-2862139",
-  "https://www.mydealz.de/deals/openbank-100-eur-kwk-fur-girokonto-50-eur-kwk-fur-kreditkarte-2888348"
+  "https://www.mydealz.de/deals/openbank-100-eur-kwk-fur-girokonto-50-eur-kwk-fur-kreditkarte-2888348",
+  "https://www.preisjaeger.at/deals/hidden-around-the-world-android-ios-gratis-im-epic-games-store-bis-zum-1012-17-uhr-373931",
+  "https://www.preisjaeger.at/deals/bigmac-um-150eur-fur-grenzganger-mcdonalds-deutschland-373934",
+  "https://www.preisjaeger.at/deals/mystery-games-kostenlos-ab-1112-im-epic-game-store-373927",
+  "https://www.preisjaeger.at/deals/sunlu-engineering-3d-druck-drucker-filament-ab-1896eurkg-1kg-pc-abs-gratis-beim-kauf-von-3kg-easy-pa-pa6-gf25-fr-abs-ul94-v-0-pc-abs-373890",
+  "https://www.preisjaeger.at/deals/strange-antiquities-pc-kostenlos-im-epic-games-store-ab-312-17-uhr-373495",
+  "https://www.preisjaeger.at/deals/mediamarkt-online-abverkauf-10-bei-vielen-online-sale-artikeln-im-online-shop-und-in-der-app-mymediamarkt-erforderlich-373926",
+  "https://www.preisjaeger.at/deals/gunstig-tanken-373876",
+  "https://www.preisjaeger.at/deals/billa-xmas-leberkase-mozzarella-schwarzem-truffel-und-pilzen-preisfehler-evtl-alle-filialen-373922",
+  "https://www.preisjaeger.at/deals/nassau-deluxe-fine-art-set-132-teilig-373924",
+  "https://www.mydealz.de/deals/nemo-hornet-osmo-kuppelzelt-1-person-222-x-136-cm-grungrau-ultraleichtes-trekkingzelt-2888470",
+  "https://www.mydealz.de/deals/vst-plugin-sampler-riemann-dub-techno-5-loops-oneshots-midi-kostenfrei-statt-2995eur-2888559",
+  "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-lpddr4-16gb-ram-512gb-rom-m2-ssd-wifi5-windows-11-pro-2888327",
+  "https://www.mydealz.de/deals/grand-canyon-robson-2-tunnelzelt-fur-2-personen-330-x-110-cm-liegeflache-115-cm-innenhohe-3300-g-wasserdicht-grosser-vorraum-prime-2888479",
+  "https://www.mydealz.de/deals/strassburg-4-ac-hotel-by-marriott-ab-1-nacht-inkl-fruhstuck-late-check-out-14-uhr-ab-88-eur-fur-2-inkl-city-tax-dez-sep-2888509",
+  "https://www.mydealz.de/deals/koorui-27-zoll-gaming-monitor-180hz-ips-fhd-flacher-pc-bildschirm-g2711v-prime-2888515",
+  "https://www.mydealz.de/deals/bad-homburg-an-heiligabend-gratis-eislaufen-statt-650-eur-100-eiswinter-am-2412-10-15-uhr-2888403",
+  "https://www.mydealz.de/deals/aldi-nord-barilla-pesto-190-g-bzw-200-g-2888542",
+  "https://www.mydealz.de/deals/vw-volkswagen-t7-california-beach-204ps-neues-modell-aufstelldach-acc-klima-uvm-kostenlose-lieferung-eu-neufahrzeug-mit-kurz-2888536",
+  "https://www.mydealz.de/deals/clive-barkers-hellraiser-revival-day-one-edition-ps5xboxseries-xnintendo-switch-2-disccart-at-pegi-18-at-gameware-at-2888547",
+  "https://www.mydealz.de/deals/wiha-schlitzphillips-schraubendreher-satz-mit-rundklinge-und-schlusselhilfe-6-tlg-buchenholzgriff-2888554",
+  "https://www.mydealz.de/deals/nivona-nivo-8107-kaffeevollautomat-mit-chilled-brew-2871385",
+  "https://www.mydealz.de/deals/nintendo-eshop-disco-elysium-the-final-cut-999eur-nintendo-switch-rollenspiel-adventure-jpn-830eur-2888456",
+  "https://www.mydealz.de/deals/tcl-75p69k-75-zoll-led-tv-4k-ultra-hd-3840-x-2160-60-hz-hdr-10-hdr-10-dolby-vision-3x-hdmi-1x-usb-20-1x-usb-30-2888496",
+  "https://www.mydealz.de/deals/bosch-professional-gsr-12v-32-fc-2888347",
+  "https://www.mydealz.de/deals/bosch-professional-gws-18v-8-l-akku-winkelschleifer-solo-in-l-boxx-2888406",
+  "https://www.mydealz.de/deals/gpt-6-astra-claude-opus-55-fur-0-eur-runable-mit-1500-ki-credits-taglich-max-15000monat-2888427",
+  "https://www.mydealz.de/deals/auto-frostschutz-scheibenklar-2-kanister-10-liter-fur-8-euro-thomas-philipps-2888459",
+  "https://www.mydealz.de/deals/salzburg-bus-bahn-zum-christkindlmarkt-gratis-statt-520-eur-100-kernzone-am-5-12-1912-2888394",
+  "https://www.mydealz.de/deals/spar-abo-clif-bar-peanut-muesli-mix-i-12-x-68g-i-plant-based-i-ca-112eur-pro-riegel-i-ggf-zzgl-15-coupon-fur-1124eur-2888425",
+  "https://www.mydealz.de/deals/brawl-stars-10-gems-kostenlos-zur-saisonanfang-2888474",
+  "https://www.mydealz.de/deals/nintendo-eshop-grand-mountain-adventure-wonderlands-fur-nintendo-switch-metacritic-81-85-nor-664eur-2888492",
+  "https://www.mydealz.de/deals/prime-wera-kraftform-kompakt-vde-62-i-ph-0-x-157-mm-tie-bit-2888356",
+  "https://www.mydealz.de/deals/abus-led-taschenlampe-tl-530-900-lumen-300-m-leuchtweite-rotlichtfunktion-holster-und-rutschfestem-quaderschaft-454-g-anthrazit-2888488",
+  "https://www.mydealz.de/deals/aida-verlockung-der-woche-zb-7-nachte-kanaren-madeira-ab-629eur-pp-auch-europas-atlantikkuste-karibik-mittelamerika-uvm-2888517",
+  "https://www.mydealz.de/deals/chuwi-corebook-plus-notebook-16-zoll-fhd-intel-i5-12450h-16512gb-ssd-metallgehause-74wh-usb-c-qwerty-fur-34818eur-aliexpress-2888523",
+  "https://www.mydealz.de/deals/epic-games-store-mobile-kostenlos-hidden-around-the-world-03122026-10122026-2888541",
+  "https://www.mydealz.de/deals/the-legend-of-zelda-breath-of-the-wild-switch-1-2888529",
+  "https://www.mydealz.de/deals/10-kg-cara-cara-orangen-mit-10eur-kwk-fur-1886eur-189eurkg-2888525",
+  "https://www.mydealz.de/deals/privatleasing-gewerbe-skoda-karoq-sportline-20tsi-4x4-dsg-fur-179eur-149eur-190-ps-18-monate-10000kmjahr-lf-038-glf-055-2876336"
  ],
- "whatsapp": "2026-12-02"
+ "whatsapp": "2026-12-03"
 }
