@@ -133,7 +133,8 @@
       "deal_suchwoerter": [
         "north xl"
       ],
-      "deal_ausschliessen": []
+      "deal_ausschliessen": [],
+      "fester_preis": 169.0
     },
     {
       "teil": "Grafikkarte",
