@@ -65,7 +65,7 @@
     },
     {
       "teil": "SSD",
-      "name": "1 TB M.2 PCIe 4.0 (5 Modelle)",
+      "name": "WD_Black SN7100 1 TB (NBB)",
       "urls": [
         "https://geizhals.at/samsung-ssd-990-pro-1tb-mz-v9p1t0bw-a2795961.html?hloc=at&hloc=de",
         "https://geizhals.at/western-digital-wd-black-sn850x-nvme-ssd-1tb-wds100t2x0e-a2770162.html?hloc=at&hloc=de",
@@ -82,7 +82,8 @@
         "kc3000",
         "nm790"
       ],
-      "deal_ausschliessen": []
+      "deal_ausschliessen": [],
+      "fester_preis": 202.49
     },
     {
       "teil": "Netzteil",
