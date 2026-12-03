@@ -160,6 +160,24 @@ def main():
             st.update({"preis": float(t["fester_preis"]), "link": "", "gestern": None,
                        "zeit": jetzt_wien().strftime("%d.%m. %H:%M")})
             print(f"[fix] {t['name']}: {t['fester_preis']} € (gekauft)")
+            bis = t.get("rueckgabe_bis")
+            if bis and bis >= heute and t.get("urls"):
+                jetzt_p, link, err = teil_lesen(t, pause, sperre)
+                if not err and jetzt_p is not None:
+                    bezahlt = float(t["fester_preis"])
+                    schwelle = float(cfg.get("rueckgabe_schwelle_eur", 20))
+                    print(f"    Rückgabe-Check: jetzt {jetzt_p} € / bezahlt {bezahlt} € (bis {bis})")
+                    key = "rueckgabe:" + t["name"]
+                    if jetzt_p <= bezahlt - schwelle:
+                        if status["gemeldet"].get(key) is None or jetzt_p <= status["gemeldet"][key] - 10:
+                            status["gemeldet"][key] = jetzt_p
+                            d = bis.split("-")
+                            meldungen.append(
+                                f"{TITEL}\n💸 <b>{t['name']}</b> ist jetzt <b>{euro(jetzt_p)}</b> – "
+                                f"du hast {euro(bezahlt)} bezahlt (<b>{euro(bezahlt - jetzt_p)} weniger</b>)."
+                                f"{uvp_text(jetzt_p, t.get('uvp'))}\nRückgabe bei {t.get('shop', 'Shop')} "
+                                f"ca. bis {d[2]}.{d[1]}. – neu bestellen, altes unbenutzt zurückschicken."
+                                f"\n<a href=\"{link}\">Angebot ansehen</a>")
             continue
         preis, link, err = teil_lesen(t, pause, sperre)
         if err:
