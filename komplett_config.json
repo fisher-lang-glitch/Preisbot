@@ -40,7 +40,7 @@
     },
     {
       "teil": "Arbeitsspeicher",
-      "name": "32 GB (2×16) DDR5 CL30/6400 CL32, ohne RGB",
+      "name": "Patriot Viper Venom 32 GB DDR5-6000 CL28",
       "urls": [
         "https://geizhals.at/g-skill-flare-x5-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-fx5-a2921918.html?hloc=at&hloc=de",
         "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de",
@@ -63,7 +63,8 @@
         "rgb",
         "so-dimm",
         "sodimm"
-      ]
+      ],
+      "fester_preis": 550.39
     },
     {
       "teil": "SSD",
