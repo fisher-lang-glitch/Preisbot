@@ -116,9 +116,47 @@ def probe2():
     print("  BMF Links:", hr[:15])
 
 
+def probe3():
+    import json
+    get = lambda u, **k: requests.get(u, headers=HEADERS, timeout=25, **k)
+    for name, u in [("TW", "https://www.troostwijkauctions.com/de/c/weitere-industriekategorien/6319e404-42d1-4701-87a1-7597c57a4907?sorting=END_DATE_ASC&page=1"),
+                    ("SX", "https://www.surplex.com/de/c/weitere-industriekategorien/labortechnik/ae9dfc3f-d6ed-4f5b-b8e3-cb9791bd2acf")]:
+        r = get(u); h = r.text
+        print(f"{name} HTTP {r.status_code} -> {r.url} len={len(h)}")
+        d = _next(h)
+        if not d:
+            print("  kein __NEXT_DATA__"); continue
+        for x in _schluessel(d)[:20]:
+            if "footer" in x[0] or "menuCategories" in x[0]:
+                continue
+            print("  ", x)
+        pp = d["props"]["pageProps"]
+        print("  pageProps keys:", list(pp.keys())[:30])
+        txt = json.dumps(pp)
+        i = txt.find('"urlSlug"')
+        print("  BEISPIEL:", txt[max(0,i-1200):i+600])
+    # Justiz-Auktion
+    s_ = requests.Session(); s_.headers.update(HEADERS)
+    s_.get("https://www.justiz-auktion.de/?cc=AT", timeout=25)
+    r = s_.get("https://www.justiz-auktion.de/neu-eingestellt", timeout=25); h = r.text
+    print("JA neu HTTP", r.status_code, len(h))
+    items = re.findall(r'href="([A-Za-z0-9][^"/]*-\d{6})"', h)
+    print("  Items:", len(items), items[:5])
+    if items:
+        i = h.find(items[0])
+        print("  KONTEXT:", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " | ", h[i-300:i+1800]))[:1200])
+    pg = re.findall(r'href="([^"]*(?:seite|page|start)=[^"]*)"', h)[:5]; print("  Seiten:", pg)
+    r = s_.post("https://www.justiz-auktion.de/suche", data={"q": "Labor", "quick_q": "Labor"}, timeout=25)
+    print("  Suche Labor HTTP", r.status_code, r.url, "Items:", len(re.findall(r'href="([A-Za-z0-9][^"/]*-\d{6})"', r.text)))
+    for f in re.findall(r'<input[^>]+>', h)[:12]: print("   INPUT", f[:160])
+
+
 if __name__ == "__main__":
     if MODUS == "probe":
         probe()
+        sys.exit(0)
+    if MODUS == "probe3":
+        probe3()
         sys.exit(0)
     if MODUS == "probe2":
         probe2()
