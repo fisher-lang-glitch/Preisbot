@@ -134,7 +134,11 @@ def justiz():
             a = h.find(slug)
             b = h.find(slugs[i + 1][0]) if i + 1 < len(slugs) else a + 3000
             block = text(h[a:b])
-            titel = text(slug.rsplit("-", 1)[0].replace("-", " "))
+            titel = slug.rsplit("-", 1)[0]
+            for a, b in [("period", "."), ("comma", ","), ("ouml", "ö"), ("auml", "ä"), ("uuml", "ü"), ("Ouml", "Ö"),
+                         ("Auml", "Ä"), ("Uuml", "Ü"), ("szlig", "ß"), ("amp", "&")]:
+                titel = titel.replace(a, b)
+            titel = re.sub(r"\s+", " ", titel.replace("-", " ")).strip()
             gebot = re.search(r"Startgebot:\s*([\d.,]+)\s*€\s*([\d.,]+)\s*€", block)
             ende = re.search(r"\((\d{2}\.\d{2}\.\d{4} \d{2}:\d{2}) Uhr\)", block)
             land = re.search(r"Bundesland:\s*([A-Za-zäöüÄÖÜ]+)", block)
