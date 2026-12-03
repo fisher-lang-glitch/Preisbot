@@ -6,11 +6,11 @@
     "2026-12-02": 369.08,
     "2026-12-03": 369.08
    },
-   "gestern": 369.08,
-   "preis": 369.08,
-   "link": "https://geizhals.at/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=at&hloc=de",
+   "gestern": null,
+   "preis": 370.27,
+   "link": "",
    "tiefst": 369.08,
-   "zeit": "03.12. 19:50"
+   "zeit": "03.12. 21:24"
   },
   "MSI MAG B850 Tomahawk MAX WIFI": {
    "verlauf": {
@@ -220,29 +220,29 @@
     "2026-12-02": 174.99,
     "2026-12-03": 185.9
    },
-   "gestern": 174.99,
-   "preis": 186.45,
-   "link": "https://geizhals.at/asus-tuf-gaming-b850-plus-wifi-90mb1j30-m0eay0-a3381526.html?hloc=at&hloc=de",
+   "gestern": null,
+   "preis": 187.66,
+   "link": "",
    "tiefst": 174.99,
-   "zeit": "03.12. 19:50"
+   "zeit": "03.12. 21:24"
   },
   "Fractal Design North XL TG Dark": {
    "verlauf": {
     "2026-12-02": 167.76,
     "2026-12-03": 167.76
    },
-   "gestern": 167.76,
-   "preis": 167.76,
-   "link": "https://geizhals.at/fractal-design-north-xl-charcoal-black-tg-dark-fd-c-nor1x-02-a3146991.html?hloc=at&hloc=de",
+   "gestern": null,
+   "preis": 169.0,
+   "link": "",
    "tiefst": 167.76,
-   "zeit": "03.12. 19:53"
+   "zeit": "03.12. 21:25"
   },
   "ASUS Prime RX 9070 XT OC": {
    "verlauf": {},
    "preis": 894.39,
    "link": "",
    "gestern": null,
-   "zeit": "03.12. 19:53"
+   "zeit": "03.12. 21:25"
   },
   "32 GB (2×16) DDR5-6000, flach ohne RGB": {
    "verlauf": {
@@ -262,7 +262,7 @@
    "preis": 65.0,
    "link": "",
    "tiefst": 70.79,
-   "zeit": "03.12. 19:53"
+   "zeit": "03.12. 21:25"
   },
   "32 GB (2×16) DDR5-6000 CL30, flach ohne RGB": {
    "verlauf": {
@@ -283,6 +283,27 @@
    "link": "https://geizhals.at/patriot-viper-venom-dimm-kit-32gb-pvv532g640c32k-a2891859.html?hloc=at&hloc=de",
    "tiefst": 522.55,
    "zeit": "03.12. 19:52"
+  },
+  "Patriot Viper Venom 32 GB DDR5-6000 CL28": {
+   "verlauf": {},
+   "preis": 550.39,
+   "link": "",
+   "gestern": null,
+   "zeit": "03.12. 21:25"
+  },
+  "WD_Black SN7100 1 TB (NBB)": {
+   "verlauf": {},
+   "preis": 202.49,
+   "link": "",
+   "gestern": null,
+   "zeit": "03.12. 21:25"
+  },
+  "be quiet! Pure Power 13 M 850W": {
+   "verlauf": {},
+   "preis": 113.3,
+   "link": "",
+   "gestern": null,
+   "zeit": "03.12. 21:25"
   }
  },
  "gemeldet": {},
