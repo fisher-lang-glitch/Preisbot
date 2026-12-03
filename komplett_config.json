@@ -89,7 +89,7 @@
     },
     {
       "teil": "Netzteil",
-      "name": "be quiet! Pure Power 12 850W",
+      "name": "be quiet! Pure Power 13 M 850W",
       "urls": [
         "https://geizhals.at/be-quiet-pure-power-12-850w-atx-3-1-bp004eu-a3346932.html?hloc=at&hloc=de"
       ],
@@ -98,7 +98,8 @@
       "deal_suchwoerter": [
         "pure power 12+850"
       ],
-      "deal_ausschliessen": []
+      "deal_ausschliessen": [],
+      "fester_preis": 113.3
     },
     {
       "teil": "Kühler",
