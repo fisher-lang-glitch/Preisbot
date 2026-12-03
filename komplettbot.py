@@ -248,6 +248,12 @@ def main():
             for variante, summe in summen.items():
                 tiefst = status.get("tiefst_gesamt", {}).get(variante)
                 text += f"\n• mit {variante}: <b>{euro(summe)}</b> (Tiefstwert bisher {euro(tiefst)})"
+            gekauft = sum(float(t["fester_preis"]) for t in teile if t.get("fester_preis") is not None)
+            if gekauft:
+                for variante, summe in summen.items():
+                    text += (f"\n✅ Schon bezahlt: {euro(gekauft)}"
+                             f"\n🛒 <b>Noch zu kaufen: {euro(summe - gekauft)}</b>")
+                    break
         if fehlen:
             text += "\n\n⚠️ Ohne Preis (fehlt in der Summe): " + ", ".join(fehlen)
         if fehler:
