@@ -21,7 +21,8 @@
       "deal_suchwoerter": [
         "9800x3d"
       ],
-      "deal_ausschliessen": []
+      "deal_ausschliessen": [],
+      "fester_preis": 370.27
     },
     {
       "teil": "Mainboard",
@@ -34,7 +35,8 @@
       "deal_suchwoerter": [
         "b850+tuf"
       ],
-      "deal_ausschliessen": []
+      "deal_ausschliessen": [],
+      "fester_preis": 187.66
     },
     {
       "teil": "Arbeitsspeicher",
