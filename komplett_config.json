@@ -53,15 +53,11 @@
   },
   {
    "teil": "Arbeitsspeicher",
-   "name": "32 GB (2×16) DDR5-6000 CL30/CL36",
+   "name": "32 GB (2×16) DDR5-6000, flach ohne RGB",
    "urls": [
     "https://geizhals.at/g-skill-flare-x5-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-fx5-a2921918.html?hloc=at&hloc=de",
     "https://geizhals.at/corsair-vengeance-schwarz-dimm-kit-32gb-cmk32gx5m2b6000c30-a2951609.html?hloc=at&hloc=de",
     "https://geizhals.at/corsair-vengeance-grau-dimm-kit-32gb-cmk32gx5m2b6000z30-a2998430.html?hloc=at&hloc=de",
-    "https://geizhals.at/corsair-vengeance-rgb-grau-dimm-kit-32gb-cmh32gx5m2b6000z30k-a2866139.html?hloc=at&hloc=de",
-    "https://geizhals.at/g-skill-trident-z5-neo-rgb-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-tz5nr-a2815824.html?hloc=at&hloc=de",
-    "https://geizhals.at/g-skill-trident-z5-neo-schwarz-dimm-kit-32gb-f5-6000j3038f16gx2-tz5n-a2815884.html?hloc=at&hloc=de",
-    "https://geizhals.at/patriot-viper-venom-rgb-dimm-32gb-pvv532g600c30k-a3204206.html?hloc=at&hloc=de",
     "https://geizhals.at/crucial-pro-overclocking-dimm-kit-32gb-cp2k16g60c36u5b-a3138650.html?hloc=at&hloc=de"
    ],
    "muss_enthalten": "DDR5",
@@ -70,10 +66,11 @@
     "ddr5+6000+32"
    ],
    "deal_ausschliessen": [
-    "so-dimm",
-    "sodimm",
+    "laptop",
     "notebook",
-    "laptop"
+    "rgb",
+    "so-dimm",
+    "sodimm"
    ]
   },
   {
@@ -112,16 +109,23 @@
   },
   {
    "teil": "Kühler",
-   "name": "Arctic Liquid Freezer III Pro 360",
+   "name": "Arctic Liquid Freezer III Pro 360 (schwarz, ohne RGB)",
    "urls": [
-    "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-a-rgb-schwarz-acfre00184a-a3455390.html?hloc=at&hloc=de"
+    "https://geizhals.at/arctic-liquid-freezer-iii-pro-360-acfre00180a-a3455404.html?hloc=at&hloc=de"
    ],
    "muss_enthalten": "Liquid Freezer III",
    "uvp": null,
    "deal_suchwoerter": [
     "liquid freezer iii+360"
    ],
-   "deal_ausschliessen": []
+   "deal_ausschliessen": [
+    "a-rgb",
+    "argb",
+    "rgb",
+    "280",
+    "240",
+    "420"
+   ]
   },
   {
    "teil": "Gehäuse",
