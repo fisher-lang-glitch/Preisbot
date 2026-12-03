@@ -46,11 +46,13 @@
   },
   "PS5 mit Laufwerk": {
    "2026-12-01": 929.0,
-   "2026-12-02": 929.0
+   "2026-12-02": 929.0,
+   "2026-12-03": 929.0
   },
   "Switch 2": {
    "2026-12-01": 469.0,
-   "2026-12-02": 469.0
+   "2026-12-02": 469.0,
+   "2026-12-03": 469.0
   },
   "RTX 5080": {
    "2026-12-01": 1999.0,
@@ -58,31 +60,38 @@
   },
   "iPhone 17 Pro 256 GB": {
    "2026-12-01": 1198.0,
-   "2026-12-02": 1169.0
+   "2026-12-02": 1169.0,
+   "2026-12-03": 1169.0
   },
   "iPhone 17 256 GB": {
    "2026-12-01": 970.0,
-   "2026-12-02": 988.0
+   "2026-12-02": 988.0,
+   "2026-12-03": 989.0
   },
   "Galaxy S26 Ultra 256 GB": {
    "2026-12-01": 1005.0,
-   "2026-12-02": 1005.0
+   "2026-12-02": 1005.0,
+   "2026-12-03": 1005.0
   },
   "AirPods Pro 3": {
    "2026-12-01": 199.0,
-   "2026-12-02": 199.0
+   "2026-12-02": 199.0,
+   "2026-12-03": 199.0
   },
   "Sony WH-1000XM6": {
    "2026-12-01": 329.75,
-   "2026-12-02": 329.75
+   "2026-12-02": 329.75,
+   "2026-12-03": 329.75
   },
   "Meta Quest 3 512 GB": {
    "2026-12-01": 619.99,
-   "2026-12-02": 619.99
+   "2026-12-02": 619.99,
+   "2026-12-03": 619.99
   },
   "Galaxy S26 256 GB": {
    "2026-12-01": 699.0,
-   "2026-12-02": 699.0
+   "2026-12-02": 699.0,
+   "2026-12-03": 710.0
   },
   "Pixel 10 Pro 128 GB": {
    "2026-12-01": 699.0,
@@ -98,7 +107,7 @@
   }
  },
  "gepostet": {},
- "naechstes": 12,
+ "naechstes": 21,
  "tagesbericht": "2026-12-02",
  "letzter_preis": {
   "RTX 5070": 1036.99,
@@ -738,7 +747,10 @@
   "https://www.mydealz.de/deals/schoffel-3in1-jacket-style-tamina-mns-grosse-52-und-54-black-oder-avocado-branch-2888014",
   "https://www.mydealz.de/deals/braun-barttrimmer-series-7-kabelloser-bartschneider-herren-bt7545-grau-2887673",
   "https://www.mydealz.de/deals/offline-lidl-20-auf-alle-parkside-artikel-im-der-filiale-mit-lidl-plus-2888042",
-  "https://www.mydealz.de/deals/apple-app-store-supershot-lange-screenshots-pro-lifetime-aktuell-gratis-statt-999-eur-jahrlich-2888017"
+  "https://www.mydealz.de/deals/apple-app-store-supershot-lange-screenshots-pro-lifetime-aktuell-gratis-statt-999-eur-jahrlich-2888017",
+  "https://www.mydealz.de/deals/kosmos-exit-das-spiel-der-herr-der-ringe-schatten-uber-mittelerde-level-einsteiger-prime-2888024",
+  "https://www.mydealz.de/deals/weber-gasgrill-spirit-ep-435-gbs-schwarz-grillflache-625-x-44-cm-fur-599-euro-globus-baumarkt-2888005",
+  "https://www.mydealz.de/deals/brettspiel-nova-roma-queen-games-de-fur-2999-eur-bei-amazon-bis-zu-32-gratisversand-bei-qualifizierter-erstbestellung-2887882"
  ],
  "whatsapp": "2026-12-02"
 }
