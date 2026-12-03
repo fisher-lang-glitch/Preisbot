@@ -1,12 +1,14 @@
 name: Auktions-Bot
 
 on:
+  schedule:
+    - cron: "43 */3 * * *"
   workflow_dispatch:
     inputs:
       modus:
-        description: "normal / probe / test"
+        description: "normal / test / erstlauf"
         required: false
-        default: "probe"
+        default: "test"
 
 permissions:
   contents: write
@@ -28,3 +30,17 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BOT_MODUS: ${{ github.event.inputs.modus || 'normal' }}
         run: python auktionsbot.py
+
+      - name: Stand speichern
+        if: ${{ (github.event.inputs.modus || 'normal') != 'test' }}
+        run: |
+          git config user.name "auktionsbot"
+          git config user.email "auktionsbot@users.noreply.github.com"
+          git add auktions_state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Auktions-Bot: Stand aktualisiert"
+          for i in 1 2 3; do
+            git pull --rebase -q && git push && exit 0
+            sleep 5
+          done
+          echo "Push uebersprungen"
