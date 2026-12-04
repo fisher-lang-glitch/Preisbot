@@ -164,6 +164,8 @@ def main():
             if bis and bis >= heute and t.get("urls"):
                 jetzt_p, link, err = teil_lesen(t, pause, sperre)
                 if not err and jetzt_p is not None:
+                    st["aktuell"] = jetzt_p
+                    st["aktuell_zeit"] = jetzt_wien().strftime("%d.%m. %H:%M")
                     bezahlt = float(t["fester_preis"])
                     schwelle = float(cfg.get("rueckgabe_schwelle_eur", 20))
                     print(f"    Rückgabe-Check: jetzt {jetzt_p} € / bezahlt {bezahlt} € (bis {bis})")
@@ -258,8 +260,19 @@ def main():
             if g:
                 d = p - g
                 diff = " ±0" if abs(d) < 0.5 else f" {'▲' if d > 0 else '▼'}{euro(abs(d))}"
-            fix = " ✅ gekauft" if t.get("fester_preis") is not None else ""
-            zeilen.append(f"• {t['teil']}: {t['name']} – <b>{euro(p)}</b>{diff}{uvp_text(p, t.get('uvp'))}{fix}")
+            if t.get("fester_preis") is not None:
+                a = st.get("aktuell")
+                ref = ""
+                if a is not None:
+                    d = a - p
+                    vgl = "gleich" if abs(d) < 0.5 else f"{'▲' if d > 0 else '▼'}{euro(abs(d))}"
+                    ref = f"\n   aktuell {euro(a)} ({vgl})"
+                    if t.get("rueckgabe_bis", "") < heute:
+                        ref += " – Rückgabe vorbei"
+                zeilen.append(f"• {t['teil']}: {t['name']} – bezahlt <b>{euro(p)}</b> ✅"
+                              f"{uvp_text(p, t.get('uvp'))}{ref}")
+                continue
+            zeilen.append(f"• {t['teil']}: {t['name']} – <b>{euro(p)}</b>{diff}{uvp_text(p, t.get('uvp'))}")
         text = f"{TITEL} – Übersicht\n" + "\n".join(zeilen)
         if summen:
             text += "\n\n<b>Gesamtpreis</b>:"
@@ -272,6 +285,13 @@ def main():
                     text += (f"\n✅ Schon bezahlt: {euro(gekauft)}"
                              f"\n🛒 <b>Noch zu kaufen: {euro(summe - gekauft)}</b>")
                     break
+                fix_teile = [t for t in teile if t.get("fester_preis") is not None]
+                akt = [status["teile"].get(t["name"], {}).get("aktuell") for t in fix_teile]
+                if akt and all(a is not None for a in akt):
+                    heute_summe = sum(akt)
+                    d = heute_summe - gekauft
+                    text += (f"\n📊 Gleiche Teile heute: {euro(heute_summe)} "
+                             f"({'▲' if d > 0 else '▼'}{euro(abs(d))} ggü. bezahlt)")
         if fehlen:
             text += "\n\n⚠️ Ohne Preis (fehlt in der Summe): " + ", ".join(fehlen)
         if fehler:
