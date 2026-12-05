@@ -1,0 +1,26 @@
+name: Debug (einmalig)
+
+on:
+  workflow_dispatch:
+    inputs:
+      skript:
+        description: "Python-Datei"
+        required: true
+      args:
+        description: "Argumente, mit ; getrennt"
+        required: false
+        default: ""
+
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: |
+          IFS=';' read -ra ARGS <<< "${{ github.event.inputs.args }}"
+          python "${{ github.event.inputs.skript }}" "${ARGS[@]}"
