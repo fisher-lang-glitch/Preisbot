@@ -81,7 +81,7 @@ def _attr(a, name):
 def _wh_preis(a):
     p = _attr(a, "PRICE") or _attr(a, "PRICE_FOR_DISPLAY")
     try:
-        return float(re.sub(r"[^\\d,.]", "", p).replace(".", "").replace(",", "."))
+        return float(re.sub(r"[^\d,.]", "", p).replace(".", "").replace(",", "."))
     except ValueError:
         return None
 
