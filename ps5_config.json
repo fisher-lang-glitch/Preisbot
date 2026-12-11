@@ -1,0 +1,120 @@
+{
+  "_hinweis": "max_preis = ab diesem Preis (oder darunter) kommt eine Telegram-Nachricht. Standard: Limit = UVP. Pakete mit 2 Controllern: UVP + 50 €. Spiel-Bundles: UVP der Konsole. Werte hier einfach ändern.",
+  "_uvp_hinweis": "UVP laut Sony seit 2. April 2026: PS5 (Disc) 649,99 €, PS5 Digital 599,99 €, PS5 Pro 899,99 €. Pakete/Bundles haben keine eigene UVP.",
+  "neu_melden_ab_euro_billiger": 10,
+  "tageszusammenfassung_um": 8,
+  "artikel": [
+    {
+      "name": "PS5 Slim (Disc) 1 TB",
+      "url": "https://geizhals.at/sony-playstation-5-slim-1tb-weiss-1000040586-a3039116.html?hloc=at&hloc=de",
+      "gruppe": "PS5 mit Laufwerk",
+      "max_preis": 649.99,
+      "uvp": 649.99,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "PS5 Slim (Disc) 1 TB + 2 Controller",
+      "url": "https://geizhals.at/sony-playstation-5-slim-1tb-inkl-2-controller-weiss-1000042051-a3125977.html?hloc=at&hloc=de",
+      "gruppe": "PS5 mit Laufwerk",
+      "max_preis": 699.99,
+      "uvp": null,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "PS5 Slim Digital 825 GB",
+      "url": "https://geizhals.at/sony-playstation-5-slim-digital-edition-825gb-weiss-1000049749-a3607040.html?hloc=at&hloc=de",
+      "gruppe": "PS5 Digital",
+      "max_preis": 599.99,
+      "uvp": 599.99,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "PS5 Slim Digital 1 TB",
+      "url": "https://geizhals.at/sony-playstation-5-slim-digital-edition-1tb-weiss-1000040657-a3039142.html?hloc=at&hloc=de",
+      "gruppe": "PS5 Digital",
+      "max_preis": 599.99,
+      "uvp": 599.99,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "PS5 Slim Digital 825 GB + 2 Controller",
+      "url": "https://geizhals.at/sony-playstation-5-slim-digital-edition-825gb-inkl-2-controller-weiss-1000042065-a3670215.html?hloc=at&hloc=de",
+      "gruppe": "PS5 Digital",
+      "max_preis": 649.99,
+      "uvp": null,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "PS5 Slim Digital 1 TB + 2 Controller",
+      "url": "https://geizhals.at/sony-playstation-5-slim-digital-edition-1tb-inkl-2-controller-weiss-1000042065-a3125964.html?hloc=at&hloc=de",
+      "gruppe": "PS5 Digital",
+      "max_preis": 649.99,
+      "uvp": null,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "PS5 Pro 2 TB",
+      "url": "https://geizhals.at/sony-playstation-5-pro-2tb-weiss-a3298140.html?hloc=at&hloc=de",
+      "gruppe": "PS5 Pro",
+      "max_preis": 899.99,
+      "uvp": 899.99,
+      "muss_enthalten": "PlayStation 5 Pro"
+    },
+    {
+      "name": "Bundle: PS5 Slim Digital + Fortnite Flowering Chaos",
+      "url": "https://geizhals.at/sony-playstation-5-slim-digital-edition-825gb-fortnite-flowering-chaos-bundle-weiss-1000049850-a3660370.html?hloc=at&hloc=de",
+      "gruppe": "Bundles",
+      "max_preis": 599.99,
+      "uvp": null,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "Bundle: PS5 Slim Digital Wolverine Limited Edition",
+      "url": "https://geizhals.at/sony-playstation-5-slim-digital-edition-825gb-marvel-s-wolverine-battle-yellow-limited-edition-bundle-gelb-schwarz-1000056881-a3917174.html?hloc=at&hloc=de",
+      "gruppe": "Bundles",
+      "max_preis": 599.99,
+      "uvp": null,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "Bundle: PS5 Slim + Astro Bot",
+      "url": "https://geizhals.at/sony-playstation-5-slim-1tb-astro-bot-bundle-weiss-1000044323-a3441033.html?hloc=at&hloc=de",
+      "gruppe": "Bundles",
+      "max_preis": 649.99,
+      "uvp": null,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "Bundle: PS5 Slim + EA Sports FC 26",
+      "url": "https://geizhals.at/sony-playstation-5-slim-1tb-ea-sports-fc-26-bundle-weiss-1000049862-a3638043.html?hloc=at&hloc=de",
+      "gruppe": "Bundles",
+      "max_preis": 649.99,
+      "uvp": null,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "Bundle: PS5 Slim + NBA 2K26",
+      "url": "https://geizhals.at/sony-playstation-5-slim-1tb-nba-2k26-bundle-weiss-1000049687-a3583989.html?hloc=at&hloc=de",
+      "gruppe": "Bundles",
+      "max_preis": 649.99,
+      "uvp": null,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "Bundle: PS5 Slim + Call of Duty Black Ops 6",
+      "url": "https://geizhals.at/sony-playstation-5-slim-1tb-call-of-duty-black-ops-6-bundle-weiss-1000049595-a3534283.html?hloc=at&hloc=de",
+      "gruppe": "Bundles",
+      "max_preis": 649.99,
+      "uvp": null,
+      "muss_enthalten": "PlayStation 5"
+    },
+    {
+      "name": "Bundle: PS5 Slim + Fortnite Flowering Chaos",
+      "url": "https://geizhals.at/sony-playstation-5-slim-1tb-fort-flowering-chaos-bundle-weiss-1000049836-a3660379.html?hloc=at&hloc=de",
+      "gruppe": "Bundles",
+      "max_preis": 649.99,
+      "uvp": null,
+      "muss_enthalten": "PlayStation 5"
+    }
+  ]
+}
