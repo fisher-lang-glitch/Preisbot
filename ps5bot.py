@@ -49,7 +49,7 @@ WV_MODELLE = {
         "bereich": (450, 1300),
     },
     "PS5 Pro": {
-        "suchen": ["ps5 pro", "playstation 5 pro"],
+        "suchen": ["ps5 pro", "playstation 5 pro", "ps5 pro 2tb", "ps5 pro konsole"],
         "pflicht": [["pro"], ["ps5", "ps 5", "playstation 5", "playstation5"]],
         "verboten": ["ps4", "für ps5 pro", "fuer ps5 pro", "for ps5 pro", "für die ps5 pro", "controller pro",
                      "edge", "1tb", "1 tb"],
@@ -63,9 +63,15 @@ WV_VERBOTEN = ["defekt", "kaputt", "bastler", "ersatzteil", "reserviert", "suche
                "gaming pc", "sim rig", "simracing", "cockpit", "skin", "hülle", "cover", "ladestation", "standfuß",
                "standfuss", "seitenplatte", "blende", "kühler", "lüfter", "zusätzlich", "extra ssd", "2 controller",
                "2x controller", "zwei controller", "3 controller", "elgato", "gta", "fifa", "fc 2",
-               "bundle", "paket", "set", "konvolut", "elite", "vr", "portal"]
-WV_NEU = ["neu & ovp", "neu und ovp", "neu+ovp", "neu/ovp", "versiegelt", "ungeöffnet", "ungeoeffnet",
-          "originalverpackt", "sealed", "nagelneu", "brandneu", "neu, ovp", "neu ovp", "neu!", "neu -", "- neu"]
+               "bundle", "paket", "set", "konvolut", "elite", "vr", "portal",
+               "spiel", "gta6", "gta 6", "cod", "codww2", "call of duty", "crimson", "4tb", "extra",
+               "2 dualsense", "2× dualsense", "2x dualsense", "2 dualsense-controller", "scuf",
+               "anniversary", "limited", "jailbreak", "firmware", "fw", "deluxe", "nachbau"]
+WV_NEU = ["neu & ovp", "neu und ovp", "neu+ovp", "neu/ovp", "neu, ovp", "neu ovp", "versiegelt",
+          "ungeöffnet", "ungeoeffnet", "originalverpackt", "orginalverpackt", "sealed", "nagelneu", "brandneu"]
+# klingt nach neu, ist aber gebraucht
+WV_NICHT_NEU = ["wie neu", "neuwertig", "kaum benutzt", "kaum gespielt", "gebraucht", "1x an", "monat alt",
+                "monate alt", "wochen alt", "top zustand", "benutzt"]
 ABSCHLAG = 0.93          # Angebotspreis -> realistisch erzielter Preis
 VERSAND = 12.0           # versichertes Paket ca.
 WV_STUNDEN = 6           # so oft willhaben neu abfragen
@@ -136,7 +142,8 @@ def wiederverkauf_ermitteln(protokoll=True):
                         grund = "Ausschlusswort"
                     if grund:
                         continue
-                    ist_neu = any(w in t for w in WV_NEU) or _hat(t, "ovp") and _hat(t, "neu")
+                    ist_neu = (any(w in t for w in WV_NEU) or (_hat(t, "ovp") and _hat(t, "neu"))) \
+                        and not any(w in t for w in WV_NICHT_NEU)
                     (neu if ist_neu else gebraucht).append((p, titel))
                 time.sleep(3)
         except Exception as ex:  # noqa: BLE001
