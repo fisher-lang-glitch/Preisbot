@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       modus:
-        description: "normal / test (Testnachricht) / status (alle Preise jetzt schicken)"
+        description: "normal / test / status (alle Preise + Wiederverkauf jetzt schicken) / wv (nur willhaben-Check ins Log)"
         required: false
         default: "status"
 

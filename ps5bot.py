@@ -11,13 +11,19 @@ Einstellungen: ps5_config.json  ·  Stand: ps5_state.json
 Kauft nichts automatisch – meldet nur.
 """
 
+import json
 import os
+import re
+import statistics
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from urllib.parse import quote_plus
+
+import requests
 
 from preisbot import (telegram, seite_pruefen, laden, speichern, euro,
-                      uvp_text, jetzt_wien, chat_id_finden, TOKEN, CHAT_ID)
+                      uvp_text, jetzt_wien, chat_id_finden, TOKEN, CHAT_ID, HEADERS)
 
 BASIS = os.path.dirname(os.path.abspath(__file__))
 CONFIG_DATEI = os.path.join(BASIS, "ps5_config.json")
@@ -25,6 +31,168 @@ STATUS_DATEI = os.path.join(BASIS, "ps5_state.json")
 MODUS = os.environ.get("BOT_MODUS", "normal").strip().lower()  # normal | test | status
 
 GRUPPEN = ("PS5 mit Laufwerk", "PS5 Digital", "PS5 Pro", "Bundles")
+
+
+# ---------------------------------------------------------------- Wiederverkauf (willhaben)
+# Pro Modell: Suchbegriffe, Pflichtwörter (eins aus jeder Gruppe), Ausschlusswörter, plausibler Preisbereich
+WV_MODELLE = {
+    "PS5 Digital": {
+        "suchen": ["ps5 slim digital", "playstation 5 slim digital"],
+        "pflicht": [["digital"], ["slim", "cfi-20", "cfi-21", "cfi 20", "cfi 21"]],
+        "verboten": ["pro", "laufwerk", "disc", "disk"],
+        "bereich": (400, 1200),
+    },
+    "PS5 mit Laufwerk": {
+        "suchen": ["ps5 slim laufwerk", "ps5 slim disc", "playstation 5 slim disc edition"],
+        "pflicht": [["laufwerk", "disc", "disk", "blu-ray", "bluray"], ["slim", "cfi-20", "cfi-21", "cfi 20", "cfi 21"]],
+        "verboten": ["pro", "digital", "nur laufwerk", "laufwerk für", "laufwerk fuer", "externes laufwerk"],
+        "bereich": (450, 1300),
+    },
+    "PS5 Pro": {
+        "suchen": ["ps5 pro", "playstation 5 pro"],
+        "pflicht": [["pro"], ["ps5", "ps 5", "playstation 5", "playstation5"]],
+        "verboten": ["ps4", "für ps5 pro", "fuer ps5 pro", "for ps5 pro", "für die ps5 pro", "controller pro",
+                     "edge", "1tb", "1 tb"],
+        "bereich": (900, 2300),
+    },
+}
+# gilt für alle Modelle: Defekte, Gesuche, Tausch, Zubehör, Pakete mit großen Extras
+WV_VERBOTEN = ["defekt", "kaputt", "bastler", "ersatzteil", "reserviert", "suche", "gesucht", "tausch",
+               "miete", "vermiete", "leihe", "account", "psn", "spiele", "games", "headset", "pulse",
+               "lenkrad", "fanatec", "thrustmaster", "setup", "monitor", "tv", "fernseher", "pc",
+               "gaming pc", "sim rig", "simracing", "cockpit", "skin", "hülle", "cover", "ladestation", "standfuß",
+               "standfuss", "seitenplatte", "blende", "kühler", "lüfter", "zusätzlich", "extra ssd", "2 controller",
+               "2x controller", "zwei controller", "3 controller", "elgato", "gta", "fifa", "fc 2",
+               "bundle", "paket", "set", "konvolut", "elite", "vr", "portal"]
+WV_NEU = ["neu & ovp", "neu und ovp", "neu+ovp", "neu/ovp", "versiegelt", "ungeöffnet", "ungeoeffnet",
+          "originalverpackt", "sealed", "nagelneu", "brandneu", "neu, ovp", "neu ovp", "neu!", "neu -", "- neu"]
+ABSCHLAG = 0.93          # Angebotspreis -> realistisch erzielter Preis
+VERSAND = 12.0           # versichertes Paket ca.
+WV_STUNDEN = 6           # so oft willhaben neu abfragen
+
+
+def _attr(a, name):
+    for x in a.get("attributes", {}).get("attribute", []):
+        if x.get("name") == name:
+            return (x.get("values") or [""])[0]
+    return ""
+
+
+def _wh_preis(a):
+    p = _attr(a, "PRICE") or _attr(a, "PRICE_FOR_DISPLAY")
+    try:
+        return float(re.sub(r"[^\\d,.]", "", p).replace(".", "").replace(",", "."))
+    except ValueError:
+        return None
+
+
+def _wh_suche(begriff):
+    url = ("https://www.willhaben.at/iad/kaufen-und-verkaufen/marktplatz?keyword="
+           + quote_plus(begriff) + "&rows=100")
+    r = requests.get(url, headers=HEADERS, timeout=30)
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text, re.S)
+    if not m:
+        raise RuntimeError(f"willhaben HTTP {r.status_code}, keine Daten")
+    sr = json.loads(m.group(1))["props"]["pageProps"].get("searchResult", {})
+    return sr.get("advertSummaryList", {}).get("advertSummary", []) or []
+
+
+def _hat(t, w):
+    """Wort/Phrase als ganzes Wort im Titel? ('pro' trifft nicht 'produkt', 'set' nicht 'zurückgesetzt')"""
+    return re.search(r"(?<![a-z0-9äöüß])" + re.escape(w.strip()) + r"(?![a-z0-9äöüß])", t) is not None
+
+
+def _ohne_ausreisser(werte):
+    if len(werte) < 6:
+        return werte
+    q1, _, q3 = statistics.quantiles(werte, n=4)
+    iqr = q3 - q1
+    return [w for w in werte if q1 - 1.5 * iqr <= w <= q3 + 1.5 * iqr]
+
+
+def wiederverkauf_ermitteln(protokoll=True):
+    """Gibt {gruppe: {...}} mit Schätzwerten zurück. Wirft keine Fehler nach außen."""
+    ergebnis = {}
+    for gruppe, mdl in WV_MODELLE.items():
+        gesehen, neu, gebraucht = set(), [], []
+        try:
+            for s in mdl["suchen"]:
+                for a in _wh_suche(s):
+                    aid = a.get("id")
+                    if aid in gesehen:
+                        continue
+                    gesehen.add(aid)
+                    titel = (a.get("description") or _attr(a, "HEADING") or "").lower()
+                    t = f" {titel} "
+                    p = _wh_preis(a)
+                    grund = None
+                    if _attr(a, "ISPRIVATE") != "1":
+                        grund = "Händler"
+                    elif p is None or not (mdl["bereich"][0] <= p <= mdl["bereich"][1]):
+                        grund = "Preis außerhalb"
+                    elif not all(any(_hat(t, w) for w in gr) for gr in mdl["pflicht"]):
+                        grund = "falsches Modell"
+                    elif any(_hat(t, w) for w in mdl["verboten"] + WV_VERBOTEN):
+                        grund = "Ausschlusswort"
+                    if grund:
+                        continue
+                    ist_neu = any(w in t for w in WV_NEU) or _hat(t, "ovp") and _hat(t, "neu")
+                    (neu if ist_neu else gebraucht).append((p, titel))
+                time.sleep(3)
+        except Exception as ex:  # noqa: BLE001
+            print(f"[WV] {gruppe}: Fehler {ex}")
+            continue
+        n_werte = _ohne_ausreisser(sorted(p for p, _ in neu))
+        g_werte = _ohne_ausreisser(sorted(p for p, _ in gebraucht))
+        if protokoll:
+            print(f"\n[WV] {gruppe}: {len(neu)} neu/OVP, {len(gebraucht)} gebraucht (nach Filter)")
+            for p, t in sorted(neu):
+                print(f"   NEU  {p:>7.0f} € | {t[:80]}" + ("" if p in n_werte else "  [Ausreißer]"))
+            for p, t in sorted(gebraucht):
+                print(f"   GEBR {p:>7.0f} € | {t[:80]}" + ("" if p in g_werte else "  [Ausreißer]"))
+        eintrag = {"zeit": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                   "anzahl_neu": len(n_werte), "anzahl_gebraucht": len(g_werte)}
+        if len(n_werte) >= 4:
+            eintrag["neu_median"] = statistics.median(n_werte)
+            eintrag["neu_q1"] = statistics.quantiles(n_werte, n=4)[0]
+        if len(g_werte) >= 4:
+            eintrag["gebr_median"] = statistics.median(g_werte)
+            eintrag["gebr_q1"] = statistics.quantiles(g_werte, n=4)[0]
+        # Basis für die Rechnung: neue (versiegelte) Ware, sonst gebraucht
+        basis = eintrag.get("neu_median") or eintrag.get("gebr_median")
+        if basis:
+            eintrag["verkauf_realistisch"] = round(basis * ABSCHLAG)
+            eintrag["basis"] = "neu/OVP" if eintrag.get("neu_median") else "gebraucht"
+            ergebnis[gruppe] = eintrag
+            print(f"[WV] {gruppe}: Basis {eintrag['basis']} Median {basis:.0f} € -> realistisch "
+                  f"{eintrag['verkauf_realistisch']} €")
+        else:
+            print(f"[WV] {gruppe}: zu wenige passende Anzeigen")
+    return ergebnis
+
+
+def wv_fuer(e, wv):
+    """Wiederverkaufswert für einen Artikel (Bundles/Pakete -> Basiskonsole, Extras nicht eingerechnet)."""
+    n = e["name"]
+    if "Pro" in n:
+        g = "PS5 Pro"
+    elif "Digital" in n:
+        g = "PS5 Digital"
+    else:
+        g = "PS5 mit Laufwerk"
+    return wv.get(g), g
+
+
+def marge_text(preis, e, wv):
+    d, g = wv_fuer(e, wv)
+    if not d:
+        return ""
+    vk = d["verkauf_realistisch"]
+    marge = vk - preis - VERSAND
+    extra = " (Extras wie Spiel/2. Controller nicht eingerechnet)" if e.get("gruppe") == "Bundles" or "Controller" in e["name"] else ""
+    zeichen = "✅" if marge >= 50 else ("⚖️" if marge >= 0 else "❌")
+    return (f"\n{zeichen} Wiederverkauf willhaben ({d['basis']}, {d.get('anzahl_neu' if d['basis'] == 'neu/OVP' else 'anzahl_gebraucht')} Anzeigen): "
+            f"realistisch ~{euro(vk)} → Marge nach Versand ca. <b>{marge:+.0f} €</b>{extra}")
 
 
 def main():
@@ -41,6 +209,18 @@ def main():
     if MODUS == "test":
         telegram("✅ <b>PS5-Bot läuft!</b>\nDu bekommst eine Nachricht, sobald eine PS5 "
                  "(Disc, Digital, Pro oder Bundle) bei oder unter deinem Limit auftaucht.")
+
+    # Wiederverkaufswerte alle paar Stunden frisch von willhaben
+    wv = status.get("wiederverkauf", {})
+    alt_zeit = min((d.get("zeit", "") for d in wv.values()), default="")
+    if MODUS in ("status", "wv") or not wv or alt_zeit < (datetime.now(timezone.utc) - timedelta(hours=WV_STUNDEN)).isoformat(timespec="minutes"):
+        neu_wv = wiederverkauf_ermitteln()
+        if neu_wv:
+            wv = {**wv, **neu_wv}
+            status["wiederverkauf"] = wv
+    if MODUS == "wv":
+        speichern(STATUS_DATEI, status)
+        return
 
     treffer, zeilen, fehler = [], {g: [] for g in GRUPPEN}, []
     gebremst = 0
@@ -83,7 +263,7 @@ def main():
                          if e.get("uvp") else "UVP: keine eigene (Paket/Bundle)\n")
             treffer.append(
                 f"🎮🔥 <b>{name}</b>\n{euro(preis)} ({lager_txt}) – dein Limit: {euro(limit)}\n"
-                f"{uvp_zeile}{e['url']}\n"
+                f"{uvp_zeile}" + marge_text(preis, e, wv).lstrip("\n") + f"\n{e['url']}\n"
                 "⚠️ Kann ein deutscher Shop oder Marktplatz-Händler sein – Lieferung nach AT und Händler prüfen.")
             gemeldet = preis
         elif not unter_limit:
@@ -120,6 +300,21 @@ def main():
             if zeilen[g]:
                 text += f"<b>{g}:</b>\n" + "\n".join(zeilen[g]) + "\n\n"
         text += "UVP seit 2.4.2026: Disc 649,99 € · Digital 599,99 € · Pro 899,99 €"
+        if wv:
+            text += "\n\n💶 <b>Wiederverkauf willhaben (privat, realistisch):</b>"
+            for g in ("PS5 mit Laufwerk", "PS5 Digital", "PS5 Pro"):
+                d = wv.get(g)
+                if not d:
+                    continue
+                uvp = {"PS5 mit Laufwerk": 649.99, "PS5 Digital": 599.99, "PS5 Pro": 899.99}[g]
+                m = d["verkauf_realistisch"] - uvp - VERSAND
+                teile = []
+                if d.get("neu_median"):
+                    teile.append(f"neu/OVP Median {euro(d['neu_median'])} ({d['anzahl_neu']} Anz.)")
+                if d.get("gebr_median"):
+                    teile.append(f"gebraucht Median {euro(d['gebr_median'])} ({d['anzahl_gebraucht']} Anz.)")
+                text += (f"\n• {g}: ~{euro(d['verkauf_realistisch'])} – " + ", ".join(teile)
+                         + f"\n   → bei Kauf zur UVP ({euro(uvp)}): Marge ca. {m:+.0f} €")
         if fehler:
             text += "\n\n⚠️ <b>Nicht lesbar:</b>\n" + "\n".join(fehler)
         telegram(text)
