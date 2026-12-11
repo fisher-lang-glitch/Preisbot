@@ -46,6 +46,11 @@ def alter_tage(a):
 
 erstes = True
 for s in SUCHEN:
+    # "+300 suchbegriff" -> alle Anzeigen in ganz Österreich ab 300 € mit Titel auflisten
+    zeigen = 0
+    if s.startswith("+"):
+        zahl_, s = s[1:].split(" ", 1)
+        zeigen = float(zahl_)
     for gebiet, area in GEBIETE.items():
         url = ("https://www.willhaben.at/iad/kaufen-und-verkaufen/marktplatz?keyword="
                + quote_plus(s) + "&rows=100" + (f"&areaId={area}" if area else ""))
@@ -76,7 +81,12 @@ for s in SUCHEN:
             info += (f" | Alter Median {statistics.median(alter):.0f} Tage, <7 T: {sum(t < 7 for t in alter)},"
                      f" >60 T: {sum(t > 60 for t in alter)}")
         print(info)
-        if area:
+        if zeigen and not area:
+            for a in sorted(liste, key=lambda a: preis(a) or 0):
+                if (preis(a) or 0) >= zeigen:
+                    print(f"   {preis(a)} € | {'P' if attr(a, 'ISPRIVATE') == '1' else 'H'} | {alter_tage(a)} T | "
+                          f"{(a.get('description') or attr(a, 'HEADING'))[:70]} | {attr(a, 'LOCATION')}")
+        if area and not zeigen:
             for a in liste[:12]:
                 print(f"   {preis(a)} € | {'P' if attr(a, 'ISPRIVATE') == '1' else 'H'} | {alter_tage(a)} T | "
                       f"{(a.get('description') or attr(a, 'HEADING'))[:70]} | {attr(a, 'LOCATION')}")
