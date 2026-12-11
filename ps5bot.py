@@ -66,7 +66,7 @@ WV_VERBOTEN = ["defekt", "kaputt", "bastler", "ersatzteil", "reserviert", "suche
                "bundle", "paket", "set", "konvolut", "elite", "vr", "portal",
                "spiel", "gta6", "gta 6", "cod", "codww2", "call of duty", "crimson", "4tb", "extra",
                "2 dualsense", "2× dualsense", "2x dualsense", "2 dualsense-controller", "scuf",
-               "anniversary", "limited", "jailbreak", "firmware", "fw", "deluxe", "nachbau"]
+               "anniversary", "limited", "viel zubehör", "jailbreak", "firmware", "fw", "deluxe", "nachbau"]
 WV_NEU = ["neu & ovp", "neu und ovp", "neu+ovp", "neu/ovp", "neu, ovp", "neu ovp", "versiegelt",
           "ungeöffnet", "ungeoeffnet", "originalverpackt", "orginalverpackt", "sealed", "nagelneu", "brandneu"]
 # klingt nach neu, ist aber gebraucht
