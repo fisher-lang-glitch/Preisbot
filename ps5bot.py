@@ -202,6 +202,32 @@ def marge_text(preis, e, wv):
             f"realistisch ~{euro(vk)} → Marge nach Versand ca. <b>{marge:+.0f} €</b>{extra}")
 
 
+UVP_GRUPPE = {"PS5 mit Laufwerk": 649.99, "PS5 Digital": 599.99, "PS5 Pro": 899.99}
+SYMBOL = {"PS5 mit Laufwerk": "💿", "PS5 Digital": "💾", "PS5 Pro": "⭐", "Bundles": "🎁"}
+KURZ = {"PS5 mit Laufwerk": "Disc", "PS5 Digital": "Digital", "PS5 Pro": "Pro", "Bundles": "Bundles"}
+
+
+def ke(p):
+    """Kurz-Euro ohne Cent: 1.299 €"""
+    return f"{p:,.0f} €".replace(",", ".")
+
+
+def kurzname(n):
+    return (n.replace("Bundle: ", "").replace("PS5 Slim ", "").replace("PS5 ", "")
+             .replace(" + 2 Controller", " +2 Contr.").replace("Limited Edition", "LE"))
+
+
+def marge_zahl(preis, e, wv):
+    d, _ = wv_fuer(e, wv)
+    if not d:
+        return None, None
+    return d["verkauf_realistisch"], d["verkauf_realistisch"] - preis - VERSAND
+
+
+def ampel(m):
+    return "✅" if m >= 50 else ("⚖️" if m >= 0 else "❌")
+
+
 def main():
     if TOKEN and not CHAT_ID:
         chat_id_finden()
@@ -266,12 +292,16 @@ def main():
         zuletzt = alt.get("gemeldet_preis")
         neu = zuletzt is None or preis <= zuletzt - abstand
         if unter_limit and neu:
-            uvp_zeile = (f"UVP: {euro(e['uvp'])} ({(preis - e['uvp']) / e['uvp'] * 100:+.0f} %)\n"
-                         if e.get("uvp") else "UVP: keine eigene (Paket/Bundle)\n")
-            treffer.append(
-                f"🎮🔥 <b>{name}</b>\n{euro(preis)} ({lager_txt}) – dein Limit: {euro(limit)}\n"
-                f"{uvp_zeile}" + marge_text(preis, e, wv).lstrip("\n") + f"\n{e['url']}\n"
-                "⚠️ Kann ein deutscher Shop oder Marktplatz-Händler sein – Lieferung nach AT und Händler prüfen.")
+            vk, m = marge_zahl(preis, e, wv)
+            uvp_z = (f"UVP {euro(e['uvp'])} ({(preis - e['uvp']) / e['uvp'] * 100:+.0f} %)"
+                     if e.get("uvp") else "keine eigene UVP (Paket)")
+            msg = (f"🔥 <b>{name}</b>\n"
+                   f"💰 <b>{euro(preis)}</b> · {uvp_z}\n"
+                   f"🎯 Limit {ke(limit)} · {lager_txt}\n")
+            if vk:
+                msg += f"💶 Weiterverkauf ~{ke(vk)} → <b>{m:+.0f} €</b> {ampel(m)}\n"
+            msg += f"<a href=\"{e['url']}\">👉 Zum Angebot</a>\nℹ️ Händler &amp; Lieferung nach AT prüfen"
+            treffer.append(msg)
             gemeldet = preis
         elif not unter_limit:
             gemeldet = None
@@ -289,7 +319,8 @@ def main():
     _, stunde = jetzt_wien()
     heute = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     if MODUS == "status" or (stunde >= std_stunde and status.get("letzte_zusammenfassung") != heute):
-        kopf = ""
+        uhr = datetime.fromtimestamp(jetzt_wien()[0], timezone.utc).strftime("%d.%m. %H:%M")
+        text = f"🎮 <b>PS5 · Stand {uhr}</b>\n"
         for g in GRUPPEN:
             beste = None
             for e in artikel:
@@ -298,32 +329,49 @@ def main():
                 p = status["artikel"].get(e["url"], {}).get("preis")
                 if p is not None and (beste is None or p < beste[0]):
                     beste = (p, e)
+            if g == "Bundles":
+                if beste:
+                    p, e = beste
+                    text += (f"\n{SYMBOL[g]} <b>Bundles</b> ab <b>{ke(p)}</b> – {kurzname(e['name'])} "
+                             f"<a href=\"{e['url']}\">👉</a>\n")
+                continue
+            uvp = UVP_GRUPPE[g]
+            text += f"\n{SYMBOL[g]} <b>{KURZ[g]}</b> · UVP {euro(uvp)}\n"
             if beste:
                 p, e = beste
-                kopf += (f"🏆 {g}: <b>{euro(p)}</b>{uvp_text(p, e.get('uvp'))} – {e['name']}\n"
-                         f"<a href=\"{e['url']}\">→ zum Angebot</a>\n")
-        text = "🎮 <b>PS5-Bot – aktueller Stand</b>\n" + (kopf + "\n" if kopf else "")
+                text += (f"🛒 Neu ab <b>{ke(p)}</b> ({(p - uvp) / uvp * 100:+.0f} %) "
+                         f"<a href=\"{e['url']}\">👉</a>\n")
+            d = wv.get(g)
+            if d:
+                m = d["verkauf_realistisch"] - uvp - VERSAND
+                text += f"💶 willhaben ~{ke(d['verkauf_realistisch'])} · bei UVP-Kauf <b>{m:+.0f} €</b> {ampel(m)}\n"
+
+        # Details aufklappbar
+        det = []
         for g in GRUPPEN:
-            if zeilen[g]:
-                text += f"<b>{g}:</b>\n" + "\n".join(zeilen[g]) + "\n\n"
-        text += "UVP seit 2.4.2026: Disc 649,99 € · Digital 599,99 € · Pro 899,99 €"
+            for e in artikel:
+                if e.get("gruppe") != g:
+                    continue
+                st = status["artikel"].get(e["url"], {})
+                p = st.get("preis")
+                det.append(f"{SYMBOL[g]} {kurzname(e['name'])}: " + (ke(p) if p is not None else "–"))
         if wv:
-            text += "\n\n💶 <b>Wiederverkauf willhaben (privat, realistisch):</b>"
+            det.append("")
+            det.append("willhaben (privat, Median):")
             for g in ("PS5 mit Laufwerk", "PS5 Digital", "PS5 Pro"):
                 d = wv.get(g)
                 if not d:
                     continue
-                uvp = {"PS5 mit Laufwerk": 649.99, "PS5 Digital": 599.99, "PS5 Pro": 899.99}[g]
-                m = d["verkauf_realistisch"] - uvp - VERSAND
-                teile = []
+                t = []
                 if d.get("neu_median"):
-                    teile.append(f"neu/OVP Median {euro(d['neu_median'])} ({d['anzahl_neu']} Anz.)")
+                    t.append(f"neu {ke(d['neu_median'])} ({d['anzahl_neu']})")
                 if d.get("gebr_median"):
-                    teile.append(f"gebraucht Median {euro(d['gebr_median'])} ({d['anzahl_gebraucht']} Anz.)")
-                text += (f"\n• {g}: ~{euro(d['verkauf_realistisch'])} – " + ", ".join(teile)
-                         + f"\n   → bei Kauf zur UVP ({euro(uvp)}): Marge ca. {m:+.0f} €")
+                    t.append(f"gebr. {ke(d['gebr_median'])} ({d['anzahl_gebraucht']})")
+                det.append(f"{SYMBOL[g]} {KURZ[g]}: " + " · ".join(t))
+            det.append("realistisch = Median −7 %, Marge nach 12 € Versand")
+        text += "\n<blockquote expandable>📋 Alle Varianten\n" + "\n".join(det) + "</blockquote>"
         if fehler:
-            text += "\n\n⚠️ <b>Nicht lesbar:</b>\n" + "\n".join(fehler)
+            text += "\n⚠️ " + " ".join(f.lstrip("• ") for f in fehler)
         telegram(text)
         if MODUS != "status":
             status["letzte_zusammenfassung"] = heute
