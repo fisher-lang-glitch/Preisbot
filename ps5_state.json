@@ -95,5 +95,38 @@
       "zuletzt": "2026-12-11T09:12+00:00"
     }
   },
-  "letzte_zusammenfassung": ""
+  "letzte_zusammenfassung": "",
+  "wiederverkauf": {
+    "PS5 Digital": {
+      "zeit": "2026-12-11T09:23+00:00",
+      "anzahl_neu": 12,
+      "anzahl_gebraucht": 52,
+      "neu_median": 800.0,
+      "neu_q1": 789.0,
+      "gebr_median": 790.0,
+      "gebr_q1": 729.25,
+      "verkauf_realistisch": 744,
+      "basis": "neu/OVP"
+    },
+    "PS5 mit Laufwerk": {
+      "zeit": "2026-12-11T09:23+00:00",
+      "anzahl_neu": 6,
+      "anzahl_gebraucht": 25,
+      "neu_median": 864.5,
+      "neu_q1": 837.5,
+      "gebr_median": 850.0,
+      "gebr_q1": 740.0,
+      "verkauf_realistisch": 804,
+      "basis": "neu/OVP"
+    },
+    "PS5 Pro": {
+      "zeit": "2026-12-11T09:24+00:00",
+      "anzahl_neu": 0,
+      "anzahl_gebraucht": 8,
+      "gebr_median": 1400.0,
+      "gebr_q1": 1299.25,
+      "verkauf_realistisch": 1302,
+      "basis": "gebraucht"
+    }
+  }
 }
