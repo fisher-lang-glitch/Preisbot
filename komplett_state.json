@@ -10,9 +10,9 @@
    "preis": 370.27,
    "link": "",
    "tiefst": 369.08,
-   "zeit": "12.12. 06:59",
+   "zeit": "12.12. 09:10",
    "aktuell": 373.1,
-   "aktuell_zeit": "12.12. 06:59"
+   "aktuell_zeit": "12.12. 09:10"
   },
   "MSI MAG B850 Tomahawk MAX WIFI": {
    "verlauf": {
@@ -226,9 +226,9 @@
    "preis": 187.66,
    "link": "",
    "tiefst": 174.99,
-   "zeit": "12.12. 06:59",
+   "zeit": "12.12. 09:10",
    "aktuell": 186.45,
-   "aktuell_zeit": "12.12. 06:59"
+   "aktuell_zeit": "12.12. 09:10"
   },
   "Fractal Design North XL TG Dark": {
    "verlauf": {
@@ -239,18 +239,18 @@
    "preis": 169.0,
    "link": "",
    "tiefst": 167.76,
-   "zeit": "12.12. 07:00",
+   "zeit": "12.12. 09:11",
    "aktuell": 167.76,
-   "aktuell_zeit": "12.12. 07:00"
+   "aktuell_zeit": "12.12. 09:11"
   },
   "ASUS Prime RX 9070 XT OC": {
    "verlauf": {},
    "preis": 894.39,
    "link": "",
    "gestern": null,
-   "zeit": "12.12. 07:00",
+   "zeit": "12.12. 09:11",
    "aktuell": 1057.82,
-   "aktuell_zeit": "12.12. 07:00"
+   "aktuell_zeit": "12.12. 09:11"
   },
   "32 GB (2×16) DDR5-6000, flach ohne RGB": {
    "verlauf": {
@@ -270,9 +270,9 @@
    "preis": 65.0,
    "link": "",
    "tiefst": 70.79,
-   "zeit": "12.12. 07:00",
-   "aktuell": 68.04,
-   "aktuell_zeit": "12.12. 07:00"
+   "zeit": "12.12. 09:10",
+   "aktuell": 68.02,
+   "aktuell_zeit": "12.12. 09:11"
   },
   "32 GB (2×16) DDR5-6000 CL30, flach ohne RGB": {
    "verlauf": {
@@ -299,33 +299,33 @@
    "preis": 550.39,
    "link": "",
    "gestern": null,
-   "zeit": "12.12. 06:59",
+   "zeit": "12.12. 09:10",
    "aktuell": 544.93,
-   "aktuell_zeit": "12.12. 06:59"
+   "aktuell_zeit": "12.12. 09:10"
   },
   "WD_Black SN7100 1 TB (NBB)": {
    "verlauf": {},
    "preis": 202.49,
    "link": "",
    "gestern": null,
-   "zeit": "12.12. 06:59",
+   "zeit": "12.12. 09:10",
    "aktuell": 200.68,
-   "aktuell_zeit": "12.12. 07:00"
+   "aktuell_zeit": "12.12. 09:10"
   },
   "be quiet! Pure Power 13 M 850W": {
    "verlauf": {},
    "preis": 113.3,
    "link": "",
    "gestern": null,
-   "zeit": "12.12. 07:00",
+   "zeit": "12.12. 09:10",
    "aktuell": 116.9,
-   "aktuell_zeit": "12.12. 07:00"
+   "aktuell_zeit": "12.12. 09:10"
   }
  },
  "gemeldet": {
   "rueckgabe:Patriot Viper Venom 32 GB DDR5-6000 CL28": 519.0
  },
- "letzte_uebersicht": "2026-12-11",
+ "letzte_uebersicht": "2026-12-12",
  "tiefst_gesamt": {
   "RX 9070": 2393.93,
   "RX 9070 XT": 2470.1099999999997,
