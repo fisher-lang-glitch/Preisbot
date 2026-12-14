@@ -10,9 +10,9 @@
    "preis": 370.27,
    "link": "",
    "tiefst": 369.08,
-   "zeit": "14.12. 07:28",
+   "zeit": "14.12. 10:55",
    "aktuell": 373.1,
-   "aktuell_zeit": "14.12. 07:28"
+   "aktuell_zeit": "14.12. 10:55"
   },
   "MSI MAG B850 Tomahawk MAX WIFI": {
    "verlauf": {
@@ -226,7 +226,7 @@
    "preis": 187.66,
    "link": "",
    "tiefst": 174.99,
-   "zeit": "14.12. 07:28",
+   "zeit": "14.12. 10:55",
    "aktuell": 186.45,
    "aktuell_zeit": "14.12. 05:09"
   },
@@ -239,7 +239,7 @@
    "preis": 169.0,
    "link": "",
    "tiefst": 167.76,
-   "zeit": "14.12. 07:30",
+   "zeit": "14.12. 10:56",
    "aktuell": 167.76,
    "aktuell_zeit": "14.12. 07:30"
   },
@@ -248,7 +248,7 @@
    "preis": 894.39,
    "link": "",
    "gestern": null,
-   "zeit": "14.12. 07:30",
+   "zeit": "14.12. 10:56",
    "aktuell": 1017.48,
    "aktuell_zeit": "14.12. 07:30"
   },
@@ -270,7 +270,7 @@
    "preis": 65.0,
    "link": "",
    "tiefst": 70.79,
-   "zeit": "14.12. 07:30",
+   "zeit": "14.12. 10:56",
    "aktuell": 68.4,
    "aktuell_zeit": "14.12. 07:30"
   },
@@ -299,7 +299,7 @@
    "preis": 550.39,
    "link": "",
    "gestern": null,
-   "zeit": "14.12. 07:29",
+   "zeit": "14.12. 10:56",
    "aktuell": 544.96,
    "aktuell_zeit": "14.12. 07:29"
   },
@@ -308,7 +308,7 @@
    "preis": 202.49,
    "link": "",
    "gestern": null,
-   "zeit": "14.12. 07:29",
+   "zeit": "14.12. 10:56",
    "aktuell": 200.68,
    "aktuell_zeit": "14.12. 07:29"
   },
@@ -317,7 +317,7 @@
    "preis": 113.3,
    "link": "",
    "gestern": null,
-   "zeit": "14.12. 07:29",
+   "zeit": "14.12. 10:56",
    "aktuell": 116.9,
    "aktuell_zeit": "14.12. 07:30"
   }
@@ -325,7 +325,7 @@
  "gemeldet": {
   "rueckgabe:Patriot Viper Venom 32 GB DDR5-6000 CL28": 519.0
  },
- "letzte_uebersicht": "2026-12-13",
+ "letzte_uebersicht": "2026-12-14",
  "tiefst_gesamt": {
   "RX 9070": 2393.93,
   "RX 9070 XT": 2470.1099999999997,
