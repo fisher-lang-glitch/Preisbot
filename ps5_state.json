@@ -5,7 +5,7 @@
       "preis": 929.0,
       "lagernd": null,
       "gemeldet_preis": null,
-      "zuletzt": "2026-12-18T22:16+00:00"
+      "zuletzt": "2026-12-18T22:55+00:00"
     },
     "https://geizhals.at/sony-playstation-5-slim-1tb-inkl-2-controller-weiss-1000042051-a3125977.html?hloc=at&hloc=de": {
       "name": "PS5 Slim (Disc) 1 TB + 2 Controller",
@@ -99,34 +99,34 @@
   "letzte_zusammenfassung": "2026-12-18",
   "wiederverkauf": {
     "PS5 Digital": {
-      "zeit": "2026-12-18T16:41+00:00",
-      "anzahl_neu": 10,
-      "anzahl_gebraucht": 51,
-      "neu_median": 794.5,
-      "neu_q1": 737.5,
-      "gebr_median": 700.0,
-      "gebr_q1": 680.0,
-      "verkauf_realistisch": 739,
+      "zeit": "2026-12-18T22:55+00:00",
+      "anzahl_neu": 9,
+      "anzahl_gebraucht": 53,
+      "neu_median": 799.0,
+      "neu_q1": 750.0,
+      "gebr_median": 710.0,
+      "gebr_q1": 650.0,
+      "verkauf_realistisch": 743,
       "basis": "neu/OVP"
     },
     "PS5 mit Laufwerk": {
-      "zeit": "2026-12-18T16:41+00:00",
-      "anzahl_neu": 10,
-      "anzahl_gebraucht": 49,
-      "neu_median": 805.0,
+      "zeit": "2026-12-18T22:55+00:00",
+      "anzahl_neu": 12,
+      "anzahl_gebraucht": 47,
+      "neu_median": 800.0,
       "neu_q1": 799.0,
       "gebr_median": 800.0,
       "gebr_q1": 750.0,
-      "verkauf_realistisch": 749,
+      "verkauf_realistisch": 744,
       "basis": "neu/OVP"
     },
     "PS5 Pro": {
-      "zeit": "2026-12-18T16:42+00:00",
+      "zeit": "2026-12-18T22:55+00:00",
       "anzahl_neu": 3,
-      "anzahl_gebraucht": 25,
-      "gebr_median": 1400.0,
+      "anzahl_gebraucht": 27,
+      "gebr_median": 1425.0,
       "gebr_q1": 1300.0,
-      "verkauf_realistisch": 1302,
+      "verkauf_realistisch": 1325,
       "basis": "gebraucht"
     }
   }
