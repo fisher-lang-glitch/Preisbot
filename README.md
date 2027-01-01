@@ -23,5 +23,11 @@ Zwei Bots, die gratis über GitHub Actions laufen und per Telegram melden.
 
 Alle drei Bots fragen Geizhals nie gleichzeitig ab und zeigen die UVP, wo es eine gibt.
 
+## Tracker-Bot (trackerbot.py)
+- Vergleicht stündlich die Geizhals-Preise (AT+DE, alle Farben) für Fitbit Air und Fitbit Edge.
+- Meldung, sobald ein Band unter dem Limit liegt, dazu jeden Morgen eine Übersicht.
+- Einstellungen: `tracker_config.json` (Limits; `aktiv` auf `false`, sobald gekauft)
+- Workflow: `.github/workflows/trackerbot.yml`
+
 ## Manuell starten
 Actions → Bot auswählen → Run workflow → `test` (Testnachricht) oder `status` (aktueller Stand).

@@ -1,0 +1,25 @@
+{
+  "_hinweis": "max_preis = ab diesem Preis (oder darunter) kommt eine Telegram-Nachricht. aktiv auf false setzen, sobald gekauft. Werte hier einfach ändern.",
+  "_uvp_hinweis": "UVP laut Tests: Fitbit Air 99,99 €, Fitbit Edge 179,99 €.",
+  "neu_melden_ab_euro_billiger": 3,
+  "tageszusammenfassung_um": 8,
+  "artikel": [
+    {
+      "name": "Fitbit Air (ohne Display)",
+      "url": "https://geizhals.at/google-fitbit-air-aktivitaets-tracker-v235652.html?hloc=at&hloc=de",
+      "muss_enthalten": "Fitbit Air",
+      "max_preis": 89.0,
+      "uvp": 99.99,
+      "favorit": true,
+      "aktiv": true
+    },
+    {
+      "name": "Fitbit Edge (mit Display und GPS)",
+      "url": "https://geizhals.at/google-fitbit-edge-aktivitaets-tracker-v253523.html?hloc=at&hloc=de",
+      "muss_enthalten": "Fitbit Edge",
+      "max_preis": 145.0,
+      "uvp": 179.99,
+      "aktiv": true
+    }
+  ]
+}
