@@ -88,10 +88,10 @@
     },
     "https://geizhals.at/sapphire-pulse-radeon-rx-9070-11349-03-20g-a3430020.html?hloc=at&hloc=de": {
       "name": "RX 9070 – Sapphire Pulse (Geizhals AT+DE)",
-      "preis": 1057.82,
+      "preis": 686.39,
       "lagernd": null,
-      "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:15+00:00"
+      "gemeldet_preis": 686.39,
+      "zuletzt": "2027-01-01T10:21+00:00"
     },
     "https://geizhals.at/powercolor-reaper-radeon-rx-9070-rx9070-16g-a-a3430733.html?hloc=at&hloc=de": {
       "name": "RX 9070 – PowerColor Reaper (Geizhals AT+DE)",
@@ -102,10 +102,10 @@
     },
     "https://geizhals.at/gigabyte-radeon-rx-9070-gaming-oc-16g-gv-r9070gaming-oc-16gd-a3430841.html?hloc=at&hloc=de": {
       "name": "RX 9070 – Gigabyte Gaming OC (Geizhals AT+DE)",
-      "preis": 1029.0,
+      "preis": 1037.65,
       "lagernd": null,
       "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:15+00:00"
+      "zuletzt": "2027-01-01T10:21+00:00"
     },
     "https://geizhals.at/asus-prime-radeon-rx-9070-oc-a3430253.html?hloc=at&hloc=de": {
       "name": "RX 9070 – ASUS Prime OC (Geizhals AT+DE)",
@@ -154,71 +154,71 @@
       "preis": 984.1,
       "lagernd": null,
       "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:15+00:00"
+      "zuletzt": "2027-01-01T10:21+00:00"
     },
     "https://geizhals.at/powercolor-radeon-rx-9070-v191905.html?hloc=at&hloc=de": {
       "name": "RX 9070 – alle PowerColor-Modelle (Geizhals AT+DE)",
       "preis": 987.23,
       "lagernd": null,
       "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:15+00:00"
+      "zuletzt": "2027-01-01T10:21+00:00"
     },
     "https://geizhals.at/asus-radeon-rx-9070-v191865.html?hloc=at&hloc=de": {
       "name": "RX 9070 – alle ASUS-Modelle (Geizhals AT+DE)",
-      "preis": 1009.88,
+      "preis": 1027.96,
       "lagernd": null,
       "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:15+00:00"
+      "zuletzt": "2027-01-01T10:21+00:00"
     },
     "https://geizhals.at/asrock-radeon-rx-9070-v191857.html?hloc=at&hloc=de": {
       "name": "RX 9070 – alle ASRock-Modelle (Geizhals AT+DE)",
-      "preis": 1007.39,
+      "preis": 953.9,
       "lagernd": null,
       "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:16+00:00"
+      "zuletzt": "2027-01-01T10:21+00:00"
     },
     "https://geizhals.at/powercolor-radeon-rx-9070-xt-v188670.html?hloc=at&hloc=de": {
       "name": "RX 9070 XT – alle PowerColor-Modelle (Geizhals AT+DE)",
-      "preis": 1138.49,
+      "preis": 788.6,
       "lagernd": null,
-      "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:16+00:00"
+      "gemeldet_preis": 788.6,
+      "zuletzt": "2027-01-01T10:22+00:00"
     },
     "https://geizhals.at/gigabyte-radeon-rx-9070-xt-v191930.html?hloc=at&hloc=de": {
       "name": "RX 9070 XT – alle Gigabyte-Modelle (Geizhals AT+DE)",
-      "preis": 1099.0,
+      "preis": 784.24,
       "lagernd": null,
-      "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:16+00:00"
+      "gemeldet_preis": 784.24,
+      "zuletzt": "2027-01-01T10:22+00:00"
     },
     "https://geizhals.at/sapphire-radeon-rx-9070-xt-v191840.html?hloc=at&hloc=de": {
       "name": "RX 9070 XT – alle Sapphire-Modelle (Geizhals AT+DE)",
       "preis": 1159.0,
       "lagernd": null,
       "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:16+00:00"
+      "zuletzt": "2027-01-01T10:21+00:00"
     },
     "https://geizhals.at/xfx-radeon-rx-9070-xt-v191876.html?hloc=at&hloc=de": {
       "name": "RX 9070 XT – alle XFX-Modelle (Geizhals AT+DE)",
-      "preis": 1069.0,
+      "preis": 780.8,
       "lagernd": null,
-      "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:16+00:00"
+      "gemeldet_preis": 780.8,
+      "zuletzt": "2027-01-01T10:22+00:00"
     },
     "https://geizhals.at/asus-radeon-rx-9070-xt-v191864.html?hloc=at&hloc=de": {
       "name": "RX 9070 XT – alle ASUS-Modelle (Geizhals AT+DE)",
       "preis": 1057.82,
       "lagernd": null,
       "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:16+00:00"
+      "zuletzt": "2027-01-01T10:22+00:00"
     },
     "https://geizhals.at/asrock-radeon-rx-9070-xt-v191853.html?hloc=at&hloc=de": {
       "name": "RX 9070 XT – alle ASRock-Modelle (Geizhals AT+DE)",
       "preis": 1049.0,
       "lagernd": null,
       "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T02:16+00:00"
+      "zuletzt": "2027-01-01T10:22+00:00"
     }
   },
-  "letzte_zusammenfassung": "2026-12-31"
+  "letzte_zusammenfassung": "2027-01-01"
 }
