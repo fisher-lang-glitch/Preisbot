@@ -2,17 +2,17 @@
   "artikel": {
     "https://geizhals.at/google-fitbit-air-aktivitaets-tracker-v235652.html?hloc=at&hloc=de": {
       "name": "Fitbit Air (ohne Display)",
-      "preis": 98.0,
-      "tiefstpreis": 98.0,
-      "gemeldet_preis": null,
-      "zuletzt": "2027-01-01T17:46+00:00"
+      "preis": 85.61,
+      "tiefstpreis": 85.61,
+      "gemeldet_preis": 85.61,
+      "zuletzt": "2027-01-02T00:14+00:00"
     },
     "https://geizhals.at/google-fitbit-edge-aktivitaets-tracker-v253523.html?hloc=at&hloc=de": {
       "name": "Fitbit Edge (mit Display und GPS)",
       "preis": 135.14,
       "tiefstpreis": 135.14,
       "gemeldet_preis": 135.14,
-      "zuletzt": "2027-01-01T17:46+00:00"
+      "zuletzt": "2027-01-02T00:15+00:00"
     }
   },
   "letzte_zusammenfassung": "2027-01-01"
